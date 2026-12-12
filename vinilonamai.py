@@ -9,7 +9,7 @@ from urllib.robotparser import RobotFileParser
 
 BASE = "https://vinilonamai.lt/"
 AGENT = "VinylHunterLT/0.8"
-DELAY = 5
+DELAY = 10
 
 NEW_CATEGORIES = {
     49, 50, 51, 53, 54, 55, 58, 66,
@@ -71,9 +71,11 @@ def check_vinilonamai(source):
         )
 
         if response.headers.get_content_type() != "text/plain":
-            raise RuntimeError(
-                "Vinilo namai: robots.txt taisykles nepatvirtintos"
-            )
+            if response.headers.get_content_type() == "text/html" and re.search(r"<(?:!doctype\s+html|html\b)", content, re.I):
+                print("Vinilo namai: robots.txt grazina HTML, taisykles nepaskelbtos", flush=True)
+                content = ""
+            else:
+                raise RuntimeError("Vinilo namai: neatpazintas robots.txt atsakymas")
 
     robots.parse(content.splitlines())
 
