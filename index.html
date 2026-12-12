@@ -31,6 +31,11 @@ footer{text-align:center;padding:25px;color:#888;font-size:12px}
 #status{font-size:13px;color:#aaa;line-height:1.6}
 .tag{display:inline-block;background:#343434;border-radius:6px;padding:5px 8px;margin:3px 2px;font-size:12px}
 .discount{color:#7ed69a;font-size:13px}
+.shops{margin-top:10px;padding:12px;border:1px solid #444;border-radius:10px;background:#222}
+.shops summary{cursor:pointer}
+.shops label{display:flex;align-items:center;gap:8px;padding:7px 0}
+.shops input{width:auto;accent-color:#dfb875}
+.shops small{margin-left:auto}
 @media(max-width:450px){
 .cover{width:85px;height:85px}
 .record{gap:10px;padding:12px}
@@ -74,6 +79,9 @@ h1{font-size:23px}
 </select>
 </div>
 
+<details class="shops"><summary id="shopSummary">Parduotuvės: visos</summary>
+<label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> Visos parduotuvės</label>
+<div id="shopOptions"></div></details>
 <p id="status">Kraunami duomenys...</p>
 <p id="count"></p>
 <div id="results"></div>
@@ -82,13 +90,41 @@ h1{font-size:23px}
 
 <footer>
 VINYL HUNTER LT © 2026<br>
-Versija 0.3
+Versija 0.4
 </footer>
 
 <script>
 let records=[];
 let country="lt";
 let category="all";
+let excludedShops=new Set();
+try{const saved=JSON.parse(localStorage.getItem("vhExcludedShops")||"[]");if(Array.isArray(saved))excludedShops=new Set(saved);}catch{}
+function normalizeSearch(value){
+return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().trim();
+}
+function saveShops(){
+try{localStorage.setItem("vhExcludedShops",JSON.stringify([...excludedShops]));}catch{}
+}
+function updateShops(){
+const counts=new Map();
+for(const r of records){const name=r.source||"Nežinoma";counts.set(name,(counts.get(name)||0)+1);}
+const names=[...counts.keys()].sort((a,b)=>a.localeCompare(b,"lt"));
+const container=document.getElementById("shopOptions");
+container.replaceChildren();
+for(const name of names){
+const label=document.createElement("label");
+const cb=document.createElement("input");cb.type="checkbox";cb.checked=!excludedShops.has(name);
+cb.onchange=()=>{if(cb.checked)excludedShops.delete(name);else excludedShops.add(name);saveShops();updateShops();render();};
+const count=document.createElement("small");count.textContent=counts.get(name);
+label.append(cb,document.createTextNode(name),count);container.append(label);
+}
+const selected=names.filter(n=>!excludedShops.has(n)).length;
+const all=document.getElementById("allShops");all.checked=selected===names.length;all.indeterminate=selected>0&&selected<names.length;
+document.getElementById("shopSummary").textContent="Parduotuvės: "+(selected===names.length?"visos":selected+" iš "+names.length);
+}
+function toggleAllShops(checked){
+excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
+}
 
 function safe(value){
 return String(value??"").replace(/[&<>"']/g,c=>({
@@ -140,13 +176,13 @@ String(r.previous_price).replace(",",".")
 }
 
 function render(){
-const q=document.getElementById("search")
-.value.toLowerCase().trim();
+const q=normalizeSearch(document.getElementById("search").value);
 
 const max=document.getElementById("maxprice").value;
 const sort=document.getElementById("sort").value;
 
 let items=records.filter(r=>{
+if(excludedShops.has(r.source||"Nežinoma"))return false;
 if(country!=="all" &&
 r.country_group!==country)return false;
 
@@ -158,8 +194,7 @@ if(!["all","recent","discount"].includes(category)
 
 if(max!=="" && !(price(r)<=Number(max)))return false;
 
-return (r.artist+" "+r.album)
-.toLowerCase().includes(q);
+return normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q);
 });
 
 items.sort((a,b)=>{
@@ -277,6 +312,7 @@ merged.set(r.id,r);
 
 records=Array.from(merged.values());
 
+updateShops();
 render();
 
 const sr=await fetch(
