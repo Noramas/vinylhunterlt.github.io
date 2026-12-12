@@ -35,5 +35,10 @@
     "country_group": "lt",
     "type": "nauji",
     "enabled": true
+  },
+  {
+    "name": "Vinyloteka",
+    "url": "https://vinyloteka.lt/",
+    "enabled": true
   }
 ]
