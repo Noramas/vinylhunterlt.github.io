@@ -215,7 +215,8 @@ def check_source(source):
         from imuzika import check_imuzika
         return check_imuzika(source)
     if source["name"] == "Vinilo namai":
-        return check_html_source(source)
+        from vinilonamai import check_vinilonamai
+        return check_vinilonamai(source)
     parsed = urlparse(source["url"])
     base = f"{parsed.scheme}://{parsed.netloc}"
     api = base + "/wp-json/wc/store/v1"
@@ -372,11 +373,19 @@ def main():
     errors = []
     checked = []
     new_count = 0
+    source_attempts = load("status.json", {}).get("source_attempts", {})
+    skipped = []
 
     for source in load("sources.json", []):
         if not source.get("enabled"):
             continue
 
+        if source["name"] == "Vinilo namai":
+            last = source_attempts.get(source["name"])
+            if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < 18000:
+                skipped.append(source["name"])
+                continue
+        source_attempts[source["name"]] = now
         try:
             found = check_source(source)
 
@@ -443,6 +452,8 @@ def main():
             for r in final_records
         ),
         "checked_sources": checked,
+        "source_attempts": source_attempts,
+        "skipped_sources": skipped,
         "errors": errors,
         "mode": "live"
     })
@@ -451,29 +462,4 @@ def main():
     print("Errors:", errors)
 
 if __name__ == "__main__":
-    try:
-        url = "https://vinilonamai.lt/?product_cat=lpnew-liet"
-        robots = RobotFileParser()
-        robots.set_url("https://vinilonamai.lt/robots.txt")
-        robots.read()
-
-        if not robots.can_fetch("VinylHunterLT", url):
-            raise RuntimeError("Robots.txt riboja prieiga")
-
-        request = Request(url, headers={
-            "User-Agent": "VinylHunterLT/0.4"
-        })
-
-        with urlopen(request, timeout=30) as response:
-            page = response.read().decode(
-                "utf-8", errors="replace"
-            )
-            print("VINILO NAMAI HTTP:", response.status)
-            print("HTML SIZE:", len(page))
-            print("PRODUCT CLASS:", "type-product" in page)
-            print("PRICE CLASS:", "woocommerce-Price-amount" in page)
-
-    except Exception as error:
-        print("HTML TEST ERROR:", str(error))
-
     main()
