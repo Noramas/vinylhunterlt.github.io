@@ -410565,7 +410565,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/abudu-vietos-pasauly-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Abudu-Vietos-Pasauly.jpg",
-    "stock": 10,
+    "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -411192,7 +411192,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/gabriele-vilkickyte-vilko-svelnumas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Vilkickyte.jpg",
-    "stock": 24,
+    "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -412028,7 +412028,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/jovani-dazniai-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Jovani-Dazniai.jpg",
-    "stock": 159,
+    "stock": 158,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -412142,7 +412142,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/saulius-mykolaitis-mykolaitis-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Mykolaitis.jpg",
-    "stock": 2,
+    "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -414457,24 +414457,6 @@
     "source": "LPManija",
     "url": "https://www.lpmanija.lt/produktas/savaitgalis-gintarine-pilis-geriausiu-dainu-rinktine-lp/",
     "image": "https://www.lpmanija.lt/wp-content/uploads/2024/08/savaitgalis-gintarine-pilis-1.webp",
-    "first_seen": "2026-12-12T11:28:24.252365+00:00"
-  },
-  {
-    "id": "LPManija:24493",
-    "artist": "Kęstutis Jablonskis",
-    "album": "Kelias (LP)",
-    "price": "34.00 €",
-    "price_value": 34.0,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "2024",
-    "record_label": "Vėjas Records – VR011_LP",
-    "source": "LPManija",
-    "url": "https://www.lpmanija.lt/produktas/kestutis-jablonskis-kelias-lp/",
-    "image": "https://www.lpmanija.lt/wp-content/uploads/2024/08/kestutis-jablonskis-kelias-1.webp",
     "first_seen": "2026-12-12T11:28:24.252365+00:00"
   },
   {
