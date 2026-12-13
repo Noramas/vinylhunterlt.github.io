@@ -47,6 +47,9 @@ class ProductParser(HTMLParser):
                 and a.get("data-ga4-cur") == "EUR"
             )
 
+    def handle_data(self, data):
+        if self.current is not None:
+            self.current["text"].append(data.strip())
     def handle_endtag(self, tag):
         if tag == "article" and self.current is not None:
             self.products.append(self.current)
@@ -66,9 +69,34 @@ def fetch(url):
 
 
 def check_imuzika(source):
+    lt = scan_imuzika({
+        **source,
+        "url": BASE + "/27-lp",
+        "country_group": "lt"
+    })
+
+    foreign = scan_imuzika({
+        **source,
+        "url": BASE + "/17-vinilines-ploksteles",
+        "country_group": "foreign"
+    })
+
+    records = {r["id"]: r for r in foreign}
+    records.update({r["id"]: r for r in lt})
+
+    return list(records.values())
+
+
+def scan_imuzika(source):
     robots = RobotFileParser()
     robots.set_url(BASE + "/robots.txt")
     robots.parse(fetch(BASE + "/robots.txt").splitlines())
+    rate = robots.request_rate(AGENT)
+    delay = max(
+        10,
+        robots.crawl_delay(AGENT) or 0,
+        rate.seconds / rate.requests if rate and rate.requests else 0
+    )
 
     results = []
     seen = set()
@@ -83,7 +111,7 @@ def check_imuzika(source):
         if not robots.can_fetch(AGENT, url):
             raise RuntimeError(f"Robots.txt riboja: {url}")
 
-        time.sleep(10)
+        time.sleep(delay)
 
         parser = ProductParser()
         parser.feed(fetch(url))
@@ -102,6 +130,9 @@ def check_imuzika(source):
 
         for p in parser.products:
             if not p["available"]:
+                continue
+
+            if "atvyksta" in " ".join(p["text"]).lower():
                 continue
 
             if not all([p["id"], p["name"], p["url"], p["price"]]):
@@ -130,7 +161,7 @@ def check_imuzika(source):
                 "price_value": amount,
                 "type": "nauji",
                 "label": "Nauja plokštelė",
-                "country_group": "lt",
+                "country_group": source.get("country_group", "lt"),
                 "condition": "",
                 "sleeve_condition": "",
                 "year": "",
