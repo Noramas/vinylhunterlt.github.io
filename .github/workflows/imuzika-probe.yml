@@ -1,0 +1,35 @@
+name: iMuzika catalog test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect stock markers
+        run: |
+          python - <<'PY'
+          import re,time
+          from imuzika import fetch, BASE, AGENT
+          from urllib.robotparser import RobotFileParser
+          robots=RobotFileParser()
+          rules=fetch(BASE+'/robots.txt')
+          print(rules)
+          if not re.search(r'^User-agent:',rules,re.M|re.I):
+              raise RuntimeError('Invalid robots')
+          robots.parse(rules.splitlines())
+          rate=robots.request_rate(AGENT)
+          delay=max(10,robots.crawl_delay(AGENT) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          for path in ['/17-vinilines-ploksteles','/27-lp']:
+              url=BASE+path
+              if not robots.can_fetch(AGENT,url):
+                  raise RuntimeError('Restricted')
+              time.sleep(delay)
+              page=fetch(url)
+              cards=re.findall(r'<article\b[^>]*>.*?</article>',page,re.S|re.I)
+              print(path,'cards',len(cards))
+              for card in cards[:8]:
+                  print(card[:16000])
+          PY
