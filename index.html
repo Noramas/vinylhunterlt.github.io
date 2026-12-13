@@ -85,12 +85,13 @@ h1{font-size:23px}
 <p id="status">Kraunami duomenys...</p>
 <p id="count"></p>
 <div id="results"></div>
+<button id="more" style="width:100%;margin:12px 0" hidden>Rodyti daugiau</button>
 
 </main>
 
 <footer>
 VINYL HUNTER LT © 2026<br>
-Versija 0.4
+Versija 0.5
 </footer>
 
 <script>
@@ -175,6 +176,9 @@ String(r.previous_price).replace(",",".")
 );
 }
 
+let filteredItems=[];
+let shown=0;
+const PAGE_SIZE=50;
 function render(){
 const q=normalizeSearch(document.getElementById("search").value);
 
@@ -194,7 +198,7 @@ if(!["all","recent","discount"].includes(category)
 
 if(max!=="" && !(price(r)<=Number(max)))return false;
 
-return normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q);
+return !q || (r.searchKey ??= normalizeSearch((r.artist||"")+" "+(r.album||""))).includes(q);
 });
 
 items.sort((a,b)=>{
@@ -209,12 +213,19 @@ return String(b.first_seen||"")
 document.getElementById("count").textContent=
 "Rasta plokštelių: "+items.length;
 
-document.getElementById("results").innerHTML=
-items.map(r=>`
+filteredItems=items;
+shown=0;
+document.getElementById("results").replaceChildren();
+appendPage();
+}
+function appendPage(){
+const results=document.getElementById("results");
+const items=filteredItems.slice(shown,shown+PAGE_SIZE);
+results.insertAdjacentHTML("beforeend",items.map(r=>`
 <div class="record">
 
 ${safeUrl(r.image)?`
-<img class="cover" loading="lazy"
+<img class="cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"
 src="${safeUrl(r.image)}"
 alt="Albumo viršelis">`:""}
 
@@ -259,7 +270,17 @@ Peržiūrėti pasiūlymą</a>`:""}
 
 </div>
 </div>
-`).join("")||"<p>Plokštelių nerasta.</p>";
+`).join(""));
+shown+=items.length;
+if(!filteredItems.length)results.textContent="Plokštelių nerasta.";
+const more=document.getElementById("more");
+more.hidden=shown>=filteredItems.length;
+more.textContent="Rodyti daugiau ("+shown+" iš "+filteredItems.length+")";
+}
+document.getElementById("more").onclick=appendPage;
+if("IntersectionObserver" in window){
+const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isIntersecting)&&!document.getElementById("more").hidden)appendPage();},{rootMargin:"200px"});
+observer.observe(document.getElementById("more"));
 }
 
 async function load(){
