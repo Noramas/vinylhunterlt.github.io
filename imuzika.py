@@ -82,7 +82,7 @@ def check_imuzika(source):
         if not robots.can_fetch(AGENT, url):
             raise RuntimeError(f"Robots.txt riboja: {url}")
 
-        time.sleep(3)
+        time.sleep(10)
 
         parser = ProductParser()
         parser.feed(fetch(url))
