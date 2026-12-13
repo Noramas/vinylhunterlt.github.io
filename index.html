@@ -111,6 +111,7 @@ main{max-width:1432px;padding:12px 16px}
 @media(max-width:600px){.brand-header:before{opacity:.3}.brand svg{width:40px;height:40px}.catalog-nav{padding:8px 10px 0;gap:7px}.catalog-nav nav{flex-shrink:1;overflow:auto}.catalog-nav nav+nav{border:0;padding:0}.catalog-nav button{padding:8px;font-size:12px}main{padding:10px}.searchbar{grid-template-columns:1fr;gap:6px}.searchfield{grid-column:auto}.viewbar{gap:5px}.grid-view .record{padding:8px}}
 .record{position:relative}.favorite-toggle{position:absolute;top:8px;right:8px;z-index:1;background:#171717e8;border:1px solid #555;color:#eee;font-size:23px;line-height:1;padding:5px 8px;border-radius:50%}.favorite-toggle.saved{color:#dfb875;border-color:#dfb875}.record:not(.grid-view .record) .info{padding-right:30px}#favoritesButton{white-space:nowrap} @media(max-width:600px){.brand-header{flex-wrap:wrap}.language-buttons{margin-left:auto}}
 .brand-header:before{left:32%;top:-290px;width:850px;height:850px;transform:rotate(-18deg) scaleY(.55);opacity:.95;background:radial-gradient(circle,#080808 0 1.2%,transparent 1.5%),radial-gradient(circle,#d5b16b 0 13%,#9a7436 13.2% 13.6%,#c9a45f 14% 16%,#161616 16.3% 17%,transparent 17.5%),conic-gradient(from 25deg,#0009,#aaa6 12%,#fff1 19%,#000b 30%,#0008 46%,#aaa5 55%,#fff2 61%,#000b 75%,#0009),repeating-radial-gradient(circle,#101010 0 2px,#383838 2.5px,#141414 3px 5px);mask-image:linear-gradient(90deg,transparent 0%,#000 24%,#000 65%,transparent 95%);box-shadow:inset 0 0 35px #000}.brand-header:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#181715 0%,transparent 38%,transparent 65%,#101010 92%);pointer-events:none}@media(max-width:600px){.brand-header:before{left:15%;opacity:.4}}
+.catalog-nav button{border-radius:999px;padding:9px 15px}.searchbar .shops{position:relative}.shop-popup{position:absolute;right:0;top:calc(100% + 5px);width:max(100%,240px);max-width:85vw;max-height:60vh;overflow:auto;z-index:20;background:#222;border:1px solid #555;border-radius:12px;padding:8px 12px;box-shadow:0 8px 24px #0009}.searchbar .shops label{padding:5px 0;min-height:26px}.searchbar .shops input[type=checkbox]{height:14px;width:14px;margin:0;flex-shrink:0}.shop-popup small{font-size:11px}.link{border-radius:10px}.language-buttons button{border-radius:12px}
 </style>
 </head>
 <body>
@@ -150,8 +151,8 @@ main{max-width:1432px;padding:12px 16px}
 </div>
 
 <details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
-<label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
-<div id="shopOptions"></div></details></div>
+<div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
+<div id="shopOptions"></div></div></details></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
 <div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button>
