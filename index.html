@@ -63,6 +63,23 @@ h1{font-size:23px}
 .language-buttons{display:flex;gap:5px;flex-shrink:0}
 .language-buttons button{padding:9px}
 @media(max-width:450px){.brand svg{width:40px;height:40px}.brand{gap:7px}.brand-header{gap:6px;padding:14px 10px}.brand h1{letter-spacing:0}.brand-country{letter-spacing:3px}.language-buttons button{padding:8px}}
+.record{background:#1e1e1e;border-color:#35312b;transition:border-color .15s,background .15s}
+.record:hover{border-color:#9c8050;background:#24221f}
+.record .cover{box-shadow:0 3px 12px #0005}
+.info>small:first-child{color:#dfb875;font-size:11px;letter-spacing:.3px}
+.info h3{line-height:1.3}
+.info p{color:#c5c5c5;line-height:1.4}
+.price{margin:8px 0;font-variant-numeric:tabular-nums}
+.tag{background:#302e29;color:#d4c9b5;font-size:11px}
+.link{font-weight:600;font-size:13px}
+.link:hover{background:#f0d19a}
+.grid-view .record{overflow:hidden;padding:10px}
+.grid-view .cover{border-radius:9px}
+.grid-view .info{flex:1}
+.grid-view .link{margin-top:12px}
+.grid-view .info>small:first-child{margin-top:3px}
+.cover-placeholder{display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#a78a58;font-size:40px;background:radial-gradient(circle,#dfb875 0 7%,#222 8% 15%,#333 16% 17%,#222 18% 29%,#333 30% 31%,#222 32% 45%,#333 46% 47%,#222 48%);border:1px solid #444}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #dfb875;outline-offset:3px}
 </style>
 </head>
 <body>
@@ -258,7 +275,7 @@ results.insertAdjacentHTML("beforeend",items.map(r=>`
 ${safeUrl(r.image)?`
 <img class="cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"
 src="${safeUrl(r.image)}"
-alt="${t("Albumo viršelis")}">`:""}
+alt="${t("Albumo viršelis")}">`:`<div class="cover cover-placeholder" role="img" aria-label="${t("Albumo viršelis")}"></div>`}
 
 <div class="info">
 
