@@ -28,7 +28,7 @@ jobs:
           robots.parse(rules.splitlines())
           rate=robots.request_rate(agent)
           delay=max(10,robots.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          for path in ("/","/parduotuve/","/kastetas/"):
+          for path in ("/gg-sindikatas/","/giedre/","/baltic-balkan/","/happyendless/","/shwr/"):
               url=base+path
               if not robots.can_fetch(agent,url):
                   print("RESTRICTED",url)
