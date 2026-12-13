@@ -1,5 +1,9 @@
 [
   {
+    "name": "Atlikėjų parduotuvės",
+    "enabled": true
+  },
+  {
     "name": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product_cat=lpnew-liet",
     "country_group": "lt",
