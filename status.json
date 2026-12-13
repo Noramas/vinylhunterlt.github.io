@@ -1,10 +1,9 @@
 {
-  "last_check": "2026-12-13T03:31:01.389944+00:00",
+  "last_check": "2026-12-13T04:01:07.933985+00:00",
   "total_records": 17979,
   "new_records": 0,
   "lithuanian_records": 986,
   "checked_sources": [
-    "Vinilo namai",
     "Vinilo zona",
     "iMuzika",
     "LPManija",
@@ -12,13 +11,14 @@
   ],
   "source_attempts": {
     "Vinilo namai": "2026-12-13T03:31:01.389944+00:00",
-    "Vinilo zona": "2026-12-13T03:31:01.389944+00:00",
-    "iMuzika": "2026-12-13T03:31:01.389944+00:00",
-    "LPManija": "2026-12-13T03:31:01.389944+00:00",
-    "GreenLP": "2026-12-13T03:31:01.389944+00:00",
+    "Vinilo zona": "2026-12-13T04:01:07.933985+00:00",
+    "iMuzika": "2026-12-13T04:01:07.933985+00:00",
+    "LPManija": "2026-12-13T04:01:07.933985+00:00",
+    "GreenLP": "2026-12-13T04:01:07.933985+00:00",
     "Vinyloteka": "2026-12-12T23:27:41.602020+00:00"
   },
   "skipped_sources": [
+    "Vinilo namai",
     "Vinyloteka"
   ],
   "errors": [],
