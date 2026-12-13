@@ -53,13 +53,23 @@ h1{font-size:23px}
 .grid-view .info p{font-size:14px}
 @media(max-width:800px){#results.grid-view{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:600px){#results.grid-view{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid-view .record{padding:9px}.grid-view .link{font-size:12px;padding:9px 5px}}
+.brand-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px max(16px,calc((100% - 1068px)/2));background:linear-gradient(120deg,#1d1b17,#141414)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand svg{flex-shrink:0}
+.brand h1{color:#fff;font-size:clamp(17px,4vw,28px);letter-spacing:1px;white-space:nowrap}
+.brand h1 span{color:#dfb875}
+.brand-country{color:#dfb875;font-size:10px;letter-spacing:5px;margin-top:3px}
+.brand .subtitle{font-size:12px;margin:5px 0 0}
+.language-buttons{display:flex;gap:5px;flex-shrink:0}
+.language-buttons button{padding:9px}
+@media(max-width:450px){.brand svg{width:40px;height:40px}.brand{gap:7px}.brand-header{gap:6px;padding:14px 10px}.brand h1{letter-spacing:0}.brand-country{letter-spacing:3px}.language-buttons button{padding:8px}}
 </style>
 </head>
 <body>
 
-<header>
-<div style="float:right;display:flex;gap:5px"><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div><h1>◉ VINYL HUNTER LT</h1>
-<p class="subtitle" data-i18n="Nepraleisk savo plokštelės">Nepraleisk savo plokštelės</p>
+<header class="brand-header">
+<div class="brand"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><circle cx="26" cy="26" r="21" stroke="#dfb875" stroke-width="3" fill="#222"/><circle cx="26" cy="26" r="15" stroke="#777" fill="none"/><circle cx="26" cy="26" r="7" fill="#dfb875"/><circle cx="26" cy="26" r="2" fill="#222"/><path d="M42 42L57 57" stroke="#dfb875" stroke-width="7" stroke-linecap="round"/></svg><div class="brand-text"><h1>VINYL <span>HUNTER</span></h1><div class="brand-country">LITHUANIA</div><p class="subtitle" data-i18n="Rask. Palygink. Klausyk.">Rask. Palygink. Klausyk.</p></div></div>
+<div class="language-buttons"><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div>
 </header>
 
 <nav>
@@ -107,7 +117,7 @@ VINYL HUNTER LT © 2026<br>
 </footer>
 
 <script>
-const translations={"☰ Sąrašas":"☰ List","▦ Tinklelis":"▦ Grid","Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
+const translations={"Rask. Palygink. Klausyk.":"Find. Compare. Listen.","☰ Sąrašas":"☰ List","▦ Tinklelis":"▦ Grid","Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
 let lang="lt";try{if(localStorage.getItem("vhLang")==="en")lang="en";}catch{}
 function t(s){return lang==="en"?(translations[s]||s):s;}
 function applyLanguage(){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll("[data-placeholder]").forEach(e=>e.placeholder=t(e.dataset.placeholder));document.getElementById("langLT").classList.toggle("active",lang==="lt");document.getElementById("langEN").classList.toggle("active",lang==="en");}
