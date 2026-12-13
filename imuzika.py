@@ -132,7 +132,15 @@ def scan_imuzika(source):
             if not p["available"]:
                 continue
 
-            if "atvyksta" in " ".join(p["text"]).lower():
+            text = " ".join(p["text"]).lower()
+            if any(word in text for word in (
+                "atvyksta",
+                "užsakoma",
+                "preorder",
+                "pre-order",
+                "išankstinis užsakymas",
+                "neturime sandėlyje"
+            )):
                 continue
 
             if not all([p["id"], p["name"], p["url"], p["price"]]):
