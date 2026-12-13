@@ -1,0 +1,45 @@
+name: Muzikumas catalog test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect catalog
+        run: |
+          python - <<'PY'
+          import re,time
+          from urllib.request import Request,urlopen
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urlsplit
+          base='https://muzikumas.lt'
+          agent='VinylHunterLT/0.5'
+          def fetch(url):
+              with urlopen(Request(url,headers={'User-Agent':agent}),timeout=30) as r:
+                  if urlsplit(r.geturl()).hostname not in ('muzikumas.lt','www.muzikumas.lt'):
+                      raise RuntimeError('Unexpected redirect')
+                  return r.read().decode('utf-8','replace')
+          rules=fetch(base+'/robots.txt')
+          print(rules)
+          if not re.search(r'^User-agent:',rules,re.M|re.I):
+              raise RuntimeError('Invalid robots.txt')
+          robots=RobotFileParser()
+          robots.parse(rules.splitlines())
+          rate=robots.request_rate(agent)
+          delay=max(10,robots.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          for n in (1,2):
+              url=base+'/vinilines-ploksteles/?product-page='+str(n)
+              if not robots.can_fetch(agent,url):
+                  raise RuntimeError('Restricted by robots.txt')
+              time.sleep(delay)
+              page=fetch(url)
+              print('PAGE',n)
+              for m in list(re.finditer(r'<(?:li|div)\b[^>]*class=["\x27][^"\x27]*(?:type-product|product-type-simple)[^"\x27]*["\x27][^>]*>',page,re.I))[:4]:
+                  print(page[m.start():m.start()+6000])
+              print('FILTERS AND PAGINATION')
+              for line in page.splitlines():
+                  if re.search(r'product-page=|Lietuviška muzika|lietuviska-muzika',line,re.I):
+                      print(line[:2000])
+          PY
