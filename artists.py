@@ -54,7 +54,11 @@ def check_artists(source):
                     continue
                 pid = re.search(r'\bpost-(\d+)\b', classes)
                 link = re.search(r'<a\b[^>]*href="([^"]+)"', card)
-                image = re.search(r'<img\b[^>]*\bsrc="([^"]+)"', card)
+                image = re.search(r'<img\b[^>]*?\s+src="([^"]+)"', card)
+                if seller == "Muzikos herojai" and image:
+                    image_url = re.sub(r"-300x300(?=\.[a-zA-Z]+$)", "", image.group(1))
+                else:
+                    image_url = image.group(1) if image else ""
                 prices = re.findall(r'<bdi\b[^>]*>(.*?)</bdi>', card, re.S)
                 if not pid or not link or not prices:
                     raise RuntimeError("Missing product data: " + seller)
@@ -65,7 +69,7 @@ def check_artists(source):
                 records[key] = dict(id=key, artist=artist, album=album, price=f"{amount:.2f} €", price_value=amount,
                     type="nauji", label="Nauja plokštelė", country_group="lt", condition="", sleeve_condition="",
                     year="", record_label="", source=source["name"], seller=seller,
-                    url=urljoin(url, link.group(1)), image=urljoin(url, image.group(1)) if image else "")
+                    url=urljoin(url, link.group(1)), image=urljoin(url, image_url) if image_url else "")
             next_link = re.search(r'<a\b(?=[^>]*class="[^"]*\bnext page-numbers\b)[^>]*href="([^"]+)"', page)
             url = urljoin(url, next_link.group(1)) if next_link else None
         print("ARTIST SHOP", seller, "PAGES", len(visited), flush=True)
