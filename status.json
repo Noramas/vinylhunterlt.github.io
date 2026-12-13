@@ -1,18 +1,16 @@
 {
-  "last_check": "2026-12-13T22:15:53.813498+00:00",
+  "last_check": "2026-12-13T22:30:56.601943+00:00",
   "total_records": 22136,
   "new_records": 0,
   "lithuanian_records": 1112,
   "checked_sources": [
-    "Vinilo zona",
-    "LPManija",
-    "GreenLP"
+    "LPManija"
   ],
   "source_attempts": {
     "Vinilo namai": "2026-12-13T19:30:52.047508+00:00",
-    "Vinilo zona": "2026-12-13T22:15:53.813498+00:00",
-    "LPManija": "2026-12-13T22:15:53.813498+00:00",
-    "GreenLP": "2026-12-13T22:15:53.813498+00:00",
+    "Vinilo zona": "2026-12-13T22:30:56.601943+00:00",
+    "LPManija": "2026-12-13T22:30:56.601943+00:00",
+    "GreenLP": "2026-12-13T22:30:56.601943+00:00",
     "Vinyloteka": "2026-12-13T11:30:58.238172+00:00",
     "iMuzika": "2026-12-13T21:30:57.415645+00:00",
     "Muzikumas": "2026-12-13T17:37:30.448857+00:00",
@@ -25,6 +23,15 @@
     "Vinyloteka",
     "Muzikumas"
   ],
-  "errors": [],
+  "errors": [
+    {
+      "source": "Vinilo zona",
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
+    },
+    {
+      "source": "GreenLP",
+      "error": "<urlopen error timed out>"
+    }
+  ],
   "mode": "live"
 }
