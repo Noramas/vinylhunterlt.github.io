@@ -383,9 +383,9 @@ def main():
         if not source.get("enabled"):
             continue
 
-        if source["name"] in ("Vinilo namai", "Vinyloteka"):
+        if source["name"] in ("Vinilo namai", "Vinyloteka", "iMuzika"):
             last = source_attempts.get(source["name"])
-            if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < (43200 if source["name"] == "Vinyloteka" else 18000):
+            if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < (43200 if source["name"] in ("Vinyloteka", "iMuzika") else 18000):
                 skipped.append(source["name"])
                 continue
         source_attempts[source["name"]] = now
