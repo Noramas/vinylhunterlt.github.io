@@ -32,6 +32,22 @@ jobs:
           rate=robots.request_rate(agent)
           time.sleep(max(10,robots.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
           page=fetch(url)
-          for m in list(re.finditer(r'merch-grid-item|Sold Out|Remastered|merch-item',page,re.I))[:40]:
-              print(page[max(0,m.start()-350):m.start()+1500])
+          from html.parser import HTMLParser
+          from html import unescape
+          print("HTML LENGTH",len(page))
+          print("HTML START",page[:3500])
+          class Probe(HTMLParser):
+              def handle_starttag(self,tag,attrs):
+                  a=dict(attrs)
+                  if tag=="a" and any(x in a.get("href","") for x in ("/merch/","/album/")):
+                      print("LINK",a.get("href"),a.get("class",""))
+                  for k,v in attrs:
+                      if k.startswith("data-") and v and any(x in k.lower() for x in ("merch","item","blob","tralbum","band")):
+                          print("DATA",k,v[:1800])
+          Probe().feed(page)
+          for pattern in ("vinyl","sold.out","merch","application/ld\\+json","captcha","access denied"):
+              matches=list(re.finditer(pattern,page,re.I))
+              print("MATCH",pattern,len(matches))
+              for m in matches[:5]:
+                  print(unescape(page[max(0,m.start()-180):m.start()+450]))
           PY
