@@ -46,55 +46,61 @@ h1{font-size:23px}
 <body>
 
 <header>
-<h1>◉ VINYL HUNTER LT</h1>
-<p class="subtitle">Nepraleisk savo plokštelės</p>
+<div style="float:right;display:flex;gap:5px"><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div><h1>◉ VINYL HUNTER LT</h1>
+<p class="subtitle" data-i18n="Nepraleisk savo plokštelės">Nepraleisk savo plokštelės</p>
 </header>
 
 <nav>
-<button class="active" onclick="setCountry('lt',this)">🇱🇹 Lietuviškos</button>
-<button onclick="setCountry('foreign',this)">🌍 Užsienio</button>
-<button onclick="setCountry('all',this)">Visos</button>
+<button class="active" onclick="setCountry('lt',this)" data-i18n="🇱🇹 Lietuviškos">🇱🇹 Lietuviškos</button>
+<button onclick="setCountry('foreign',this)" data-i18n="🌍 Užsienio">🌍 Užsienio</button>
+<button onclick="setCountry('all',this)" data-i18n="Visos">Visos</button>
 </nav>
 
 <nav>
-<button class="active" onclick="setType('all',this)">Visos</button>
-<button onclick="setType('recent',this)">🕒 Nauji radiniai</button>
-<button onclick="setType('nauji',this)">Naujos</button>
-<button onclick="setType('naudoti',this)">Naudotos</button>
-<button onclick="setType('anonsai',this)">Anonsai</button>
-<button onclick="setType('discount',this)">Atpigusios</button>
+<button class="active" onclick="setType('all',this)" data-i18n="Visos">Visos</button>
+<button onclick="setType('recent',this)" data-i18n="🕒 Nauji radiniai">🕒 Nauji radiniai</button>
+<button onclick="setType('nauji',this)" data-i18n="Naujos">Naujos</button>
+<button onclick="setType('naudoti',this)" data-i18n="Naudotos">Naudotos</button>
+<button onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
+<button onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
 </nav>
 
 <main>
 
-<input id="search" placeholder="Ieškoti atlikėjo ar albumo..." oninput="render()">
+<input id="search" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render()">
 
 <div class="filters">
-<input id="maxprice" type="number" min="0" placeholder="Kaina iki €" oninput="render()">
+<input id="maxprice" type="number" min="0" data-placeholder="Kaina iki €" placeholder="Kaina iki €" oninput="render()">
 <select id="sort" onchange="render()">
-<option value="recent">Naujausi radiniai</option>
-<option value="cheap">Pigiausios</option>
-<option value="expensive">Brangiausios</option>
-<option value="artist">Pagal atlikėją</option>
+<option value="recent" data-i18n="Naujausi radiniai">Naujausi radiniai</option>
+<option value="cheap" data-i18n="Pigiausios">Pigiausios</option>
+<option value="expensive" data-i18n="Brangiausios">Brangiausios</option>
+<option value="artist" data-i18n="Pagal atlikėją">Pagal atlikėją</option>
 </select>
 </div>
 
-<details class="shops"><summary id="shopSummary">Parduotuvės: visos</summary>
-<label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> Visos parduotuvės</label>
+<details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
+<label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
 <div id="shopOptions"></div></details>
-<p id="status">Kraunami duomenys...</p>
+<p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p>
 <p id="count"></p>
 <div id="results"></div>
-<button id="more" style="width:100%;margin:12px 0" hidden>Rodyti daugiau</button>
+<button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button>
 
 </main>
 
 <footer>
 VINYL HUNTER LT © 2026<br>
-Versija 0.5
+<span data-i18n="Versija 0.5">Versija 0.5</span>
 </footer>
 
 <script>
+const translations={"Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
+let lang="lt";try{if(localStorage.getItem("vhLang")==="en")lang="en";}catch{}
+function t(s){return lang==="en"?(translations[s]||s):s;}
+function applyLanguage(){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll("[data-placeholder]").forEach(e=>e.placeholder=t(e.dataset.placeholder));document.getElementById("langLT").classList.toggle("active",lang==="lt");document.getElementById("langEN").classList.toggle("active",lang==="en");}
+function setLanguage(value){lang=value;try{localStorage.setItem("vhLang",lang);}catch{}applyLanguage();updateShops();render();showStatus();}
+
 let records=[];
 let country="lt";
 let category="all";
@@ -117,11 +123,11 @@ const label=document.createElement("label");
 const cb=document.createElement("input");cb.type="checkbox";cb.checked=!excludedShops.has(name);
 cb.onchange=()=>{if(cb.checked)excludedShops.delete(name);else excludedShops.add(name);saveShops();updateShops();render();};
 const count=document.createElement("small");count.textContent=counts.get(name);
-label.append(cb,document.createTextNode(name),count);container.append(label);
+label.append(cb,document.createTextNode(t(name)),count);container.append(label);
 }
 const selected=names.filter(n=>!excludedShops.has(n)).length;
 const all=document.getElementById("allShops");all.checked=selected===names.length;all.indeterminate=selected>0&&selected<names.length;
-document.getElementById("shopSummary").textContent="Parduotuvės: "+(selected===names.length?"visos":selected+" iš "+names.length);
+document.getElementById("shopSummary").textContent=t("Parduotuvės: ")+(selected===names.length?t("visos"):selected+t(" iš ")+names.length);
 }
 function toggleAllShops(checked){
 excludedShops=new Set(checked?[]:records.map(r=>r.source||"Nežinoma"));saveShops();updateShops();render();
@@ -211,7 +217,7 @@ return String(b.first_seen||"")
 });
 
 document.getElementById("count").textContent=
-"Rasta plokštelių: "+items.length;
+t("Rasta plokštelių: ")+items.length;
 
 filteredItems=items;
 shown=0;
@@ -227,55 +233,55 @@ results.insertAdjacentHTML("beforeend",items.map(r=>`
 ${safeUrl(r.image)?`
 <img class="cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"
 src="${safeUrl(r.image)}"
-alt="Albumo viršelis">`:""}
+alt=t("Albumo viršelis")>`:""}
 
 <div class="info">
 
-<small>${safe(r.seller||r.source)}</small>
+<small>${safe(t(r.seller||r.source))}</small>
 
 <h3>${safe(r.artist)}</h3>
 <p>${safe(r.album)}</p>
 
 ${isDiscount(r)?`
 <span class="oldprice">${safe(r.previous_price)}</span>
-<span class="discount"> Atpigo</span>`:""}
+<span class="discount">${t(" Atpigo")}</span>`:""}
 
 <div class="price">${safe(r.price)}</div>
 
 ${r.country_group==="lt"?
-'<span class="tag">🇱🇹 Lietuviška</span>':""}
+`<span class="tag">${t("🇱🇹 Lietuviška")}</span>`:""}
 
-${r.year?`<span class="tag">${safe(r.year)} m.</span>`:""}
+${r.year?`<span class="tag">${safe(r.year)}${lang==="lt"?" m.":""}</span>`:""}
 
-<span class="tag">${safe(r.label||"Būklė nepatikslinta")}</span>
+<span class="tag">${safe(t(r.label||"Būklė nepatikslinta"))}</span>
 
 ${r.condition?`
-<span class="tag">Vinilas: ${safe(r.condition)}</span>`:""}
+<span class="tag">${t("Vinilas: ")}${safe(r.condition)}</span>`:""}
 
 ${r.sleeve_condition?`
-<span class="tag">Viršelis: ${safe(r.sleeve_condition)}</span>`:""}
+<span class="tag">${t("Viršelis: ")}${safe(r.sleeve_condition)}</span>`:""}
 
 ${r.record_label?`
 <p><small>${safe(r.record_label)}</small></p>`:""}
 
 ${r.first_seen?`
-<p><small>Aptikta: ${
-safe(new Date(r.first_seen).toLocaleString("lt-LT"))
+<p><small>${t("Aptikta: ")}${
+safe(new Date(r.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))
 }</small></p>`:""}
 
 ${safeUrl(r.url)?`
 <a class="link" href="${safeUrl(r.url)}"
 target="_blank" rel="noopener noreferrer">
-Peržiūrėti pasiūlymą</a>`:""}
+${t("Peržiūrėti pasiūlymą")}</a>`:""}
 
 </div>
 </div>
 `).join(""));
 shown+=items.length;
-if(!filteredItems.length)results.textContent="Plokštelių nerasta.";
+if(!filteredItems.length)results.textContent=t("Plokštelių nerasta.");
 const more=document.getElementById("more");
 more.hidden=shown>=filteredItems.length;
-more.textContent="Rodyti daugiau ("+shown+" iš "+filteredItems.length+")";
+more.textContent=t("Rodyti daugiau (")+shown+t(" iš ")+filteredItems.length+")";
 }
 document.getElementById("more").onclick=appendPage;
 if("IntersectionObserver" in window){
@@ -283,6 +289,22 @@ const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isInterse
 observer.observe(document.getElementById("more"));
 }
 
+let lastStatus=null;
+function showStatus(){
+if(!lastStatus)return;
+const {s,foreignCheck,foreignError}=lastStatus;
+document.getElementById("status").textContent=
+t("LT tikrinimas: ")+
+new Date(s.last_check).toLocaleString(lang==="en"?"en-GB":"lt-LT")+
+t(" | Šaltiniai: ")+(s.checked_sources||[]).length+
+t(" | Klaidos: ")+(s.errors||[]).length+
+(foreignCheck?
+t(" | Užsienio tikrinimas: ")+
+new Date(foreignCheck).toLocaleString(lang==="en"?"en-GB":"lt-LT"):"")+
+t(" | Iš viso: ")+records.length+
+(foreignError?t(" | Užsienio duomenys neatnaujinti"):"");
+
+}
 async function load(){
 try{
 const base="https://raw.githubusercontent.com/VinylHunterLT/vinylhunterlt.github.io/main/";
@@ -344,23 +366,14 @@ if(!sr.ok)throw Error("Būsena nepasiekiama");
 
 const s=await sr.json();
 
-document.getElementById("status").textContent=
-"LT tikrinimas: "+
-new Date(s.last_check).toLocaleString("lt-LT")+
-" | Šaltiniai: "+(s.checked_sources||[]).length+
-" | Klaidos: "+(s.errors||[]).length+
-(foreignCheck?
-" | Užsienio tikrinimas: "+
-new Date(foreignCheck).toLocaleString("lt-LT"):"")+
-" | Iš viso: "+records.length+
-(foreignError?" | Užsienio duomenys neatnaujinti":"");
-
+lastStatus={s,foreignCheck,foreignError};showStatus();
 }catch(e){
 document.getElementById("status").textContent=
-"Nepavyko atnaujinti visų duomenų.";
+t("Nepavyko atnaujinti visų duomenų.");
 }
 }
 
+applyLanguage();
 load();
 setInterval(load,300000);
 </script>
