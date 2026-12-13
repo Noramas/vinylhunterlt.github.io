@@ -1,0 +1,37 @@
+name: Bandcamp test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,time
+          from urllib.request import Request,urlopen
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urlsplit
+          base="https://kastetas.bandcamp.com"
+          agent="VinylHunterLT/0.5"
+          def fetch(url):
+              with urlopen(Request(url,headers={"User-Agent":agent}),timeout=30) as r:
+                  if urlsplit(r.geturl()).hostname != urlsplit(url).hostname:
+                      raise RuntimeError("Unexpected redirect")
+                  return r.read().decode("utf-8","replace")
+          rules=fetch(base+"/robots.txt")
+          print(rules)
+          if not re.search(r"^User-agent:",rules,re.M|re.I):
+              raise RuntimeError("Invalid robots.txt")
+          robots=RobotFileParser()
+          robots.parse(rules.splitlines())
+          url=base+"/merch"
+          if not robots.can_fetch(agent,url):
+              raise RuntimeError("Restricted by robots.txt")
+          rate=robots.request_rate(agent)
+          time.sleep(max(10,robots.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
+          page=fetch(url)
+          for m in list(re.finditer(r'merch-grid-item|Sold Out|Remastered|merch-item',page,re.I))[:40]:
+              print(page[max(0,m.start()-350):m.start()+1500])
+          PY
