@@ -412427,7 +412427,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/giedre-akustiskai-vol-ii-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Giedre-Akustiskai-Vol.2.jpg",
-    "stock": 2,
+    "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -413624,7 +413624,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
-    "stock": 37,
+    "stock": 36,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -413971,24 +413971,6 @@
     "source": "LPManija",
     "url": "https://www.lpmanija.lt/produktas/solo-ansamblis-olos-black-vinyl-lp-vinilines-ploksteles-vinilai/",
     "image": "https://www.lpmanija.lt/wp-content/uploads/2023/03/solo-ansamblis-olos-1-viniline-plokstele.webp",
-    "first_seen": "2026-12-12T11:28:24.252365+00:00"
-  },
-  {
-    "id": "LPManija:8542",
-    "artist": "Ba.",
-    "album": "Nauto (LP) vinilinės plokštelės – vinilai",
-    "price": "38.25 €",
-    "price_value": 38.25,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "2022",
-    "record_label": "Sony Music Entertainment Finland Oy – none",
-    "source": "LPManija",
-    "url": "https://www.lpmanija.lt/produktas/ba-nauto-lp-vinilines-ploksteles-vinilai/",
-    "image": "https://www.lpmanija.lt/wp-content/uploads/2023/02/ba-nauto-1.webp",
     "first_seen": "2026-12-12T11:28:24.252365+00:00"
   },
   {
