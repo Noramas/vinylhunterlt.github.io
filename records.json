@@ -342743,25 +342743,6 @@
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
-    "id": "GreenLP:1998",
-    "artist": "Justinas Marcinkevičius",
-    "album": "Voro Vestuvės LP",
-    "price": "25.00 €",
-    "price_value": 25.0,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "GreenLP",
-    "url": "https://greenlp.lt/justinas-marcinkevicius-voro-vestuves-lp/",
-    "image": "https://greenlp.lt/wp-content/uploads/2024/10/Voro-vestuves.jpg",
-    "stock": 1,
-    "first_seen": "2026-12-12T13:13:10.759004+00:00"
-  },
-  {
     "id": "GreenLP:2012",
     "artist": "Adas",
     "album": "Playground LP",
@@ -345057,7 +345038,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/veronika-povilioniene-antologija-a-b-graziausios-giesmes-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Veronika-Povilioniene-Antologija-AB-Graziausios-Giesmes.jpg",
-    "stock": 11,
+    "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -346159,7 +346140,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
-    "stock": 41,
+    "stock": 40,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
