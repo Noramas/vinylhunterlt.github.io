@@ -80,6 +80,35 @@ h1{font-size:23px}
 .grid-view .info>small:first-child{margin-top:3px}
 .cover-placeholder{display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#a78a58;font-size:40px;background:radial-gradient(circle,#dfb875 0 7%,#222 8% 15%,#333 16% 17%,#222 18% 29%,#333 30% 31%,#222 32% 45%,#333 46% 47%,#222 48%);border:1px solid #444}
 button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #dfb875;outline-offset:3px}
+
+body{background:#101010}
+.brand-header{position:relative;isolation:isolate;overflow:hidden;padding:14px max(16px,calc((100% - 1400px)/2));background:linear-gradient(100deg,#181715,#101010)}
+.brand-header:before{content:"";position:absolute;z-index:-1;left:40%;top:-180px;width:460px;height:460px;border-radius:50%;background:radial-gradient(circle,#141414 0 2%,#b89553 2.5% 13%,#76603c 13.5% 15%,#151515 16% 20%,transparent 21%),repeating-radial-gradient(circle,#242424 0 1px,#111 2px 5px);transform:rotate(-20deg) scaleY(.65);opacity:.65;mask-image:linear-gradient(90deg,transparent,#000 25%,#000 70%,transparent)}
+.brand svg{width:48px;height:48px}
+.catalog-nav{max-width:1432px;margin:auto;padding:12px 16px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.catalog-nav nav{padding:0;gap:6px;max-width:100%;flex-shrink:0}
+.catalog-nav nav+nav{border-left:1px solid #444;padding-left:12px}
+.catalog-nav button{padding:9px 12px;font-size:13px;border-radius:9px}
+.catalog-nav .viewbuttons{margin-left:auto}
+.viewbuttons button.active{background:#211c13;color:#dfb875;box-shadow:inset 0 0 0 1px #dfb875}
+main{max-width:1432px;padding:12px 16px}
+.searchbar{display:grid;grid-template-columns:minmax(200px,2fr) minmax(240px,1.8fr) minmax(160px,1fr);gap:10px;align-items:start}
+.searchfield{position:relative;color:#dfb875}
+.searchfield svg{position:absolute;left:12px;top:11px;pointer-events:none}
+.searchfield input{padding-left:38px}
+.searchbar input,.searchbar select{height:42px;font-size:14px;padding-top:8px;padding-bottom:8px}
+.searchbar .filters{margin:0;grid-template-columns:minmax(90px, .7fr) minmax(130px,1fr)}
+.searchbar .shops{margin:0;min-height:42px;padding:11px;font-size:13px}
+.viewbar{border-top:1px solid #282828;border-bottom:1px solid #282828;margin:12px 0;padding:8px 0;flex-wrap:wrap}
+.viewbar p{margin:0}
+#count{font-weight:bold;font-size:15px}
+#status{font-size:11px}
+.grid-view .record{background:linear-gradient(145deg,#222,#171717);padding:12px;border-radius:14px}
+.grid-view .cover{object-fit:contain;background:#151515}
+.grid-view .link{background:#211c13;color:#dfb875;border:1px solid #dfb875}
+.grid-view .link:hover{background:#dfb875;color:#141414}
+@media(max-width:1050px){.catalog-nav{gap:8px}.catalog-nav .viewbuttons{margin-left:0}.searchbar{grid-template-columns:1fr 1fr}.searchfield{grid-column:1/-1}}
+@media(max-width:600px){.brand-header:before{opacity:.3}.brand svg{width:40px;height:40px}.catalog-nav{padding:8px 10px 0;gap:7px}.catalog-nav nav{flex-shrink:1;overflow:auto}.catalog-nav nav+nav{border:0;padding:0}.catalog-nav button{padding:8px;font-size:12px}main{padding:10px}.searchbar{grid-template-columns:1fr;gap:6px}.searchfield{grid-column:auto}.viewbar{gap:5px}.grid-view .record{padding:8px}}
 </style>
 </head>
 <body>
@@ -89,7 +118,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="language-buttons"><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div>
 </header>
 
-<nav>
+<div class="catalog-nav"><nav>
 <button class="active" onclick="setCountry('lt',this)" data-i18n="🇱🇹 Lietuviškos">🇱🇹 Lietuviškos</button>
 <button onclick="setCountry('foreign',this)" data-i18n="🌍 Užsienio">🌍 Užsienio</button>
 <button onclick="setCountry('all',this)" data-i18n="Visos">Visos</button>
@@ -102,11 +131,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 <button onclick="setType('naudoti',this)" data-i18n="Naudotos">Naudotos</button>
 <button onclick="setType('anonsai',this)" data-i18n="Anonsai">Anonsai</button>
 <button onclick="setType('discount',this)" data-i18n="Atpigusios">Atpigusios</button>
-</nav>
+</nav><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
 
 <main>
 
-<input id="search" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render()">
+<div class="searchbar"><div class="searchfield"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render()"></div>
 
 <div class="filters">
 <input id="maxprice" type="number" min="0" data-placeholder="Kaina iki €" placeholder="Kaina iki €" oninput="render()">
@@ -120,9 +149,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 
 <details class="shops"><summary id="shopSummary" data-i18n="Parduotuvės: visos">Parduotuvės: visos</summary>
 <label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
-<div id="shopOptions"></div></details>
-<p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p>
-<div class="viewbar"><p id="count"></p><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
+<div id="shopOptions"></div></details></div>
+<div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
 <div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button>
 
