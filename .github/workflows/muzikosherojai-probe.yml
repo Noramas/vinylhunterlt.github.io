@@ -1,0 +1,49 @@
+name: Muzikos herojai catalog test
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,time
+          from html import unescape
+          from urllib.request import Request,urlopen
+          from urllib.parse import urljoin,urlsplit
+          from urllib.robotparser import RobotFileParser
+          base="https://www.muzikosherojai.lt"
+          agent="VinylHunterLT/0.5"
+          def fetch(url):
+              with urlopen(Request(url,headers={"User-Agent":agent}),timeout=30) as r:
+                  if urlsplit(r.geturl()).hostname != urlsplit(base).hostname:
+                      raise RuntimeError("Unexpected redirect")
+                  return r.read().decode("utf-8","replace")
+          rules=fetch(base+"/robots.txt")
+          if not re.search(r"^User-agent:",rules,re.M|re.I):
+              raise RuntimeError("Invalid robots.txt")
+          robots=RobotFileParser()
+          robots.parse(rules.splitlines())
+          rate=robots.request_rate(agent)
+          delay=max(10,robots.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          for path in ("/","/parduotuve/","/kastetas/"):
+              url=base+path
+              if not robots.can_fetch(agent,url):
+                  print("RESTRICTED",url)
+                  continue
+              time.sleep(delay)
+              try:
+                  page=fetch(url)
+              except Exception as e:
+                  print("ERROR",url,repr(e))
+                  continue
+              print("PAGE",url)
+              for href,title in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',page,re.S|re.I):
+                  label=" ".join(unescape(re.sub(r"<[^>]+>","",title)).split())
+                  if label and urlsplit(urljoin(url,href)).hostname==urlsplit(base).hostname:
+                      print("LINK",href,label[:180])
+              for classes,card in re.findall(r'<li\b[^>]*class="([^"]*\btype-product\b[^"]*)"[^>]*>(.*?)</li>',page,re.S):
+                  print("PRODUCT",classes,card[:2500])
+          PY
