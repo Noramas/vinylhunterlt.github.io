@@ -410620,7 +410620,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/solo-ansamblis-olos-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Solo-Snsamblis-Olos.jpg",
-    "stock": 15,
+    "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -412065,25 +412065,6 @@
     "url": "https://greenlp.lt/thundertale-kauno-valstybineje-filharmonijoje-su-vdu-styginiu-kvertetu-magnus-vakaras-tylus-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/12/Thundertale-Vakaras-Tylus.jpg",
     "stock": 11,
-    "first_seen": "2026-12-12T13:13:10.759004+00:00"
-  },
-  {
-    "id": "GreenLP:13047",
-    "artist": "Rinkinys",
-    "album": "Šventų Kalėdų Žvaigždės – Linksmos Kalėdos  LP",
-    "price": "24.99 €",
-    "price_value": 24.99,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "GreenLP",
-    "url": "https://greenlp.lt/rinkinys-sventu-kaledu-zvaigzdes-linksmos-kaledos-lp/",
-    "image": "https://greenlp.lt/wp-content/uploads/2025/12/Linksmos-Kaledos.jpg",
-    "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -415190,24 +415171,6 @@
     "source": "LPManija",
     "url": "https://www.lpmanija.lt/produktas/g-k-g-blues-cats-g-k-g-bliuzo-katinai-limited-edition-lp/",
     "image": "https://www.lpmanija.lt/wp-content/uploads/2026/10/g.k.g.-blues-cats-g.k.g.-bliuzo-katinai-1.webp",
-    "first_seen": "2026-12-12T11:28:24.252365+00:00"
-  },
-  {
-    "id": "LPManija:41682",
-    "artist": "Gabrielė Vilkickytė",
-    "album": "Vilko švelnumas (Reissue) (LP)",
-    "price": "42.50 €",
-    "price_value": 42.5,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Creative Industries – none",
-    "source": "LPManija",
-    "url": "https://www.lpmanija.lt/produktas/gabriele-vilkickyte-vilko-svelnumas-reissue-lp/",
-    "image": "https://www.lpmanija.lt/wp-content/uploads/2026/11/gabriele-vilkickyte-vilko-svelnumas-1.webp",
     "first_seen": "2026-12-12T11:28:24.252365+00:00"
   },
   {
