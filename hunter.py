@@ -202,6 +202,10 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "Muzikumas":
+        from muzikumas import check_muzikumas
+        return check_muzikumas(source)
+
     if source["name"] == "Vinyloteka":
         from vinyloteka import check_vinyloteka
         return check_vinyloteka(source)
@@ -383,7 +387,7 @@ def main():
         if not source.get("enabled"):
             continue
 
-        if source["name"] in ("Vinilo namai", "Vinyloteka", "iMuzika"):
+        if source["name"] in ("Vinilo namai", "Vinyloteka", "iMuzika", "Muzikumas"):
             last = source_attempts.get(source["name"])
             if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < (43200 if source["name"] in ("Vinyloteka", "iMuzika") else 18000):
                 skipped.append(source["name"])
