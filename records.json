@@ -412106,25 +412106,6 @@
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
-    "id": "GreenLP:14086",
-    "artist": "Saulius Mykolaitis",
-    "album": "Mykolaitis  LP",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "GreenLP",
-    "url": "https://greenlp.lt/saulius-mykolaitis-mykolaitis-lp/",
-    "image": "https://greenlp.lt/wp-content/uploads/2026/01/Mykolaitis.jpg",
-    "stock": 1,
-    "first_seen": "2026-12-12T13:13:10.759004+00:00"
-  },
-  {
     "id": "GreenLP:14305",
     "artist": "Agota Zdanavičiūtė ir Kristijonas Lučinskas",
     "album": "Ūkas  LP",
@@ -412391,25 +412372,6 @@
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
-    "id": "GreenLP:14807",
-    "artist": "Giedrė",
-    "album": "Akustiškai Vol. II LP",
-    "price": "30.00 €",
-    "price_value": 30.0,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "GreenLP",
-    "url": "https://greenlp.lt/giedre-akustiskai-vol-ii-lp/",
-    "image": "https://greenlp.lt/wp-content/uploads/2026/02/Giedre-Akustiskai-Vol.2.jpg",
-    "stock": 1,
-    "first_seen": "2026-12-12T13:13:10.759004+00:00"
-  },
-  {
     "id": "GreenLP:14909",
     "artist": "ARGO",
     "album": "Nežinomas Argo/Unknown Argo LP",
@@ -412634,7 +412596,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/rinkinys-lrt-opus-pilnatis-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/LRT-Opus-Pilnatis-2.jpg",
-    "stock": 10,
+    "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -413546,7 +413508,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/garbanotas-vieta-ir-laikas-nesvarbu-ir-uzsimerke-susitiksim-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Garbanotas-Vieta-ir-Laikas-Nesvarbu-ir-Uzsimerke-Susitiksim.jpg",
-    "stock": 71,
+    "stock": 70,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -413641,7 +413603,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/jovani-noriu-sokt-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Jovani-Noriu-Sokt.jpg",
-    "stock": 194,
+    "stock": 193,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
