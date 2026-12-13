@@ -40,5 +40,10 @@
     "name": "Vinyloteka",
     "url": "https://vinyloteka.lt/",
     "enabled": true
+  },
+  {
+    "name": "Muzikumas",
+    "url": "https://muzikumas.lt/vinilines-ploksteles/",
+    "enabled": true
   }
 ]
