@@ -9,6 +9,10 @@ AGENT = "VinylHunterLT/0.5"
 SHOPS = [
     ("G&G Sindikatas", "G&G Sindikatas", "https://atributika.sindikatas.com/parduotuve/"),
     ("Muzikos herojai", "Kastetas", "https://www.muzikosherojai.lt/kastetas/"),
+    ("Muzikos herojai", "Giedrė", "https://www.muzikosherojai.lt/giedre/"),
+    ("Muzikos herojai", "Baltic Balkan", "https://www.muzikosherojai.lt/baltic-balkan/"),
+    ("Muzikos herojai", "Happyendless", "https://www.muzikosherojai.lt/happyendless/"),
+    ("Muzikos herojai", "SHWR", "https://www.muzikosherojai.lt/shwr/"),
 ]
 
 def fetch(url):
@@ -20,6 +24,7 @@ def fetch(url):
 def check_artists(source):
     records = {}
     for seller, artist, start in SHOPS:
+        time.sleep(10)
         base = urlsplit(start)
         rules = fetch(base.scheme + "://" + base.netloc + "/robots.txt")
         if not re.search(r"^User-agent:", rules, re.M | re.I):
