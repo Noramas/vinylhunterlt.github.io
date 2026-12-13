@@ -41,6 +41,18 @@ footer{text-align:center;padding:25px;color:#888;font-size:12px}
 .record{gap:10px;padding:12px}
 h1{font-size:23px}
 }
+.viewbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:12px 0}
+.viewbuttons{display:flex;gap:5px}
+.viewbuttons button{padding:9px 12px}
+#results.grid-view{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.grid-view .record{flex-direction:column;gap:8px;margin:0;padding:12px;min-width:0}
+.grid-view .cover{width:100%;height:auto;aspect-ratio:1;object-fit:cover}
+.grid-view .info{display:flex;flex-direction:column;align-items:flex-start;width:100%;overflow-wrap:anywhere}
+.grid-view .link{margin-top:auto;width:100%;text-align:center}
+.grid-view .info h3{font-size:16px}
+.grid-view .info p{font-size:14px}
+@media(max-width:800px){#results.grid-view{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){#results.grid-view{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.grid-view .record{padding:9px}.grid-view .link{font-size:12px;padding:9px 5px}}
 </style>
 </head>
 <body>
@@ -83,7 +95,7 @@ h1{font-size:23px}
 <label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
 <div id="shopOptions"></div></details>
 <p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p>
-<p id="count"></p>
+<div class="viewbar"><p id="count"></p><div class="viewbuttons"><button id="viewList" onclick="setView('list')" data-i18n="☰ Sąrašas">☰ Sąrašas</button><button id="viewGrid" onclick="setView('grid')" data-i18n="▦ Tinklelis">▦ Tinklelis</button></div></div>
 <div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button>
 
@@ -95,12 +107,15 @@ VINYL HUNTER LT © 2026<br>
 </footer>
 
 <script>
-const translations={"Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
+const translations={"☰ Sąrašas":"☰ List","▦ Tinklelis":"▦ Grid","Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
 let lang="lt";try{if(localStorage.getItem("vhLang")==="en")lang="en";}catch{}
 function t(s){return lang==="en"?(translations[s]||s):s;}
 function applyLanguage(){document.documentElement.lang=lang;document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));document.querySelectorAll("[data-placeholder]").forEach(e=>e.placeholder=t(e.dataset.placeholder));document.getElementById("langLT").classList.toggle("active",lang==="lt");document.getElementById("langEN").classList.toggle("active",lang==="en");}
 function setLanguage(value){lang=value;try{localStorage.setItem("vhLang",lang);}catch{}applyLanguage();updateShops();render();showStatus();}
 
+let view="list";try{if(localStorage.getItem("vhView")==="grid")view="grid";}catch{}
+function applyView(){document.getElementById("results").classList.toggle("grid-view",view==="grid");for(const [id,value] of [["viewList","list"],["viewGrid","grid"]]){const b=document.getElementById(id);b.classList.toggle("active",view===value);b.setAttribute("aria-pressed",String(view===value));}}
+function setView(value){view=value;try{localStorage.setItem("vhView",view);}catch{}applyView();}
 let records=[];
 let country="lt";
 let category="all";
@@ -233,7 +248,7 @@ results.insertAdjacentHTML("beforeend",items.map(r=>`
 ${safeUrl(r.image)?`
 <img class="cover" loading="lazy" decoding="async" referrerpolicy="no-referrer"
 src="${safeUrl(r.image)}"
-alt=t("Albumo viršelis")>`:""}
+alt="${t("Albumo viršelis")}">`:""}
 
 <div class="info">
 
@@ -374,6 +389,7 @@ t("Nepavyko atnaujinti visų duomenų.");
 }
 
 applyLanguage();
+applyView();
 load();
 setInterval(load,300000);
 </script>
