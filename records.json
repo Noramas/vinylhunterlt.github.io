@@ -348549,8 +348549,8 @@
     "id": "iMuzika:96948",
     "artist": "JESSICA SHY",
     "album": "LIEPA 1LP",
-    "price": "99.00 €",
-    "price_value": 99.0,
+    "price": "125.00 €",
+    "price_value": 125.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -348561,7 +348561,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/96948-jessica-shy-liepa-1lp-2300000009163.html",
     "image": "https://www.imuzika.lt/42716-home_default/jessica-shy-liepa-1lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "99.00 €",
+    "price_changed_at": "2026-12-13T03:01:10.941537+00:00"
   },
   {
     "id": "iMuzika:96947",
