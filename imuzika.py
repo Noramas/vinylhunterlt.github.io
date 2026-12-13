@@ -26,7 +26,8 @@ class ProductParser(HTMLParser):
                 "url": "",
                 "image": "",
                 "price": "",
-                "available": False
+                "available": False,
+                "text": []
             }
 
         if self.current is None:
