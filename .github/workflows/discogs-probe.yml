@@ -7,23 +7,29 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Test official API
+      - name: Test seller inventory schema
         env:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
         run: |
           python - <<'PY'
-          import os, json, urllib.request, urllib.error, time
-          token = os.environ.get("DISCOGS_TOKEN")
-          if not token:
-              raise SystemExit("DISCOGS_TOKEN missing")
-          for path in ["/oauth/identity", "/database/search?artist=Depeche%20Mode&release_title=Violator&type=release&per_page=1", "/marketplace/stats/1"]:
-              req = urllib.request.Request("https://api.discogs.com"+path, headers={"Authorization":"Discogs token="+token,"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
-              try:
-                  with urllib.request.urlopen(req, timeout=30) as response:
-                      data=json.load(response)
-                      print(path.split("?")[0], "HTTP", response.status, "fields:", ", ".join(sorted(data.keys())))
-              except urllib.error.HTTPError as e:
-                  print(path.split("?")[0], "HTTP", e.code)
-                  raise SystemExit(1)
-              time.sleep(2)
+          import os,json,urllib.request,urllib.parse,urllib.error,time
+          token=os.environ["DISCOGS_TOKEN"]
+          def get(path):
+              req=urllib.request.Request("https://api.discogs.com"+path,headers={"Authorization":"Discogs token="+token,"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
+              with urllib.request.urlopen(req,timeout=30) as r:
+                  return json.load(r)
+          identity=get("/oauth/identity")
+          time.sleep(2)
+          try:
+              data=get("/users/"+urllib.parse.quote(identity["username"],safe="")+"/inventory?status=For%20Sale&per_page=5")
+          except urllib.error.HTTPError as e:
+              print("Inventory HTTP",e.code)
+              raise SystemExit(1)
+          print("Inventory HTTP 200; fields:",sorted(data.keys()))
+          listings=data.get("listings",[])
+          print("Sample count:",len(listings))
+          for item in listings[:1]:
+              print("Listing fields:",sorted(item.keys()))
+              for key in ("release","price"):
+                  print(key,"fields:",sorted(item.get(key,{}).keys()))
           PY
