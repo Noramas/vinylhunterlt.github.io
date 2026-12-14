@@ -8599,24 +8599,6 @@
     "first_seen": "2026-12-13T09:18:33.051399+00:00"
   },
   {
-    "id": "iMuzika:9350",
-    "artist": "DEPECHE MODE",
-    "album": "SOME GREAT REWARD 1LP",
-    "price": "31.50 €",
-    "price_value": 31.5,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/9350-depeche-mode-some-great-reward-lp-0889853300112.html",
-    "image": "https://www.imuzika.lt/6780-home_default/depeche-mode-some-great-reward-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
     "id": "iMuzika:9325",
     "artist": "AC/DC",
     "album": "LIVE 2LP",
@@ -8908,8 +8890,8 @@
     "id": "iMuzika:101713",
     "artist": "VARIOUS ARTISTS",
     "album": "THE HUNGER GAMES: SUNRISE ON THE REAPING - THE ALBUM 2LP",
-    "price": "55.00 €",
-    "price_value": 55.0,
+    "price": "49.50 €",
+    "price_value": 49.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -8920,7 +8902,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101713-various-artists-the-hunger-games-sunrise-on-the-reaping-the-album-2lp-0881061327226.html",
     "image": "https://www.imuzika.lt/61041-home_default/various-artists-the-hunger-games-sunrise-on-the-reaping-the-album-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "55.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101702",
@@ -12958,8 +12942,8 @@
     "id": "iMuzika:101915",
     "artist": "PRODIGY",
     "album": "BREATHE (30 YEARS EDITION) 12IN",
-    "price": "25.00 €",
-    "price_value": 25.0,
+    "price": "22.50 €",
+    "price_value": 22.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -12970,7 +12954,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/101915-prodigy-breathe-30-years-edition-12in-0191404167014.html",
     "image": "https://www.imuzika.lt/61420-home_default/prodigy-breathe-30-years-edition-12in.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "25.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101913",
@@ -14629,24 +14615,6 @@
     "first_seen": "2026-12-13T09:18:33.051399+00:00"
   },
   {
-    "id": "iMuzika:6023",
-    "artist": "DEPECHE MODE",
-    "album": "A BROKEN FRAME 1LP",
-    "price": "29.70 €",
-    "price_value": 29.7,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/6023-depeche-mode-a-broken-frame-lp-0889853299317.html",
-    "image": "https://www.imuzika.lt/4055-home_default/depeche-mode-a-broken-frame-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
     "id": "iMuzika:6022",
     "artist": "DEPECHE MODE",
     "album": "101 2LP",
@@ -14866,8 +14834,8 @@
     "id": "iMuzika:101835",
     "artist": "TALKING HEADS",
     "album": "FEAR OF MUSIC 2LP",
-    "price": "47.00 €",
-    "price_value": 47.0,
+    "price": "42.30 €",
+    "price_value": 42.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -14878,14 +14846,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101835-talking-heads-fear-of-music-2lp-0603497807895.html",
     "image": "https://www.imuzika.lt/61285-home_default/talking-heads-fear-of-music-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "47.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101830",
     "artist": "MADONNA",
     "album": "EVITA (THE COMPLETE MOTION PICTURE SOUNDTRACK / RED VINYL) 3LP",
-    "price": "65.00 €",
-    "price_value": 65.0,
+    "price": "58.50 €",
+    "price_value": 58.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -14896,14 +14866,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101830-madonna-evita-the-complete-motion-picture-soundtrack-red-vinyl-3lp-0603497860623.html",
     "image": "https://www.imuzika.lt/61280-home_default/madonna-evita-the-complete-motion-picture-soundtrack-red-vinyl-3lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "65.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101829",
     "artist": "PHIL COLLINS",
     "album": "NO JACKET REQUIRED 1LP",
-    "price": "33.00 €",
-    "price_value": 33.0,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -14914,14 +14886,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101829-phil-collins-no-jacket-required-1lp-0603497803217.html",
     "image": "https://www.imuzika.lt/61279-home_default/phil-collins-no-jacket-required-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101828",
     "artist": "EVA CASSIDY",
     "album": "JAZZED 1LP",
-    "price": "33.00 €",
-    "price_value": 33.0,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -14932,14 +14906,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101828-eva-cassidy-jazzed-1lp-0739341012785.html",
     "image": "https://www.imuzika.lt/61278-home_default/eva-cassidy-jazzed-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101827",
     "artist": "PHIL COLLINS",
     "album": "THE ESSENTIAL GOING BACK 1LP",
-    "price": "33.00 €",
-    "price_value": 33.0,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -14950,7 +14926,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101827-phil-collins-the-essential-going-back-1lp-0603497801879.html",
     "image": "https://www.imuzika.lt/61277-home_default/phil-collins-the-essential-going-back-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101826",
@@ -14974,8 +14952,8 @@
     "id": "iMuzika:101824",
     "artist": "KOVACS",
     "album": "STATIC TEARS (RED TRANSLUCENT VINYL) 1LP",
-    "price": "47.00 €",
-    "price_value": 47.0,
+    "price": "42.30 €",
+    "price_value": 42.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -14986,14 +14964,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101824-kovacs-static-tears-red-translucent-vinyl-1lp-1200214910884.html",
     "image": "https://www.imuzika.lt/61274-home_default/kovacs-static-tears-red-translucent-vinyl-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "47.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101822",
     "artist": "PHIL COLLINS",
     "album": "FACE VALUE 1LP",
-    "price": "33.00 €",
-    "price_value": 33.0,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15004,7 +14984,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101822-phil-collins-face-value-1lp-0603497802074.html",
     "image": "https://www.imuzika.lt/61272-home_default/phil-collins-face-value-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101821",
@@ -15028,8 +15010,8 @@
     "id": "iMuzika:101817",
     "artist": "PHIL COLLINS",
     "album": "BOTH SIDES 2LP",
-    "price": "45.00 €",
-    "price_value": 45.0,
+    "price": "40.50 €",
+    "price_value": 40.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15040,7 +15022,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101817-phil-collins-both-sides-2lp-0603497803231.html",
     "image": "https://www.imuzika.lt/61265-home_default/phil-collins-both-sides-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "45.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101815",
@@ -15082,8 +15066,8 @@
     "id": "iMuzika:101813",
     "artist": "SLIPKNOT",
     "album": "WE ARE NOT YOUR KIND-COLOURED 2LP",
-    "price": "47.00 €",
-    "price_value": 47.0,
+    "price": "42.30 €",
+    "price_value": 42.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15094,7 +15078,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101813-slipknot-we-are-not-your-kind-coloured-2lp-0016861741044.html",
     "image": "https://www.imuzika.lt/61252-home_default/slipknot-we-are-not-your-kind-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "47.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101812",
@@ -15118,8 +15104,8 @@
     "id": "iMuzika:101811",
     "artist": "PHIL COLLINS",
     "album": "TESTIFY 2LP",
-    "price": "45.00 €",
-    "price_value": 45.0,
+    "price": "40.50 €",
+    "price_value": 40.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15130,7 +15116,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101811-phil-collins-testify-2lp-0603497803248.html",
     "image": "https://www.imuzika.lt/61248-home_default/phil-collins-testify-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "45.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101808",
@@ -15154,8 +15142,8 @@
     "id": "iMuzika:101805",
     "artist": "AMIRA ELFEKY",
     "album": "IT WAS ONLY A DREAM 1LP",
-    "price": "35.00 €",
-    "price_value": 35.0,
+    "price": "31.50 €",
+    "price_value": 31.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15166,14 +15154,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101805-amira-elfeky-it-was-only-a-dream-1lp-0075678589898.html",
     "image": "https://www.imuzika.lt/61237-home_default/amira-elfeky-it-was-only-a-dream-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "35.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101802",
     "artist": "AMIRA ELFEKY",
     "album": "IT WAS ONLY A DREAM (PINK & WHITE VINYL) 1LP",
-    "price": "39.00 €",
-    "price_value": 39.0,
+    "price": "35.10 €",
+    "price_value": 35.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15184,14 +15174,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101802-amira-elfeky-it-was-only-a-dream-pink-white-vinyl-1lp-0075678584329.html",
     "image": "https://www.imuzika.lt/61234-home_default/amira-elfeky-it-was-only-a-dream-pink-white-vinyl-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "39.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101801",
     "artist": "KOVACS",
     "album": "STATIC TEARS 1LP",
-    "price": "35.00 €",
-    "price_value": 35.0,
+    "price": "31.50 €",
+    "price_value": 31.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15202,7 +15194,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101801-kovacs-static-tears-1lp-1200214790943.html",
     "image": "https://www.imuzika.lt/61229-home_default/kovacs-static-tears-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "35.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101798",
@@ -15220,24 +15214,6 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101798-roxette-pearls-of-passion-40th-anniversary-edition-marbled-vinyl-2lp-0198830941850.html",
     "image": "https://www.imuzika.lt/61226-home_default/roxette-pearls-of-passion-40th-anniversary-edition-marbled-vinyl-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
-    "id": "iMuzika:101796",
-    "artist": "PHIL COLLINS",
-    "album": "...BUT SERIOUSLY 2LP",
-    "price": "42.00 €",
-    "price_value": 42.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/101796-phil-collins-but-seriously-2lp-0603497803224.html",
-    "image": "https://www.imuzika.lt/61220-home_default/phil-collins-but-seriously-2lp.webp",
     "first_seen": "2026-12-13T09:18:33.051399+00:00"
   },
   {
@@ -15262,8 +15238,8 @@
     "id": "iMuzika:101793",
     "artist": "PHIL COLLINS",
     "album": "HELLO, I MUST BE GOING! 1LP",
-    "price": "33.00 €",
-    "price_value": 33.0,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15274,7 +15250,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101793-phil-collins-hello-i-must-be-going-1lp-0603497803200.html",
     "image": "https://www.imuzika.lt/61213-home_default/phil-collins-hello-i-must-be-going-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101792",
@@ -15298,8 +15276,8 @@
     "id": "iMuzika:101791",
     "artist": "EVA CASSIDY",
     "album": "JAZZED (DELUXE EDITION / 45 RPM) 2LP",
-    "price": "39.00 €",
-    "price_value": 39.0,
+    "price": "35.10 €",
+    "price_value": 35.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15310,14 +15288,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101791-eva-cassidy-jazzed-deluxe-edition-45-rpm-2lp-0739341012884.html",
     "image": "https://www.imuzika.lt/61208-home_default/eva-cassidy-jazzed-deluxe-edition-45-rpm-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "39.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101574",
     "artist": "GOJIRA",
     "album": "MAGMA (BLACK & BROWN VINYL) 1LP",
-    "price": "37.00 €",
-    "price_value": 37.0,
+    "price": "33.30 €",
+    "price_value": 33.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15328,7 +15308,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101574-gojira-magma-black-brown-vinyl-1lp-0075678581618.html",
     "image": "https://www.imuzika.lt/60768-home_default/gojira-magma-black-brown-vinyl-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "37.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:99494",
@@ -15784,8 +15766,8 @@
     "id": "iMuzika:56732",
     "artist": "HANS ZIMMER AND JAMES NEWTON HOWARD",
     "album": "THE DARK KNIGHT (ORIGINAL MOTION PICTURE SOUNDTRACK) 2LP",
-    "price": "49.00 €",
-    "price_value": 49.0,
+    "price": "44.10 €",
+    "price_value": 44.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -15796,7 +15778,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/56732-zimmer-hans-and-james-newton-howard-the-dark-knight-original-motion-picture-soundtrack-2lp-0603497843879.html",
     "image": "https://www.imuzika.lt/13181-home_default/zimmer-hans-and-james-newton-howard-the-dark-knight-original-motion-picture-soundtrack-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "49.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:56710",
@@ -16576,8 +16560,8 @@
     "id": "iMuzika:101785",
     "artist": "JAMES HORNER",
     "album": "ALIENS (OPAQUE SILVER VINYL) 1LP",
-    "price": "40.00 €",
-    "price_value": 40.0,
+    "price": "36.00 €",
+    "price_value": 36.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -16588,7 +16572,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101785-james-horner-aliens-opaque-silver-vinyl-1lp-0888072781313.html",
     "image": "https://www.imuzika.lt/61129-home_default/james-horner-aliens-opaque-silver-vinyl-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "40.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101783",
@@ -16774,8 +16760,8 @@
     "id": "iMuzika:97534",
     "artist": "U2",
     "album": "CARNAVAL DE LUZ (INDIE POWDER ROSE PINK VINYL) 1LP",
-    "price": "43.00 €",
-    "price_value": 43.0,
+    "price": "38.70 €",
+    "price_value": 38.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -16786,14 +16772,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/97534-u2-carnaval-de-luz-indie-powder-rose-pink-vinyl-1lp-0881061127093.html",
     "image": "https://www.imuzika.lt/44845-home_default/u2-carnaval-de-luz-indie-powder-rose-pink-vinyl-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "43.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:97528",
     "artist": "DEF LEPPARD",
     "album": "THE VINYL COLLECTION: VOLUME 4 11LP",
-    "price": "249.00 €",
-    "price_value": 249.0,
+    "price": "224.10 €",
+    "price_value": 224.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -16804,7 +16792,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-box/97528-def-leppard-the-vinyl-collection-volume-4-11lp-0602435872575.html",
     "image": "https://www.imuzika.lt/44839-home_default/def-leppard-the-vinyl-collection-volume-4-11lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "249.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:97194",
@@ -17224,8 +17214,8 @@
     "id": "iMuzika:101662",
     "artist": "TRENTEMØLLER",
     "album": "TRENTEMØLLER 1LP",
-    "price": "32.00 €",
-    "price_value": 32.0,
+    "price": "28.80 €",
+    "price_value": 28.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -17236,7 +17226,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101662-trentemoller-trentemoller-1lp-4250382456520.html",
     "image": "https://www.imuzika.lt/60977-home_default/trentemoller-trentemoller-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "32.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101660",
@@ -17362,24 +17354,6 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/96156-fka-twigs-lp1-1lp-0889030011817.html",
     "image": "https://www.imuzika.lt/41691-home_default/fka-twigs-lp1-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
-    "id": "iMuzika:87998",
-    "artist": "SLAYYYTER",
-    "album": "WOR$T GIRL IN AMERICA 1LP",
-    "price": "29.70 €",
-    "price_value": 29.7,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/87998-slayyyter-wor-t-girl-in-america-1lp-0199584191515.html",
-    "image": "https://www.imuzika.lt/34986-home_default/slayyyter-wor-t-girl-in-america-1lp.webp",
     "first_seen": "2026-12-13T09:18:33.051399+00:00"
   },
   {
@@ -17566,8 +17540,8 @@
     "id": "iMuzika:97533",
     "artist": "U2",
     "album": "CARNAVAL DE LUZ (LIMITED DELUXE BOX) 3LP",
-    "price": "110.00 €",
-    "price_value": 110.0,
+    "price": "99.00 €",
+    "price_value": 99.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -17578,7 +17552,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-box/97533-u2-carnaval-de-luz-limited-deluxe-box-3lp-0881061127086.html",
     "image": "https://www.imuzika.lt/44844-home_default/u2-carnaval-de-luz-limited-deluxe-box-3lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "110.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:86650",
@@ -18232,8 +18208,8 @@
     "id": "iMuzika:101706",
     "artist": "U2",
     "album": "CARNAVAL DE LUZ (VINYL VARIANT) 1LP",
-    "price": "49.00 €",
-    "price_value": 49.0,
+    "price": "44.10 €",
+    "price_value": 44.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -18244,7 +18220,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101706-u2-carnaval-de-luz-vinyl-variant-1lp-0881061127123.html",
     "image": "https://www.imuzika.lt/61030-home_default/u2-carnaval-de-luz-vinyl-variant-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "49.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101701",
@@ -18322,8 +18300,8 @@
     "id": "iMuzika:101685",
     "artist": "CARMEN MCRAE",
     "album": "BIRDS OF A FEATHER 1LP",
-    "price": "36.00 €",
-    "price_value": 36.0,
+    "price": "32.40 €",
+    "price_value": 32.4,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -18334,7 +18312,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101685-carmen-mcrae-birds-of-a-feather-1lp-0199957337519.html",
     "image": "https://www.imuzika.lt/61028-home_default/carmen-mcrae-birds-of-a-feather-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "36.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101681",
@@ -18448,8 +18428,8 @@
     "id": "iMuzika:101621",
     "artist": "IRON SAVIOR",
     "album": "DEATHBRINGER 2LP",
-    "price": "34.00 €",
-    "price_value": 34.0,
+    "price": "30.60 €",
+    "price_value": 30.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -18460,14 +18440,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101621-iron-savior-deathbringer-2lp-8024391160831.html",
     "image": "https://www.imuzika.lt/60864-home_default/iron-savior-deathbringer-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "34.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101577",
     "artist": "DANIELE LUPPI",
     "album": "WILMA 1LP",
-    "price": "39.00 €",
-    "price_value": 39.0,
+    "price": "35.10 €",
+    "price_value": 35.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -18478,7 +18460,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101577-daniele-luppi-wilma-1lp-0881061458630.html",
     "image": "https://www.imuzika.lt/60771-home_default/daniele-luppi-wilma-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "39.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101337",
@@ -18502,8 +18486,8 @@
     "id": "iMuzika:97541",
     "artist": "SPACEY JANE",
     "album": "EXIT WOUNDS 1LP",
-    "price": "33.00 €",
-    "price_value": 33.0,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -18514,14 +18498,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/97541-spacey-jane-exit-wounds-1lp-0888072824096.html",
     "image": "https://www.imuzika.lt/44852-home_default/spacey-jane-exit-wounds-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:97532",
     "artist": "U2",
     "album": "CARNAVAL DE LUZ 1LP",
-    "price": "42.00 €",
-    "price_value": 42.0,
+    "price": "37.80 €",
+    "price_value": 37.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -18532,7 +18518,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/97532-u2-carnaval-de-luz-1lp-0881061127000.html",
     "image": "https://www.imuzika.lt/44843-home_default/u2-carnaval-de-luz-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "42.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:96474",
@@ -19726,8 +19714,8 @@
     "id": "iMuzika:101942",
     "artist": "JACKSON, MICHAEL",
     "album": "INVINCIBLE 2LP",
-    "price": "39.00 €",
-    "price_value": 39.0,
+    "price": "35.10 €",
+    "price_value": 35.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -19738,14 +19726,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101942-jackson-michael-invincible-2lp-0199584636818.html",
     "image": "https://www.imuzika.lt/61562-home_default/jackson-michael-invincible-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "39.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101904",
     "artist": "CLASH",
     "album": "THE WORLD ACCORDING TO THE CLASH 1LP",
-    "price": "27.00 €",
-    "price_value": 27.0,
+    "price": "24.30 €",
+    "price_value": 24.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -19756,7 +19746,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/101904-clash-the-world-according-to-the-clash-1lp-0196587757311.html",
     "image": "https://www.imuzika.lt/61410-home_default/clash-the-world-according-to-the-clash-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "27.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:101901",
@@ -22858,8 +22850,8 @@
     "id": "iMuzika:83716",
     "artist": "JIN (BTS)",
     "album": "HAPPY (LIMITED BLUE VINYL) (K-POP)",
-    "price": "67.00 €",
-    "price_value": 67.0,
+    "price": "66.00 €",
+    "price_value": 66.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -22870,7 +22862,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/k-pop/83716-jin-bts-happy-limited-blue-vinyl-k-pop-8800331139651.html",
     "image": "https://www.imuzika.lt/29524-home_default/jin-bts-happy-limited-blue-vinyl-k-pop.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "67.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83160",
@@ -53779,24 +53773,6 @@
     "first_seen": "2026-12-13T09:18:33.051399+00:00"
   },
   {
-    "id": "iMuzika:95439",
-    "artist": "ELECTRIC LIGHT ORCHESTRA",
-    "album": "DISCOVERY 1LP",
-    "price": "23.40 €",
-    "price_value": 23.4,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/95439-electric-light-orchestra-discovery-1lp-0198029934212.html",
-    "image": "https://www.imuzika.lt/39069-home_default/electric-light-orchestra-discovery-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
     "id": "iMuzika:82979",
     "artist": "TANITA TIKARAM",
     "album": "LIAR (LOVE ISN'T A RIGHT) COLOURED 1LP",
@@ -58084,24 +58060,6 @@
     "id": "iMuzika:82911",
     "artist": "HAROLD FALTERMEYER",
     "album": "BEVERLY HILLS COP 2 (ORIGINAL SOUNDTRACK)-COLOURED 2LP",
-    "price": "20.70 €",
-    "price_value": 20.7,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/82911-faltermeyer-harold-beverly-hills-cop-2-original-soundtrack-coloured-2lp-0843563186008.html",
-    "image": "https://www.imuzika.lt/43693-home_default/faltermeyer-harold-beverly-hills-cop-2-original-soundtrack-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
-    "id": "iMuzika:82909",
-    "artist": "NILE RODGERS",
-    "album": "BEVERLY HILLS COP 3 (ORIGINAL SOUNDTRACK) COLOURED 2LP",
     "price": "18.90 €",
     "price_value": 18.9,
     "type": "nauji",
@@ -58112,9 +58070,31 @@
     "year": "",
     "record_label": "",
     "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/82911-faltermeyer-harold-beverly-hills-cop-2-original-soundtrack-coloured-2lp-0843563186008.html",
+    "image": "https://www.imuzika.lt/43693-home_default/faltermeyer-harold-beverly-hills-cop-2-original-soundtrack-coloured-2lp.webp",
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "20.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
+  },
+  {
+    "id": "iMuzika:82909",
+    "artist": "NILE RODGERS",
+    "album": "BEVERLY HILLS COP 3 (ORIGINAL SOUNDTRACK) COLOURED 2LP",
+    "price": "17.10 €",
+    "price_value": 17.1,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "foreign",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82909-rodgers-nile-beverly-hills-cop-3-original-soundtrack-coloured-2lp-0843563186022.html",
     "image": "https://www.imuzika.lt/28485-home_default/rodgers-nile-beverly-hills-cop-3-original-soundtrack-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "18.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82786",
@@ -58174,8 +58154,8 @@
     "id": "iMuzika:81215",
     "artist": "FATHER JOHN MISTY",
     "album": "MAHASHMASHANA- YELLOW 2LP",
-    "price": "15.30 €",
-    "price_value": 15.3,
+    "price": "13.50 €",
+    "price_value": 13.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -58186,7 +58166,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81215-father-john-misty-mahashmashana-yellow-2lp-3700187689643.html",
     "image": "https://www.imuzika.lt/26442-home_default/father-john-misty-mahashmashana-yellow-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "15.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81202",
@@ -59416,8 +59398,8 @@
     "id": "iMuzika:84078",
     "artist": "LE SSERAFIM",
     "album": "SPAGHETTI' VINYL (TOMATO RED) (K-POP)",
-    "price": "52.00 €",
-    "price_value": 52.0,
+    "price": "51.00 €",
+    "price_value": 51.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -59428,7 +59410,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/k-pop/84078-le-sserafim-spaghetti-vinyl-tomato-red-k-pop-0198704776892.html",
     "image": "https://www.imuzika.lt/29990-home_default/le-sserafim-spaghetti-vinyl-tomato-red-k-pop.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "52.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:84073",
@@ -59668,8 +59652,8 @@
     "id": "iMuzika:83921",
     "artist": "COMMODORES",
     "album": "COMMODORES 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -59680,7 +59664,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83921-commodores-commodores-1lp-0602557431612.html",
     "image": "https://www.imuzika.lt/29755-home_default/commodores-commodores-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83896",
@@ -59776,8 +59762,8 @@
     "id": "iMuzika:83755",
     "artist": "GORANSSON LUDWIG",
     "album": "MUSIC FROM THE MANDALORIAN SEASON 2 PICTURE 1LP",
-    "price": "9.00 €",
-    "price_value": 9.0,
+    "price": "8.10 €",
+    "price_value": 8.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -59788,7 +59774,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83755-goransson-ludwig-music-from-the-mandalorian-season-2-picture-1lp-0050087486990.html",
     "image": "https://www.imuzika.lt/29570-home_default/goransson-ludwig-music-from-the-mandalorian-season-2-picture-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83753",
@@ -59866,8 +59854,8 @@
     "id": "iMuzika:83698",
     "artist": "JOSEPH TRAPANESE & MAX DAVIDOFF-GREY",
     "album": "THE WITCHER SEASON 4LP",
-    "price": "16.20 €",
-    "price_value": 16.2,
+    "price": "14.40 €",
+    "price_value": 14.4,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -59878,7 +59866,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83698-trapanese-joseph-max-davidoff-grey-the-witcher-season-4lp-7-8719262042049.html",
     "image": "https://www.imuzika.lt/29501-home_default/trapanese-joseph-max-davidoff-grey-the-witcher-season-4lp-7.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "16.20 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83668",
@@ -60190,8 +60180,8 @@
     "id": "iMuzika:83520",
     "artist": "JOHNNY MARR",
     "album": "THE MESSENGER 1LP",
-    "price": "13.50 €",
-    "price_value": 13.5,
+    "price": "12.60 €",
+    "price_value": 12.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60202,7 +60192,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83520-marr-johnny-the-messenger-lp-4099964189957.html",
     "image": "https://www.imuzika.lt/29229-home_default/marr-johnny-the-messenger-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "13.50 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83508",
@@ -60262,8 +60254,8 @@
     "id": "iMuzika:83481",
     "artist": "STIFF LITTLE FINGERS",
     "album": "INFLAMMABLE MATERIAL 2LP",
-    "price": "17.10 €",
-    "price_value": 17.1,
+    "price": "15.30 €",
+    "price_value": 15.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60274,14 +60266,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83481-stiff-little-fingers-inflammable-material-2lp-5021732820181.html",
     "image": "https://www.imuzika.lt/29247-home_default/stiff-little-fingers-inflammable-material-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "17.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83480",
     "artist": "FRANÇOISE HARDY",
     "album": "VOILÀ ! THE VERY BEST OF (CLEAR VINYL) 2LP",
-    "price": "20.70 €",
-    "price_value": 20.7,
+    "price": "18.90 €",
+    "price_value": 18.9,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60292,7 +60286,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83480-hardy-francoise-voila-the-very-best-of-clear-vinyl-2lp-5021732805805.html",
     "image": "https://www.imuzika.lt/29248-home_default/hardy-francoise-voila-the-very-best-of-clear-vinyl-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "20.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83479",
@@ -60424,8 +60420,8 @@
     "id": "iMuzika:83378",
     "artist": "MAGGIE LINDEMANN",
     "album": "I FEEL EVERYTHING (GRAPHITE VINYL) 1LP",
-    "price": "16.20 €",
-    "price_value": 16.2,
+    "price": "14.40 €",
+    "price_value": 14.4,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60436,7 +60432,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83378-lindemann-maggie-i-feel-everything-graphite-vinyl-lp-0198704543074.html",
     "image": "https://www.imuzika.lt/29105-home_default/lindemann-maggie-i-feel-everything-graphite-vinyl-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "16.20 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83370",
@@ -60460,8 +60458,8 @@
     "id": "iMuzika:83368",
     "artist": "GREEN DAY",
     "album": "WARNING (LIMITED 25TH ANNIVERSARY DELUXE COLOURED VINYL EDITION) 5LP BOX",
-    "price": "54.00 €",
-    "price_value": 54.0,
+    "price": "48.60 €",
+    "price_value": 48.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60472,14 +60470,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83368-green-day-warning-limited-25th-anniversary-deluxe-coloured-vinyl-edition-5lp-box-0093624833291.html",
     "image": "https://www.imuzika.lt/29121-home_default/green-day-warning-limited-25th-anniversary-deluxe-coloured-vinyl-edition-5lp-box.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "54.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83365",
     "artist": "GOBLIN",
     "album": "PROFONDO ROSSO (DEEP RED) 7in",
-    "price": "7.20 €",
-    "price_value": 7.2,
+    "price": "6.30 €",
+    "price_value": 6.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60490,7 +60490,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83365-goblin-profondo-rosso-deep-red-7in-0810155840297.html",
     "image": "https://www.imuzika.lt/29095-home_default/goblin-profondo-rosso-deep-red-7in.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "7.20 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83334",
@@ -60658,8 +60660,8 @@
     "id": "iMuzika:83267",
     "artist": "Pink Floyd",
     "album": "London 1966/1967  10in/CD/DVD",
-    "price": "26.10 €",
-    "price_value": 26.1,
+    "price": "23.40 €",
+    "price_value": 23.4,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60670,14 +60672,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83267-pink-floyd-london-1966-1967-10in-cd-dvd-0802644852652.html",
     "image": "https://www.imuzika.lt/28951-home_default/pink-floyd-london-1966-1967-10in-cd-dvd.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "26.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83262",
     "artist": "THOMPSON TWINS",
     "album": "INDUSTRY & SEDUCTION A THOMPSON TWINS COLLECTION 2LP",
-    "price": "18.90 €",
-    "price_value": 18.9,
+    "price": "17.10 €",
+    "price_value": 17.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60688,7 +60692,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83262-thompson-twins-industry-seduction-a-thompson-twins-collection-2lp-4099964186772.html",
     "image": "https://www.imuzika.lt/28908-home_default/thompson-twins-industry-seduction-a-thompson-twins-collection-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "18.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83255",
@@ -60712,8 +60718,8 @@
     "id": "iMuzika:83218",
     "artist": "JIVE BUNNY AND THE MASTERMIXERS",
     "album": "THE VERY BEST OF JIVE BUNNY 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60724,7 +60730,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83218-jive-bunny-and-the-mastermixers-the-very-best-of-jive-bunny-lp-5712192004289.html",
     "image": "https://www.imuzika.lt/28865-home_default/jive-bunny-and-the-mastermixers-the-very-best-of-jive-bunny-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83217",
@@ -60892,8 +60900,8 @@
     "id": "iMuzika:83165",
     "artist": "DAMIANO DAVID",
     "album": "FUNNY LITTLE FEARS PICTURE DISC ZOETROPE 1LP",
-    "price": "23.40 €",
-    "price_value": 23.4,
+    "price": "20.70 €",
+    "price_value": 20.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -60904,48 +60912,14 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83165-david-damiano-funny-little-fears-picture-disc-zoetrope-1lp-0198029067712.html",
     "image": "https://www.imuzika.lt/28772-home_default/david-damiano-funny-little-fears-picture-disc-zoetrope-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "23.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83152",
     "artist": "MAGGIE LINDEMANN",
     "album": "HEADSPLIT 1LP",
-    "price": "14.40 €",
-    "price_value": 14.4,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/83152-lindemann-maggie-headsplit-1lp-0196922752421.html",
-    "image": "https://www.imuzika.lt/28753-home_default/lindemann-maggie-headsplit-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
-    "id": "iMuzika:83150",
-    "artist": "BLACK SABBATH",
-    "album": "CASINO BOOGIE (LIVE AT THE MONTREUX CASINO, AUGUST 31ST, 1970 - FM BROADCAST) 1LP",
-    "price": "13.50 €",
-    "price_value": 13.5,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/83150-black-sabbath-casino-boogie-live-at-the-montreux-casino-august-31st-1970-fm-broadcast-1lp-0602561381293.html",
-    "image": "https://www.imuzika.lt/28755-home_default/black-sabbath-casino-boogie-live-at-the-montreux-casino-august-31st-1970-fm-broadcast-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
-    "id": "iMuzika:83119",
-    "artist": "CHARLATANS",
-    "album": "WE ARE LOVE 1LP",
     "price": "12.60 €",
     "price_value": 12.6,
     "type": "nauji",
@@ -60956,9 +60930,51 @@
     "year": "",
     "record_label": "",
     "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/83152-lindemann-maggie-headsplit-1lp-0196922752421.html",
+    "image": "https://www.imuzika.lt/28753-home_default/lindemann-maggie-headsplit-1lp.webp",
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "14.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
+  },
+  {
+    "id": "iMuzika:83150",
+    "artist": "BLACK SABBATH",
+    "album": "CASINO BOOGIE (LIVE AT THE MONTREUX CASINO, AUGUST 31ST, 1970 - FM BROADCAST) 1LP",
+    "price": "12.60 €",
+    "price_value": 12.6,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "foreign",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/83150-black-sabbath-casino-boogie-live-at-the-montreux-casino-august-31st-1970-fm-broadcast-1lp-0602561381293.html",
+    "image": "https://www.imuzika.lt/28755-home_default/black-sabbath-casino-boogie-live-at-the-montreux-casino-august-31st-1970-fm-broadcast-1lp.webp",
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "13.50 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
+  },
+  {
+    "id": "iMuzika:83119",
+    "artist": "CHARLATANS",
+    "album": "WE ARE LOVE 1LP",
+    "price": "11.70 €",
+    "price_value": 11.7,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "foreign",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83119-charlatans-we-are-love-lp-4099964183504.html",
     "image": "https://www.imuzika.lt/28724-home_default/charlatans-we-are-love-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83118",
@@ -61018,8 +61034,8 @@
     "id": "iMuzika:83072",
     "artist": "VARIOUS",
     "album": "BUDDHA-BAR EARLY YEARS BY RAVIN 3LP",
-    "price": "33.30 €",
-    "price_value": 33.3,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61030,14 +61046,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83072-various-buddha-bar-early-years-by-ravin-3lp-3596974105164.html",
     "image": "https://www.imuzika.lt/28655-home_default/various-buddha-bar-early-years-by-ravin-3lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83070",
     "artist": "RAVIN",
     "album": "BUDDHA-BAR: BEST OF 2 3LP",
-    "price": "28.80 €",
-    "price_value": 28.8,
+    "price": "26.10 €",
+    "price_value": 26.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61048,14 +61066,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83070-ravin-buddha-bar-best-of-2-3lp-3596974669260.html",
     "image": "https://www.imuzika.lt/28659-home_default/ravin-buddha-bar-best-of-2-3lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "28.80 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83069",
     "artist": "VARIOUS",
     "album": "BUDDHA-BAR BEST OF BY RAVIN 3LP",
-    "price": "33.30 €",
-    "price_value": 33.3,
+    "price": "29.70 €",
+    "price_value": 29.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61066,14 +61086,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83069-various-buddha-bar-best-of-by-ravin-3lp-3596974212466.html",
     "image": "https://www.imuzika.lt/28656-home_default/various-buddha-bar-best-of-by-ravin-3lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "33.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83044",
     "artist": "JOSEPH TRAPANESE",
     "album": "THE WITCHER - SEASON 3 (SOUNDTRACK FROM THE NETFLIX ORIGINAL SERIES) 2LP",
-    "price": "14.40 €",
-    "price_value": 14.4,
+    "price": "12.60 €",
+    "price_value": 12.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61084,7 +61106,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83044-joseph-trapanese-the-witcher-season-3-soundtrack-from-the-netflix-original-series-2lp-0196588243714.html",
     "image": "https://www.imuzika.lt/28628-home_default/joseph-trapanese-the-witcher-season-3-soundtrack-from-the-netflix-original-series-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "14.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83043",
@@ -61144,8 +61168,8 @@
     "id": "iMuzika:83025",
     "artist": "SKIN",
     "album": "FAKE CHEMICAL STATE 1LP",
-    "price": "13.50 €",
-    "price_value": 13.5,
+    "price": "12.60 €",
+    "price_value": 12.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61156,7 +61180,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83025-skin-fake-chemical-state-lp-0602478368165.html",
     "image": "https://www.imuzika.lt/44050-home_default/skin-fake-chemical-state-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "13.50 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83019",
@@ -61306,8 +61332,8 @@
     "id": "iMuzika:82931",
     "artist": "CORAL",
     "album": "THE INVISIBLE INVASION 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61318,7 +61344,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82931-coral-the-invisible-invasion-lp-0198029630411.html",
     "image": "https://www.imuzika.lt/28532-home_default/coral-the-invisible-invasion-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82920",
@@ -61342,8 +61370,8 @@
     "id": "iMuzika:82900",
     "artist": "SUGARHILL GANG",
     "album": "ESSENTIAL CUTS 1LP",
-    "price": "18.00 €",
-    "price_value": 18.0,
+    "price": "16.20 €",
+    "price_value": 16.2,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61354,7 +61382,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82900-sugarhill-gang-essential-cuts-lp-4099964164541.html",
     "image": "https://www.imuzika.lt/28456-home_default/sugarhill-gang-essential-cuts-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "18.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82895",
@@ -61612,8 +61642,8 @@
     "id": "iMuzika:82625",
     "artist": "FEEDER",
     "album": "COMFORT IN SOUND 1LP",
-    "price": "13.50 €",
-    "price_value": 13.5,
+    "price": "12.60 €",
+    "price_value": 12.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61624,7 +61654,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82625-feeder-comfort-in-sound-lp-4099964128680.html",
     "image": "https://www.imuzika.lt/27996-home_default/feeder-comfort-in-sound-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "13.50 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82624",
@@ -61684,8 +61716,8 @@
     "id": "iMuzika:82602",
     "artist": "MARINE",
     "album": "COEUR MALADROIT 1LP",
-    "price": "9.00 €",
-    "price_value": 9.0,
+    "price": "8.10 €",
+    "price_value": 8.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61696,14 +61728,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82602-marine-coeur-maladroit-lp-0198029690217.html",
     "image": "https://www.imuzika.lt/28016-home_default/marine-coeur-maladroit-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82598",
     "artist": "QUINCY JONES",
     "album": "SMACKWATER JACK 1LP",
-    "price": "16.20 €",
-    "price_value": 16.2,
+    "price": "14.40 €",
+    "price_value": 14.4,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61714,7 +61748,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82598-jones-quincy-smackwater-jack-lp-0602475786931.html",
     "image": "https://www.imuzika.lt/28021-home_default/jones-quincy-smackwater-jack-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "16.20 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82594",
@@ -61828,8 +61864,8 @@
     "id": "iMuzika:82521",
     "artist": "SOPHIE ELLIS-BEXTOR",
     "album": "PERIMENOPOP 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -61840,7 +61876,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82521-sophie-ellis-bextor-perimenopop-lp-0602475329169.html",
     "image": "https://www.imuzika.lt/27871-home_default/sophie-ellis-bextor-perimenopop-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82498",
@@ -61990,8 +62028,8 @@
     "id": "iMuzika:82393",
     "artist": "MARIAH THE SCIENTIST",
     "album": "HEARTS SOLD SEPARATELY 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62002,14 +62040,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82393-mariah-the-scientist-hearts-sold-separately-lp-0198029449310.html",
     "image": "https://www.imuzika.lt/27618-home_default/mariah-the-scientist-hearts-sold-separately-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82316",
     "artist": "MAROON 5",
     "album": "LOVE IS LIKE-COLOURED 1LP",
-    "price": "15.30 €",
-    "price_value": 15.3,
+    "price": "13.50 €",
+    "price_value": 13.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62020,7 +62060,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82316-maroon-5-love-is-like-coloured-lp-0602478218071.html",
     "image": "https://www.imuzika.lt/27542-home_default/maroon-5-love-is-like-coloured-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "15.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:82304",
@@ -62044,8 +62086,8 @@
     "id": "iMuzika:81947",
     "artist": "WEDNESDAY 13",
     "album": "MID DEATH CRISIS 1LP",
-    "price": "27.00 €",
-    "price_value": 27.0,
+    "price": "24.30 €",
+    "price_value": 24.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62056,7 +62098,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81947-wednesday-13-mid-death-crisis-1lp-0810173680493.html",
     "image": "https://www.imuzika.lt/27351-home_default/wednesday-13-mid-death-crisis-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "27.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81917",
@@ -62080,8 +62124,8 @@
     "id": "iMuzika:81899",
     "artist": "WHY DON'T WE",
     "album": "THE GOOD TIMES AND THE BAD ONES 1LP",
-    "price": "8.10 €",
-    "price_value": 8.1,
+    "price": "7.20 €",
+    "price_value": 7.2,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62092,7 +62136,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81899-why-don-t-we-the-good-times-and-the-bad-ones-1lp-5-0075678644498.html",
     "image": "https://www.imuzika.lt/27259-home_default/why-don-t-we-the-good-times-and-the-bad-ones-1lp-5.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "8.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81878",
@@ -62260,8 +62306,8 @@
     "id": "iMuzika:81814",
     "artist": "M83",
     "album": "A NECESSARY ESCAPE (DAKAR CHRONICLES ORIGINAL SOUNDTRACK) 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62272,7 +62318,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81814-m83-a-necessary-escape-dakar-chronicles-original-soundtrack-1lp-3700187686994.html",
     "image": "https://www.imuzika.lt/27180-home_default/m83-a-necessary-escape-dakar-chronicles-original-soundtrack-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81805",
@@ -62458,8 +62506,8 @@
     "id": "iMuzika:81686",
     "artist": "VARIOUS",
     "album": "THE ROUGH GUIDE TO BLIND, BLACK, AND BLUE (REBORN AND REMASTERED) 1LP",
-    "price": "8.10 €",
-    "price_value": 8.1,
+    "price": "7.20 €",
+    "price_value": 7.2,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62470,14 +62518,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81686-various-the-rough-guide-to-blind-black-and-blue-reborn-and-remastered-lp-0605633137743.html",
     "image": "https://www.imuzika.lt/26849-home_default/various-the-rough-guide-to-blind-black-and-blue-reborn-and-remastered-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "8.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81683",
     "artist": "INSURGENCE ",
     "album": "BROKEN IN THE THEATER OF THE ABSURD 1LP",
-    "price": "10.80 €",
-    "price_value": 10.8,
+    "price": "9.90 €",
+    "price_value": 9.9,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62488,7 +62538,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81683-insurgence-broken-in-the-theater-of-the-absurd-1lp-3-0638302585118.html",
     "image": "https://www.imuzika.lt/26848-home_default/insurgence-broken-in-the-theater-of-the-absurd-1lp-3.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "10.80 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81651",
@@ -62512,8 +62564,8 @@
     "id": "iMuzika:81650",
     "artist": "HOT MILK",
     "album": "CORPORATION P.O.P 1LP",
-    "price": "9.00 €",
-    "price_value": 9.0,
+    "price": "8.10 €",
+    "price_value": 8.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62524,14 +62576,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81650-hot-milk-corporation-p-o-p-1lp-0198029116915.html",
     "image": "https://www.imuzika.lt/43681-home_default/hot-milk-corporation-p-o-p-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81648",
     "artist": "EARTH, WIND & FIRE",
     "album": "GRATITUDE-COLOURED 2LP",
-    "price": "14.40 €",
-    "price_value": 14.4,
+    "price": "12.60 €",
+    "price_value": 12.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62542,7 +62596,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81648-earth-wind-fire-gratitude-coloured-2lp-8719262039568.html",
     "image": "https://www.imuzika.lt/26948-home_default/earth-wind-fire-gratitude-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "14.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81619",
@@ -62584,8 +62640,8 @@
     "id": "iMuzika:81587",
     "artist": "TEGAN AND SARA",
     "album": "STILL JEALOUS 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62596,14 +62652,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81587-tegan-and-sara-still-jealous-1lp-0093624877103.html",
     "image": "https://www.imuzika.lt/26881-home_default/tegan-and-sara-still-jealous-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81583",
     "artist": "THE MAR-KEYS",
     "album": "LAST NIGHT / STICKS AND STONES / SIT STILL / POP-EYE STROLL 7in",
-    "price": "4.50 €",
-    "price_value": 4.5,
+    "price": "3.60 €",
+    "price_value": 3.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62614,7 +62672,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/81583-mar-keys-the-last-night-sticks-and-stones-sit-still-pop-eye-stroll-17in-0604565397096.html",
     "image": "https://www.imuzika.lt/26859-home_default/mar-keys-the-last-night-sticks-and-stones-sit-still-pop-eye-stroll-17in.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "4.50 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81581",
@@ -62674,8 +62734,8 @@
     "id": "iMuzika:81538",
     "artist": "PAUL WELLER",
     "album": "FAT POP (VOLUME 1) (ORANGE) 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62686,7 +62746,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81538-weller-paul-fat-pop-volume-1-1lp-0602435795164.html",
     "image": "https://www.imuzika.lt/26813-home_default/weller-paul-fat-pop-volume-1-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81537",
@@ -62746,8 +62808,8 @@
     "id": "iMuzika:81453",
     "artist": "ABBA",
     "album": "SOS / MAN IN THE MIDDLE PICTURE 7in",
-    "price": "5.40 €",
-    "price_value": 5.4,
+    "price": "4.50 €",
+    "price_value": 4.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62758,14 +62820,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/81453-abba-sos-man-in-the-middle-picture-7in-0602475144960.html",
     "image": "https://www.imuzika.lt/26754-home_default/abba-sos-man-in-the-middle-picture-7in.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "5.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81452",
     "artist": "ABBA",
     "album": "I DO, I DO, I DO, I DO, I DO / ROCK ME PICTURE 7in",
-    "price": "5.40 €",
-    "price_value": 5.4,
+    "price": "4.50 €",
+    "price_value": 4.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62776,7 +62840,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/81452-abba-i-do-i-do-i-do-i-do-i-do-rock-me-picture-7in-0602475144939.html",
     "image": "https://www.imuzika.lt/26728-home_default/abba-i-do-i-do-i-do-i-do-i-do-rock-me-picture-7in.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "5.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81451",
@@ -62980,8 +63046,8 @@
     "id": "iMuzika:81230",
     "artist": "TOM PETTY AND THE HEARTBREAKERS",
     "album": "TOM PETTY AND THE HEARTBREAKERS 1LP",
-    "price": "15.30 €",
-    "price_value": 15.3,
+    "price": "13.50 €",
+    "price_value": 13.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -62992,14 +63058,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81230-petty-tom-and-the-heartbreakers-tom-petty-and-the-heartbreakers-lp-0602475490005.html",
     "image": "https://www.imuzika.lt/26448-home_default/petty-tom-and-the-heartbreakers-tom-petty-and-the-heartbreakers-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "15.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81229",
     "artist": "TOM PETTY AND THE HEARTBREAKERS",
     "album": "YOU'RE GONNA GET IT! 1LP",
-    "price": "15.30 €",
-    "price_value": 15.3,
+    "price": "13.50 €",
+    "price_value": 13.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63010,7 +63078,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81229-petty-tom-and-the-heartbreakers-you-re-gonna-get-it-lp-0602475489924.html",
     "image": "https://www.imuzika.lt/26447-home_default/petty-tom-and-the-heartbreakers-you-re-gonna-get-it-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "15.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81223",
@@ -63070,8 +63140,8 @@
     "id": "iMuzika:81099",
     "artist": "KAYLA SHYX",
     "album": "SAD GIRL SUMMER 2LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63082,7 +63152,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81099-kayla-shyx-sad-girl-summer-2lp-0196588232817.html",
     "image": "https://www.imuzika.lt/26300-home_default/kayla-shyx-sad-girl-summer-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:80898",
@@ -63106,8 +63178,8 @@
     "id": "iMuzika:80895",
     "artist": "CARLA THOMAS",
     "album": "SWEET SWEETHEART 1LP",
-    "price": "11.70 €",
-    "price_value": 11.7,
+    "price": "10.80 €",
+    "price_value": 10.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63118,14 +63190,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/80895-thomas-carla-sweet-sweetheart-1lp-0888072670143.html",
     "image": "https://www.imuzika.lt/26157-home_default/thomas-carla-sweet-sweetheart-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:80894",
     "artist": "GOOD NEIGHBOURS",
     "album": "LIVE AT VILLAGE UNDERGROUND, LONDON. 190624 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63136,30 +63210,14 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/80894-good-neighbours-live-at-village-underground-london-190624-1lp-0602475499862.html",
     "image": "https://www.imuzika.lt/26158-home_default/good-neighbours-live-at-village-underground-london-190624-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:80892",
     "artist": "JAMIE T",
     "album": "CARRY ON THE GRUDGE 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/80892-jamie-t-carry-on-the-grudge-1lp-0602475360759.html",
-    "image": "https://www.imuzika.lt/26155-home_default/jamie-t-carry-on-the-grudge-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
-    "id": "iMuzika:80889",
-    "artist": "COLLECTIVE SOUL",
-    "album": "BLENDER 1LP",
     "price": "11.70 €",
     "price_value": 11.7,
     "type": "nauji",
@@ -63170,9 +63228,31 @@
     "year": "",
     "record_label": "",
     "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/80892-jamie-t-carry-on-the-grudge-1lp-0602475360759.html",
+    "image": "https://www.imuzika.lt/26155-home_default/jamie-t-carry-on-the-grudge-1lp.webp",
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
+  },
+  {
+    "id": "iMuzika:80889",
+    "artist": "COLLECTIVE SOUL",
+    "album": "BLENDER 1LP",
+    "price": "10.80 €",
+    "price_value": 10.8,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "foreign",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/80889-collective-soul-blender-1lp-0888072669840.html",
     "image": "https://www.imuzika.lt/26145-home_default/collective-soul-blender-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:80887",
@@ -63232,8 +63312,8 @@
     "id": "iMuzika:80039",
     "artist": "VARIOUS",
     "album": "STIV - NO COMPROMISE NO REGRETS 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63244,7 +63324,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/80039-various-stiv-no-compromise-no-regrets-1lp-0760137201014.html",
     "image": "https://www.imuzika.lt/38468-home_default/various-stiv-no-compromise-no-regrets-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:77312",
@@ -63376,8 +63458,8 @@
     "id": "iMuzika:67166",
     "artist": "BARBRA STREISAND",
     "album": "WALLS 1LP",
-    "price": "9.00 €",
-    "price_value": 9.0,
+    "price": "8.10 €",
+    "price_value": 8.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63388,7 +63470,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/67166-streisand-barbra-walls-1lp-0190758954912.html",
     "image": "https://www.imuzika.lt/26104-home_default/streisand-barbra-walls-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:67155",
@@ -63592,8 +63676,8 @@
     "id": "iMuzika:67061",
     "artist": "DEAD OR ALIVE",
     "album": "YOU SPIN ME ROUND 12in",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63604,7 +63688,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/67061-dead-or-alive-you-spin-me-round-12in-0889466350115.html",
     "image": "https://www.imuzika.lt/25946-home_default/dead-or-alive-you-spin-me-round-12in.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:67057",
@@ -63628,8 +63714,8 @@
     "id": "iMuzika:67050",
     "artist": "DESTROYER",
     "album": "DAN'S BOOGIE 1LP",
-    "price": "11.70 €",
-    "price_value": 11.7,
+    "price": "10.80 €",
+    "price_value": 10.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63640,7 +63726,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/67050-destroyer-dan-s-boogie-1lp-0673855086910.html",
     "image": "https://www.imuzika.lt/41167-home_default/destroyer-dan-s-boogie-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:67045",
@@ -63700,8 +63788,8 @@
     "id": "iMuzika:66999",
     "artist": "DEAD OR ALIVE",
     "album": "RUNNING WILD: THE INEVITABLE YEARS 1LP",
-    "price": "17.10 €",
-    "price_value": 17.1,
+    "price": "15.30 €",
+    "price_value": 15.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63712,7 +63800,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66999-dead-or-alive-running-wild-the-inevitable-years-1lp-5013929188914.html",
     "image": "https://www.imuzika.lt/25879-home_default/dead-or-alive-running-wild-the-inevitable-years-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "17.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66927",
@@ -63790,8 +63880,8 @@
     "id": "iMuzika:66874",
     "artist": "MARIANNE FAITHFULL",
     "album": "BURNING MOONLIGHT RSD25 12in",
-    "price": "10.80 €",
-    "price_value": 10.8,
+    "price": "9.90 €",
+    "price_value": 9.9,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -63802,7 +63892,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/66874-faithfull-marianne-burning-moonlight-12in-rsd25-0602475359906.html",
     "image": "https://www.imuzika.lt/25672-home_default/faithfull-marianne-burning-moonlight-12in-rsd25.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "10.80 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66870",
@@ -64006,8 +64098,8 @@
     "id": "iMuzika:66642",
     "artist": "PHIL X & THE DRILLS",
     "album": "POW! RIGHT IN THE KISSER 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64018,14 +64110,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66642-phil-x-the-drills-pow-right-in-the-kisser-lp-8024391147054.html",
     "image": "https://www.imuzika.lt/25470-home_default/phil-x-the-drills-pow-right-in-the-kisser-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66631",
     "artist": "DARKNESS",
     "album": "DREAMS ON TOAST-WHITE 1LP",
-    "price": "11.70 €",
-    "price_value": 11.7,
+    "price": "10.80 €",
+    "price_value": 10.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64036,14 +64130,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66631-darkness-dreams-on-toast-white-1lp-0711297922219.html",
     "image": "https://www.imuzika.lt/25465-home_default/darkness-dreams-on-toast-white-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66630",
     "artist": "DARKNESS",
     "album": "DREAMS ON TOAST-ORANGE 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64054,14 +64150,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66630-darkness-dreams-on-toast-orange-1lp-0711297399431.html",
     "image": "https://www.imuzika.lt/25463-home_default/darkness-dreams-on-toast-orange-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66629",
     "artist": "DESTROYER",
     "album": "DAN'S BOOGIE-COLOURED 1LP",
-    "price": "11.70 €",
-    "price_value": 11.7,
+    "price": "10.80 €",
+    "price_value": 10.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64072,7 +64170,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66629-destroyer-dan-s-boogie-coloured-1lp-0673855086903.html",
     "image": "https://www.imuzika.lt/25460-home_default/destroyer-dan-s-boogie-coloured-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66622",
@@ -64096,8 +64196,8 @@
     "id": "iMuzika:66599",
     "artist": "BLOODYWOOD",
     "album": "NU DELHI 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64108,7 +64208,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66599-bloodywood-nu-delhi-1lp-0888072668997.html",
     "image": "https://www.imuzika.lt/25398-home_default/bloodywood-nu-delhi-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66596",
@@ -64240,8 +64342,8 @@
     "id": "iMuzika:66480",
     "artist": "EL CAMINO",
     "album": "GOLD OF THE GREAT DECEIVER 1LP",
-    "price": "5.40 €",
-    "price_value": 5.4,
+    "price": "4.50 €",
+    "price_value": 4.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64252,7 +64354,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66480-el-camino-gold-of-the-great-deceiver-lp-7393210440227.html",
     "image": "https://www.imuzika.lt/25261-home_default/el-camino-gold-of-the-great-deceiver-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "5.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66467",
@@ -64312,8 +64416,8 @@
     "id": "iMuzika:66445",
     "artist": "LONNIE JOHNSON",
     "album": "BLUES & BALLADS 1LP",
-    "price": "15.30 €",
-    "price_value": 15.3,
+    "price": "13.50 €",
+    "price_value": 13.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64324,7 +64428,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66445-lonnie-johnson-blues-ballads-lp-0888072655751.html",
     "image": "https://www.imuzika.lt/25210-home_default/lonnie-johnson-blues-ballads-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "15.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66430",
@@ -64384,8 +64490,8 @@
     "id": "iMuzika:66383",
     "artist": "OVERSIZE",
     "album": "VITAL SIGNS 1LP",
-    "price": "11.70 €",
-    "price_value": 11.7,
+    "price": "10.80 €",
+    "price_value": 10.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64396,14 +64502,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66383-oversize-vital-signs-lp-4065629737115.html",
     "image": "https://www.imuzika.lt/25131-home_default/oversize-vital-signs-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66373",
     "artist": "KELSEA BALLERINI",
     "album": "SUBJECT TO CHANGE 2LP",
-    "price": "15.30 €",
-    "price_value": 15.3,
+    "price": "13.50 €",
+    "price_value": 13.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64414,7 +64522,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66373-ballerini-kelsea-subject-to-change-2lp-0196925367561.html",
     "image": "https://www.imuzika.lt/25110-home_default/ballerini-kelsea-subject-to-change-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "15.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66368",
@@ -64456,8 +64566,8 @@
     "id": "iMuzika:66311",
     "artist": "NAO",
     "album": "JUPITER 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64468,7 +64578,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66311-nao-jupiter-lp-0198028628716.html",
     "image": "https://www.imuzika.lt/25019-home_default/nao-jupiter-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66283",
@@ -64528,8 +64640,8 @@
     "id": "iMuzika:66259",
     "artist": "OLLY ALEXANDER",
     "album": "POLARI 1LP",
-    "price": "11.70 €",
-    "price_value": 11.7,
+    "price": "10.80 €",
+    "price_value": 10.8,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64540,7 +64652,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66259-alexander-olly-polari-1lp-0602465576153.html",
     "image": "https://www.imuzika.lt/24965-home_default/alexander-olly-polari-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "11.70 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66247",
@@ -64615,24 +64729,6 @@
     "first_seen": "2026-12-13T09:18:33.051399+00:00"
   },
   {
-    "id": "iMuzika:66154",
-    "artist": "YES",
-    "album": "FRAGILE (STEVEN WILSON REMIX)-COLOURED 1LP",
-    "price": "37.17 €",
-    "price_value": 37.17,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/66154-yes-fragile-steven-wilson-remix-coloured-lp-0081227813505.html",
-    "image": "https://www.imuzika.lt/24769-home_default/yes-fragile-steven-wilson-remix-coloured-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
-  },
-  {
     "id": "iMuzika:66148",
     "artist": "FRANZ FERDINAND",
     "album": "THE HUMAN FEAR ALTERNATIVE COVER 1LP",
@@ -64672,8 +64768,8 @@
     "id": "iMuzika:66133",
     "artist": "MASSACRE",
     "album": "MYTHOS EP 1LP",
-    "price": "9.90 €",
-    "price_value": 9.9,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64684,7 +64780,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/66133-massacre-mythos-ep-lp-6583817120405.html",
     "image": "https://www.imuzika.lt/24805-home_default/massacre-mythos-ep-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "9.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66127",
@@ -64924,8 +65022,8 @@
     "id": "iMuzika:65859",
     "artist": "LORNE BALFE",
     "album": "BLACK ADAM (ORIGINAL MOTION PICTURE SOUNDTRACK) 3LP",
-    "price": "23.40 €",
-    "price_value": 23.4,
+    "price": "20.70 €",
+    "price_value": 20.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -64936,7 +65034,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/65859-lorne-balfe-black-adam-original-motion-picture-soundtrack-3lp-0810041488879.html",
     "image": "https://www.imuzika.lt/24312-home_default/lorne-balfe-black-adam-original-motion-picture-soundtrack-3lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "23.40 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:65852",
@@ -65716,8 +65816,8 @@
     "id": "iMuzika:65228",
     "artist": "STRAND OF OAKS",
     "album": "MIRACLE FOCUS 1LP",
-    "price": "6.30 €",
-    "price_value": 6.3,
+    "price": "5.40 €",
+    "price_value": 5.4,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -65728,7 +65828,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/65228-strand-of-oaks-miracle-focus-1lp-0843563171721.html",
     "image": "https://www.imuzika.lt/23239-home_default/strand-of-oaks-miracle-focus-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "6.30 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:65221",
@@ -67102,8 +67204,8 @@
     "id": "iMuzika:63660",
     "artist": "SLAYER",
     "album": "THE REPENTLESS KILLOGY (LIVE AT THE FORUM IN INGLEWOOD, CA)-COLOURED 2LP",
-    "price": "25.20 €",
-    "price_value": 25.2,
+    "price": "22.50 €",
+    "price_value": 22.5,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -67114,7 +67216,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/63660-slayer-the-repentless-killogy-live-at-the-forum-in-inglewood-ca-coloured-2lp-0727361522834.html",
     "image": "https://www.imuzika.lt/21000-home_default/slayer-the-repentless-killogy-live-at-the-forum-in-inglewood-ca-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "25.20 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:63620",
@@ -69208,8 +69312,8 @@
     "id": "iMuzika:60587",
     "artist": "CAROLE KING",
     "album": "THE LEGENDARY DEMOS 1LP",
-    "price": "8.10 €",
-    "price_value": 8.1,
+    "price": "7.20 €",
+    "price_value": 7.2,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -69220,7 +69324,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/60587-king-carole-the-legendary-demos-1lp-0196587555610.html",
     "image": "https://www.imuzika.lt/17718-home_default/king-carole-the-legendary-demos-1lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "8.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:60579",
@@ -70270,8 +70376,8 @@
     "id": "iMuzika:58706",
     "artist": "HOWARD SHORE",
     "album": "HUGO ORIGINAL SCORE-COLOURED 2LP",
-    "price": "19.80 €",
-    "price_value": 19.8,
+    "price": "18.00 €",
+    "price_value": 18.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -70282,14 +70388,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/58706-howard-shore-hugo-original-score-coloured-2lp.html",
     "image": "https://www.imuzika.lt/15501-home_default/howard-shore-hugo-original-score-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "19.80 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:58705",
     "artist": "JOHNNY KLIMEK & TOM TYKWER",
     "album": "MATRIX RESURRECTIONS ORIGINAL MOTION PICTURE SOUNDTRACK-COLOURED 2LP",
-    "price": "18.90 €",
-    "price_value": 18.9,
+    "price": "17.10 €",
+    "price_value": 17.1,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -70300,7 +70408,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/58705-johnny-klimek-tom-tykwer-matrix-resurrections-original-motion-picture-soundtrack-coloured-2lp-0810041487506.html",
     "image": "https://www.imuzika.lt/15500-home_default/johnny-klimek-tom-tykwer-matrix-resurrections-original-motion-picture-soundtrack-coloured-2lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "18.90 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:58649",
@@ -70342,8 +70452,8 @@
     "id": "iMuzika:58638",
     "artist": "VARIOUS",
     "album": "BLADE RUNNER BLACK LOTUS (ORIGINAL TELEVISION SOUNDTRACK)-COLOURED 1LP",
-    "price": "12.60 €",
-    "price_value": 12.6,
+    "price": "11.70 €",
+    "price_value": 11.7,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -70354,14 +70464,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/58638-various-blade-runner-black-lotus-original-television-soundtrack-coloured-lp-0810041486967.html",
     "image": "https://www.imuzika.lt/15441-home_default/various-blade-runner-black-lotus-original-television-soundtrack-coloured-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "12.60 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:58623",
     "artist": "GOLDEN SMOG",
     "album": "ON GOLDEN SMOG EP RSD 2022 1LP",
-    "price": "8.10 €",
-    "price_value": 8.1,
+    "price": "7.20 €",
+    "price_value": 7.2,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -70372,14 +70484,16 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/58623-golden-smog-on-golden-smog-ep-lp-rsd-2022-0603497842117.html",
     "image": "https://www.imuzika.lt/15426-home_default/golden-smog-on-golden-smog-ep-lp-rsd-2022.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "8.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:58621",
     "artist": "LUDWIG GÖRANSSON",
     "album": "VENOM (ORIGINAL MOTION PICTURE SOUNDTRACK)-COLOURED 1LP",
-    "price": "17.10 €",
-    "price_value": 17.1,
+    "price": "15.30 €",
+    "price_value": 15.3,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -70390,7 +70504,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/58621-ludwig-goransson-venom-original-motion-picture-soundtrack-coloured-lp-8719262025578.html",
     "image": "https://www.imuzika.lt/15424-home_default/ludwig-goransson-venom-original-motion-picture-soundtrack-coloured-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "17.10 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:58502",
@@ -75022,8 +75138,8 @@
     "id": "iMuzika:4178",
     "artist": "SILENCE",
     "album": "SILENCE 1LP",
-    "price": "4.50 €",
-    "price_value": 4.5,
+    "price": "3.60 €",
+    "price_value": 3.6,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "foreign",
@@ -75034,7 +75150,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/4178-silence-silence-lp-0781484061519.html",
     "image": "https://www.imuzika.lt/2273-home_default/silence-silence-lp.webp",
-    "first_seen": "2026-12-13T09:18:33.051399+00:00"
+    "first_seen": "2026-12-13T09:18:33.051399+00:00",
+    "previous_price": "4.50 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:4164",
@@ -390383,24 +390501,6 @@
     "first_seen": "2026-12-12T14:14:07.780430+00:00"
   },
   {
-    "id": "Vinilo zona:14668",
-    "artist": "Joe Bonamassa",
-    "album": "You & Me   2 Lp",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "foreign",
-    "condition": "Sealed",
-    "sleeve_condition": "Sealed",
-    "year": "2022",
-    "record_label": "Provogue",
-    "source": "Vinilo zona",
-    "url": "https://vinilozona.lt/parduotuve/naujos-lp/joe-bonamassa-%e2%80%8e-live-at-radio-city-music-hall/",
-    "image": "https://vinilozona.lt/wp-content/uploads/2021/04/R-25478908-1685192646-4768.jpg",
-    "first_seen": "2026-12-12T14:14:07.780430+00:00"
-  },
-  {
     "id": "Vinilo zona:14671",
     "artist": "Savage",
     "album": "Tonight",
@@ -401702,24 +401802,6 @@
     "source": "Vinilo zona",
     "url": "https://vinilozona.lt/parduotuve/rock-pop/steve-winwood-arc-of-a-diver/",
     "image": "https://vinilozona.lt/wp-content/uploads/2022/08/R-699476-1409501244-4947.jpg",
-    "first_seen": "2026-12-12T14:14:07.780430+00:00"
-  },
-  {
-    "id": "Vinilo zona:20056",
-    "artist": "Barclay James Harvest",
-    "album": "Mocking Bird – The Early Years",
-    "price": "10.00 €",
-    "price_value": 10.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "foreign",
-    "condition": "VG+",
-    "sleeve_condition": "VG+",
-    "year": "1980",
-    "record_label": "Harvest",
-    "source": "Vinilo zona",
-    "url": "https://vinilozona.lt/parduotuve/rock-pop/barclay-james-harvest-mocking-bird-the-early-years/",
-    "image": "https://vinilozona.lt/wp-content/uploads/2022/08/R-3020047-1378456726-9657.jpg",
     "first_seen": "2026-12-12T14:14:07.780430+00:00"
   },
   {
@@ -418744,7 +418826,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/solo-ansamblis-scenos-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/Solo-Scenos.jpg",
-    "stock": 3,
+    "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -423868,8 +423950,8 @@
     "id": "iMuzika:83915",
     "artist": "GIEDRIUS GELGOTAS",
     "album": "STRAZDIŠKASIS 1LP",
-    "price": "17.00 €",
-    "price_value": 17.0,
+    "price": "15.00 €",
+    "price_value": 15.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -423880,7 +423962,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83915-giedrius-gelgotas-strazdiskasis-lp.html",
     "image": "https://www.imuzika.lt/29752-home_default/giedrius-gelgotas-strazdiskasis-lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "17.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83762",
@@ -423922,8 +424006,8 @@
     "id": "iMuzika:83743",
     "artist": "BALTIC BALKAN",
     "album": "DRUMBACELĖ EP 1LP",
-    "price": "10.00 €",
-    "price_value": 10.0,
+    "price": "9.00 €",
+    "price_value": 9.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -423934,7 +424018,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83743-baltic-balkan-drumbacele-ep-lp.html",
     "image": "https://www.imuzika.lt/29557-home_default/baltic-balkan-drumbacele-ep-lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "10.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83742",
@@ -424066,8 +424152,8 @@
     "id": "iMuzika:83412",
     "artist": "TOMAS KUTAVIČIUS, PETRAS VYŠNIAUSKAS",
     "album": "NESKAITYTI LAIŠKAI 2LP",
-    "price": "23.00 €",
-    "price_value": 23.0,
+    "price": "21.00 €",
+    "price_value": 21.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -424078,7 +424164,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/83412-tomas-kutavicius-petras-vysniauskas-neskaityti-laiskai-2lp.html",
     "image": "https://www.imuzika.lt/29135-home_default/tomas-kutavicius-petras-vysniauskas-neskaityti-laiskai-2lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "23.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:83411",
@@ -424228,8 +424316,8 @@
     "id": "iMuzika:82000",
     "artist": "PRAURIMĖ RAGAS",
     "album": "YRA ŠALIS - LITHUANIAN SONGS AND ARIAS 1LP",
-    "price": "11.00 €",
-    "price_value": 11.0,
+    "price": "10.00 €",
+    "price_value": 10.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -424240,7 +424328,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/82000-praurime-ragas-yra-salis-lithuanian-songs-and-arias-lp-3-1000000000733.html",
     "image": "https://www.imuzika.lt/27462-home_default/praurime-ragas-yra-salis-lithuanian-songs-and-arias-lp-3.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "11.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81999",
@@ -424318,8 +424408,8 @@
     "id": "iMuzika:81979",
     "artist": "STASYS BARAS",
     "album": "OPERATIC ARIAS 1LP",
-    "price": "14.00 €",
-    "price_value": 14.0,
+    "price": "13.00 €",
+    "price_value": 13.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -424330,7 +424420,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81979-baras-stasys-operatic-arias-lp-3.html",
     "image": "https://www.imuzika.lt/27468-home_default/baras-stasys-operatic-arias-lp-3.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "14.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:81975",
@@ -424408,8 +424500,8 @@
     "id": "iMuzika:81622",
     "artist": "HIPERBOLĖ",
     "album": "HIPERBOLĖ '82 1LP",
-    "price": "359.00 €",
-    "price_value": 359.0,
+    "price": "323.00 €",
+    "price_value": 323.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -424420,7 +424512,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/81622-hiperbole-hiperbole-82-1lp.html",
     "image": "https://www.imuzika.lt/26866-home_default/hiperbole-hiperbole-82-1lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "359.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:77396",
@@ -424480,8 +424574,8 @@
     "id": "iMuzika:67074",
     "artist": "SUBTILUS",
     "album": "BLAST 1LP",
-    "price": "13.00 €",
-    "price_value": 13.0,
+    "price": "12.00 €",
+    "price_value": 12.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -424492,7 +424586,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/67074-subtilus-blast-lp.html",
     "image": "https://www.imuzika.lt/25992-home_default/subtilus-blast-lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "13.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:66822",
@@ -424696,8 +424792,8 @@
     "id": "iMuzika:61705",
     "artist": "ALGIS FEDIAJEVAS",
     "album": "PO TREJŲ METŲ 1LP",
-    "price": "11.00 €",
-    "price_value": 11.0,
+    "price": "10.00 €",
+    "price_value": 10.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -424708,7 +424804,9 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/61705-fediajevas-algis-po-treju-metu-lp.html",
     "image": "https://www.imuzika.lt/41133-home_default/fediajevas-algis-po-treju-metu-lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "11.00 €",
+    "price_changed_at": "2026-12-14T09:31:04.646142+00:00"
   },
   {
     "id": "iMuzika:61481",
