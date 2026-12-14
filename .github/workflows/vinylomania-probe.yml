@@ -24,7 +24,7 @@ jobs:
           rp.parse(rules.splitlines())
           rate=rp.request_rate(agent)
           delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          for kind in ["naujas","naudota,naudota-en"]:
+          for kind in ["naujas"]:
               url=base+"/prekes/?filter_formatas=lp,2lp,lpcd&query_type_formatas=or&filter_bukle="+kind+"&query_type_bukle=or"
               if not rp.can_fetch(agent,url):
                   raise RuntimeError("Catalog restricted")
@@ -38,6 +38,7 @@ jobs:
                   print("CLASSES",classes)
                   print("TITLE",re.findall(r'<h6[^>]*>(.*?)</h6>',card,re.S))
               print("PAGINATION",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html)[-8:])
+              print("CATEGORY LINKS",[(unescape(a),re.sub(r"<[^>]+>","",unescape(b)).strip()) for a,b in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',html,re.S) if re.search(r"lietu|lithuan",b,re.I)][:30])
               print("LT LINKS",[unescape(x) for x in re.findall(r'href="([^"]*(?:lietuvisk|lietuvi%C5%A1k)[^"]*)"',html,re.I)][:15])
               print("SELECTED FILTERS",re.findall(r'<li[^>]*class="[^"]*chosen[^"]*"[^>]*>.*?</li>',html,re.S)[:10])
           PY
