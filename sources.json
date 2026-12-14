@@ -49,5 +49,10 @@
     "name": "Muzikumas",
     "url": "https://muzikumas.lt/vinilines-ploksteles/",
     "enabled": true
+  },
+  {
+    "name": "Vinilai.eu",
+    "url": "https://vinilai.eu/",
+    "enabled": true
   }
 ]
