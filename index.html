@@ -306,7 +306,7 @@ if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
 }
 let offerCounts=new Map();
 function rebuildOfferCounts(){offerCounts=new Map();for(const r of records){if(!comparable(r))continue;const a=artistKey(r),b=albumKey(r);if(!a||!b)continue;const k=JSON.stringify([a,b]);offerCounts.set(k,(offerCounts.get(k)||0)+1);}}
-function offerCount(r){return offerCounts.get(JSON.stringify([artistKey(r),albumKey(r)]))||0;}
+function offerCount(r){return offerCounts.get(JSON.stringify([artistKey(r),albumKey(r)]))||(comparable(r)?1:0);}
 let filteredItems=[];
 let shown=0;
 const PAGE_SIZE=50;
