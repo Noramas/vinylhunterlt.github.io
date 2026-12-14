@@ -54,5 +54,10 @@
     "name": "Vinilai.eu",
     "url": "https://vinilai.eu/",
     "enabled": true
+  },
+  {
+    "name": "Vinylomania",
+    "url": "https://vinylomania.lt/produkto-kategorija/lietuviu/",
+    "enabled": true
   }
 ]
