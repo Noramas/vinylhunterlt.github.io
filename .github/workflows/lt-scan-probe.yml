@@ -1,0 +1,43 @@
+name: Lithuanian catalog test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -u - <<'PY'
+          import json,time
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlencode
+          from urllib.robotparser import RobotFileParser
+          agent="VinylHunterLT/0.8"
+          base="https://vinyloteka.lt"
+          def fetch(url):
+              with urlopen(Request(url,headers={"User-Agent":agent}),timeout=60) as r:
+                  return r.read(),r.headers
+          raw,_=fetch(base+"/robots.txt")
+          rp=RobotFileParser()
+          rp.parse(raw.decode().splitlines())
+          rate=rp.request_rate(agent)
+          delay=max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          for page in range(1,11):
+              url=base+"/wp-json/wc/store/v1/products/categories?"+urlencode({"per_page":100,"page":page})
+              if not rp.can_fetch(agent,url):
+                  raise RuntimeError("Restricted")
+              time.sleep(delay)
+              raw,h=fetch(url)
+              cats=json.loads(raw)
+              for c in cats:
+                  if "lietuvi" in (c["name"]+" "+c["slug"]).lower() or "lithuanian" in c["slug"]:
+                      print("LT CATEGORY",c["id"],c["name"],c["slug"],c.get("count"))
+              if page>=int(h.get("X-WP-TotalPages",1)):
+                  break
+          from imuzika import scan_imuzika
+          rows=scan_imuzika({"name":"iMuzika","url":"https://www.imuzika.lt/27-lp","country_group":"lt"})
+          print("IMUZIKA LT",len(rows))
+          PY
