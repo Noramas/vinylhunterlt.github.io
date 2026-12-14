@@ -28,17 +28,13 @@ jobs:
           rp.parse(rules.splitlines())
           rate=rp.request_rate(agent)
           delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          url=base+"collections/lietuviskos-vinilines-ploksteles"
-          for suffix in ("","?filter.v.availability=1"):
-              target=url+suffix
-              if not rp.can_fetch(agent,target): raise RuntimeError("Restricted")
-              time.sleep(delay)
-              h=fetch(target)
-              cards=re.split(r'<div class="f-column product-column">',h)[1:]
-              print("FILTER",suffix,"CARDS",len(cards))
-              for c in cards:
-                  title=re.search(r'<span class="reversed-link__text">(.*?)</span>',c,re.S)
-                  print("TITLE",unescape(title.group(1)) if title else "?")
-              for m in re.finditer(r'filter\.v\.availability',h):
-                  print("FACET",h[max(0,m.start()-250):m.end()+350])
+          url=base+"collections/vinyl-lp-all?filter.v.availability=1"
+          if not rp.can_fetch(agent,url): raise RuntimeError("Restricted")
+          time.sleep(delay)
+          h=fetch(url)
+          print("STOCK COUNT",re.findall(r'Yra sandėlyje</span>\s*<span class="count">(\d+)</span>',h))
+          print("NEXT",re.findall(r'<a[^>]*href="([^"]+)"[^>]*>',h)[-80:])
+          cards=re.split(r'<div class="f-column product-column">',h)[1:]
+          for c in cards:
+              print("TITLE",re.findall(r'<span class="reversed-link__text">(.*?)</span>',c,re.S)[:1],"PRICE",re.findall(r'<span class="f-price-item f-price-item--(?:regular|sale)">([^<]*)</span>',c),"BADGES",re.findall(r'<div class="custom-badge-text">(.*?)</div>',c,re.S))
           PY
