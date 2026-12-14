@@ -203,6 +203,9 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "CDholikas":
+        from cdholikas import check_cdholikas
+        return check_cdholikas(source)
     if source["name"] == "Vinylomania":
         from vinylomania import check_vinylomania
         return check_vinylomania({**source, "lt_only": True})
@@ -394,7 +397,7 @@ def main():
     source_attempts = load("status.json", {}).get("source_attempts", {})
     skipped = []
     night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
-    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas"}
+    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas"}
 
     for source in load("sources.json", []):
         if not source.get("enabled"):
