@@ -1,9 +1,10 @@
 {
-  "last_check": "2026-12-14T14:01:11.449872+00:00",
-  "total_records": 22130,
-  "new_records": 0,
-  "lithuanian_records": 1110,
+  "last_check": "2026-12-14T14:31:00.456847+00:00",
+  "total_records": 22135,
+  "new_records": 4,
+  "lithuanian_records": 1115,
   "checked_sources": [
+    "Atlikėjų parduotuvės",
     "Vinilo namai",
     "Vinilo zona",
     "iMuzika",
@@ -21,17 +22,16 @@
     "iMuzika": "2026-12-14T09:31:04.646142+00:00",
     "Muzikumas": "2026-12-14T09:31:04.646142+00:00",
     "Atlikėjų parduotuvės": "2026-12-14T11:30:55.373866+00:00",
-    "Atlikėjų parduotuvės:lt": "2026-12-14T13:31:00.278191+00:00",
-    "Vinilo namai:lt": "2026-12-14T14:01:11.449872+00:00",
-    "Vinilo zona:lt": "2026-12-14T14:01:11.449872+00:00",
-    "iMuzika:lt": "2026-12-14T14:01:11.449872+00:00",
-    "LPManija:lt": "2026-12-14T14:01:11.449872+00:00",
-    "GreenLP:lt": "2026-12-14T14:01:11.449872+00:00",
-    "Vinyloteka:lt": "2026-12-14T14:01:11.449872+00:00",
-    "Muzikumas:lt": "2026-12-14T14:01:11.449872+00:00"
+    "Atlikėjų parduotuvės:lt": "2026-12-14T14:31:00.456847+00:00",
+    "Vinilo namai:lt": "2026-12-14T14:31:00.456847+00:00",
+    "Vinilo zona:lt": "2026-12-14T14:31:00.456847+00:00",
+    "iMuzika:lt": "2026-12-14T14:31:00.456847+00:00",
+    "LPManija:lt": "2026-12-14T14:31:00.456847+00:00",
+    "GreenLP:lt": "2026-12-14T14:31:00.456847+00:00",
+    "Vinyloteka:lt": "2026-12-14T14:31:00.456847+00:00",
+    "Muzikumas:lt": "2026-12-14T14:31:00.456847+00:00"
   },
   "skipped_sources": [
-    "Atlikėjų parduotuvės",
     "Vinilai.eu"
   ],
   "errors": [],
