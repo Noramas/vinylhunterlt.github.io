@@ -7,35 +7,15 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Inspect public catalog
+      - uses: actions/checkout@v4
+      - name: Validate catalog parser
         run: |
-          python - <<'PY'
-          import urllib.request,urllib.robotparser,re,time
-          base="https://vinilas.lt"
-          agent="VinylHunterLT/0.5"
-          def get(url):
-              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":agent}),timeout=30) as r:
-                  return r.read().decode("utf-8","replace")
-          rules=get(base+"/robots.txt")
-          if not re.search(r"^User-agent:",rules,re.M|re.I):
-              raise RuntimeError("Invalid robots response")
-          rp=urllib.robotparser.RobotFileParser()
-          rp.parse(rules.splitlines())
-          rate=rp.request_rate(agent)
-          delay=max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          for path in ["/e-parduotuve/?filter=1&filter_ploksteles-bukle=naudota&product_cat=vinilas","/e-parduotuve/?filter=1&filter_ploksteles-bukle=nauja&product_cat=vinilas"]:
-              url=base+path
-              print("Allowed:",rp.can_fetch(agent,url),path)
-              if not rp.can_fetch(agent,url):
-                  continue
-              time.sleep(delay)
-              html=get(url)
-              print("Length:",len(html))
-              for marker in ["type-product","instock","outofstock","add_to_cart_button","product_cat-lietuviska","page-numbers"]:
-                  print(marker,html.count(marker))
-              matches=list(re.finditer(r'<[^>]+class=["\x27][^"\x27]*\btype-product\b[^"\x27]*["\x27][^>]*>',html,re.I))
-              print("Card starts:",len(matches))
-              for m in matches[:3]:
-                  print("Sample:",html[m.start():m.start()+6500])
-              print("Pagination:",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html)[:12])
+          python -u - <<'PY'
+          from vinilas import check_vinilas
+          from collections import Counter
+          records=check_vinilas({"name":"Vinilo studija"},page_limit=2)
+          print("COUNTS",dict(Counter((r["type"],r["country_group"]) for r in records)))
+          print("TOTAL",len(records))
+          for r in records[:3]+records[-3:]:
+              print("SAMPLE",r)
           PY
