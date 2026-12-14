@@ -202,6 +202,9 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "Vinilai.eu":
+        from vinilaieu import check_vinilaieu
+        return check_vinilaieu(source)
     if source["name"] == "Atlikėjų parduotuvės":
         from artists import check_artists
         return check_artists(source)
@@ -391,9 +394,9 @@ def main():
         if not source.get("enabled"):
             continue
 
-        if source["name"] in ("Vinilo namai", "Vinyloteka", "iMuzika", "Muzikumas", "Atlikėjų parduotuvės"):
+        if source["name"] in ("Vinilo namai", "Vinyloteka", "iMuzika", "Muzikumas", "Atlikėjų parduotuvės", "Vinilai.eu"):
             last = source_attempts.get(source["name"])
-            if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < (43200 if source["name"] in ("Vinyloteka", "iMuzika") else 3600 if source["name"] == "Atlikėjų parduotuvės" else 18000):
+            if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < (86400 if source["name"] == "Vinilai.eu" else 43200 if source["name"] in ("Vinyloteka", "iMuzika") else 3600 if source["name"] == "Atlikėjų parduotuvės" else 18000):
                 skipped.append(source["name"])
                 continue
         source_attempts[source["name"]] = now
