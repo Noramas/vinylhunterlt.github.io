@@ -1,5 +1,41 @@
 [
   {
+    "id": "Vinilo zona:9098",
+    "artist": "Manowar",
+    "album": "Fighting The World",
+    "price": "40.00 €",
+    "price_value": 40.0,
+    "type": "nepatikslinta",
+    "label": "Būklė nepatikslinta",
+    "country_group": "foreign",
+    "condition": "NM",
+    "sleeve_condition": "VG+",
+    "year": "1987",
+    "record_label": "Atco Records",
+    "source": "Vinilo zona",
+    "url": "https://vinilozona.lt/parduotuve/rock-pop/manowar-%e2%80%8e-fighting-the-world/",
+    "image": "https://vinilozona.lt/wp-content/uploads/2020/05/R-422445-1534001712-6295.jpeg.jpg",
+    "first_seen": "2026-12-14T11:01:11.429069+00:00"
+  },
+  {
+    "id": "Vinilo zona:18672",
+    "artist": "Various",
+    "album": "A Very Special Christmas  (Sting, U2, Madonna, Bon Jovi, Bryan Adams… )",
+    "price": "18.00 €",
+    "price_value": 18.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "foreign",
+    "condition": "VG+",
+    "sleeve_condition": "VG+",
+    "year": "1987",
+    "record_label": "A&M Records",
+    "source": "Vinilo zona",
+    "url": "https://vinilozona.lt/parduotuve/various-rinkiniai/various-desert-blues-ambiances-du-sahara/",
+    "image": "https://vinilozona.lt/wp-content/uploads/2026/07/R-699968-1768915242-9107.webp",
+    "first_seen": "2026-12-14T11:01:11.429069+00:00"
+  },
+  {
     "id": "iMuzika:66591",
     "artist": "NOAH KAHAN",
     "album": "LIVE FROM FENWAY PARK 2LP",
@@ -417211,7 +417247,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/vaidas-baumila-apzavai-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/VaidasBaumilaApzavai.jpg",
-    "stock": 87,
+    "stock": 86,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -417439,7 +417475,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/shower-last-moments-of-ep/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Shower.png",
-    "stock": 48,
+    "stock": 47,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
