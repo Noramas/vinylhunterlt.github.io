@@ -8,6 +8,30 @@
     {
       "listing_id": 4571495772,
       "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 1027136576,
+      "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 385527688,
+      "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 2927552653,
+      "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 4594679155,
+      "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 3831548039,
+      "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 4502932779,
+      "expected_ships_from": "Lithuania"
     }
   ]
 }
