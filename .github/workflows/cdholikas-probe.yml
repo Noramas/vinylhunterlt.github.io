@@ -29,12 +29,16 @@ jobs:
           rate=rp.request_rate(agent)
           delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
           url=base+"collections/lietuviskos-vinilines-ploksteles"
-          if not rp.can_fetch(agent,url): raise RuntimeError("Restricted")
-          time.sleep(delay)
-          h=fetch(url)
-          cards=re.split(r'<div class="f-column product-column">',h)[1:]
-          print("CARDS",len(cards))
-          for c in cards[:12]:
-              c=re.sub(r"<style\b[^>]*>.*?</style>","",c,flags=re.S)
-              print("CARD",c[:14000])
+          for suffix in ("","?filter.v.availability=1"):
+              target=url+suffix
+              if not rp.can_fetch(agent,target): raise RuntimeError("Restricted")
+              time.sleep(delay)
+              h=fetch(target)
+              cards=re.split(r'<div class="f-column product-column">',h)[1:]
+              print("FILTER",suffix,"CARDS",len(cards))
+              for c in cards:
+                  title=re.search(r'<span class="reversed-link__text">(.*?)</span>',c,re.S)
+                  print("TITLE",unescape(title.group(1)) if title else "?")
+              for m in re.finditer(r'filter\.v\.availability',h):
+                  print("FACET",h[max(0,m.start()-250):m.end()+350])
           PY
