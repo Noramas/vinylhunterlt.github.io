@@ -6,46 +6,13 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
-      - name: Inspect public storefront
-        run: |
+      - uses: actions/checkout@v4
+      - run: |
           python -u - <<'PY'
-          import re, time
-          from html import unescape
-          from urllib.request import Request, urlopen
-          from urllib.robotparser import RobotFileParser
-          from urllib.parse import urlsplit, urljoin
-          base="https://vinilai.eu"
-          agent="VinylHunterLT/0.5"
-          def get(url):
-              with urlopen(Request(url,headers={"User-Agent":agent}),timeout=30) as r:
-                  if urlsplit(r.geturl()).hostname not in ("vinilai.eu","www.vinilai.eu"):
-                      raise RuntimeError("Unexpected redirect")
-                  return r.read().decode("utf-8","replace")
-          rules=get(base+"/robots.txt")
-          if not re.search(r"^User-agent:",rules,re.M|re.I):
-              raise RuntimeError("Invalid robots response")
-          rp=RobotFileParser()
-          rp.parse(rules.splitlines())
-          url=base+"/"
-          if not rp.can_fetch(agent,url):
-              raise RuntimeError("Restricted by robots.txt")
-          rate=rp.request_rate(agent)
-          time.sleep(max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
-          html=get(url)
-          print("TITLE",re.findall(r"<title[^>]*>(.*?)</title>",html,re.S|re.I))
-          print("LENGTH",len(html))
-          for marker in ["woocommerce","type-product","instock","product-miniature","shopify","add_to_cart_button"]:
-              print(marker,html.count(marker))
-          for slug in ["veronika-fischer-band-aufstehn","donna-summer-live-and-more","peter-gabriel-peter-gabriel-lp-album"]:
-              url=base+"/produktas/"+slug+"/"
-              if not rp.can_fetch(agent,url):
-                  raise RuntimeError("Restricted product")
-              time.sleep(max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
-              page=get(url)
-              print("PRODUCT",url)
-              for pattern in [r'<table\b[^>]*class="[^"]*woocommerce-product-attributes[^"]*"[^>]*>.*?</table>',r'<div\b[^>]*class="[^"]*woocommerce-product-details__short-description[^"]*"[^>]*>.*?</div>',r'<div\b[^>]*id="tab-description"[^>]*>.*?</div>']:
-                  for part in re.findall(pattern,page,re.S):
-                      print(re.sub(r"<[^>]+>"," ",unescape(part))[:5000])
+          from vinilaieu import check_vinilaieu
+          rows=check_vinilaieu({"name":"Vinilai.eu"},page_limit=1)
+          print("TOTAL",len(rows))
+          print("SAMPLE",rows[:3])
           PY
