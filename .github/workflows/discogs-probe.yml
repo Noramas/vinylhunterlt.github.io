@@ -22,6 +22,7 @@ jobs:
           seller=urllib.parse.quote(listing["seller"]["username"],safe="")
           from collections import Counter
           counts=Counter()
+          formats=Counter()
           seen=set()
           page=1
           while True:
@@ -36,7 +37,8 @@ jobs:
                       continue
                   counts["active"]+=1
                   fmt=str(item.get("release",{}).get("format","")).lower()
-                  if "vinyl" in fmt:
+                  formats[fmt]+=1
+                  if "vinyl" in fmt or __import__("re").search(r"\b(?:lp|12 inch|7 inch|10 inch)\b",fmt):
                       counts["vinyl"]+=1
                       if str(item.get("ships_from","")).lower()=="lithuania":
                           counts["vinyl_ships_from_lithuania"]+=1
@@ -54,4 +56,5 @@ jobs:
               page+=1
           print("Pages scanned:",page,"of",pages)
           print("Aggregate counts:",dict(counts))
+          print("Format histogram:",dict(formats))
           PY
