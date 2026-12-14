@@ -13,7 +13,8 @@ jobs:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
         run: |
           python - <<'PY'
-          import os,json,urllib.request,urllib.error,time
+          import os,json,urllib.request,urllib.error,urllib.parse,time,re
+          from collections import Counter
           config=json.load(open("discogs_sellers.json"))
           sellers=set()
           errors=0
@@ -28,7 +29,7 @@ jobs:
                   if str(item.get("ships_from","")).strip().lower()!="lithuania":
                       non_lt+=1
                       continue
-                  seller=item["seller"]["username"].casefold()
+                  seller=item["seller"]["username"]
                   if seller in sellers:
                       duplicates+=1
                   sellers.add(seller)
@@ -41,4 +42,36 @@ jobs:
           print("Duplicates:",duplicates)
           print("Non-Lithuanian or unknown:",non_lt)
           print("Errors:",errors)
+          totals=Counter()
+          for seller in sorted(sellers):
+              counts=Counter()
+              seen=set()
+              try:
+                  for page in range(1,101):
+                      time.sleep(2)
+                      path="/users/"+urllib.parse.quote(seller,safe="")+"/inventory?status=For%20Sale&per_page=100&page="+str(page)
+                      req=urllib.request.Request("https://api.discogs.com"+path,headers={"Authorization":"Discogs token="+os.environ["DISCOGS_TOKEN"],"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
+                      with urllib.request.urlopen(req,timeout=30) as r:
+                          data=json.load(r)
+                      for item in data["listings"]:
+                          if item["id"] in seen or item.get("status")!="For Sale":
+                              continue
+                          seen.add(item["id"])
+                          counts["active"]+=1
+                          fmt=str(item.get("release",{}).get("format","")).lower()
+                          if re.search(r'(?:^|[\s,+])(?:\d+x\s*)?(?:vinyl|lp|(?:7|10|12)\s*(?:"|inch))(?=$|[\s,+])',fmt) and str(item.get("ships_from","")).strip().lower()=="lithuania":
+                              counts["vinyl_lt"]+=1
+                      if page>=int(data["pagination"]["pages"]):
+                          totals["completed_sellers"]+=1
+                          break
+                  else:
+                      totals["partial_sellers"]+=1
+              except urllib.error.HTTPError as e:
+                  totals["failed_sellers"]+=1
+                  print("Inventory HTTP error:",e.code)
+                  if e.code==429:
+                      totals.update(counts)
+                      break
+              totals.update(counts)
+          print("Inventory totals:",dict(totals))
           PY
