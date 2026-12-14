@@ -7,54 +7,38 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Test seller inventory schema
+      - uses: actions/checkout@v4
+      - name: Resolve seller candidates
         env:
           DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
         run: |
           python - <<'PY'
-          import os,json,urllib.request,urllib.parse,urllib.error,time
-          token=os.environ["DISCOGS_TOKEN"]
-          def get(path):
-              req=urllib.request.Request("https://api.discogs.com"+path,headers={"Authorization":"Discogs token="+token,"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
-              with urllib.request.urlopen(req,timeout=30) as r:
-                  return json.load(r)
-          listing=get("/marketplace/listings/4609330054")
-          seller=urllib.parse.quote(listing["seller"]["username"],safe="")
-          from collections import Counter
-          counts=Counter()
-          formats=Counter()
-          seen=set()
-          page=1
-          while True:
+          import os,json,urllib.request,urllib.error,time
+          config=json.load(open("discogs_sellers.json"))
+          sellers=set()
+          errors=0
+          non_lt=0
+          duplicates=0
+          for candidate in config["sellers"]:
               time.sleep(2)
-              data=get("/users/"+seller+"/inventory?status=For%20Sale&per_page=100&page="+str(page))
-              pages=int(data["pagination"]["pages"])
-              for item in data["listings"]:
-                  if item["id"] in seen:
+              req=urllib.request.Request("https://api.discogs.com/marketplace/listings/"+str(candidate["listing_id"]),headers={"Authorization":"Discogs token="+os.environ["DISCOGS_TOKEN"],"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
+              try:
+                  with urllib.request.urlopen(req,timeout=30) as r:
+                      item=json.load(r)
+                  if str(item.get("ships_from","")).strip().lower()!="lithuania":
+                      non_lt+=1
                       continue
-                  seen.add(item["id"])
-                  if item.get("status")!="For Sale":
-                      continue
-                  counts["active"]+=1
-                  fmt=str(item.get("release",{}).get("format","")).lower()
-                  formats[fmt]+=1
-                  if __import__("re").search(r'(?:^|[\s,+])(?:\d+x\s*)?(?:vinyl|lp|(?:7|10|12)\s*(?:"|inch))(?=$|[\s,+])',fmt):
-                      counts["vinyl"]+=1
-                      if str(item.get("ships_from","")).lower()=="lithuania":
-                          counts["vinyl_ships_from_lithuania"]+=1
-                  elif "cassette" in fmt:
-                      counts["cassette"]+=1
-                  elif __import__("re").search(r'(?:^|[\s,+])(?:\d+x)?(?:cd|cdr|sacd)(?=$|[\s,+])',fmt):
-                      counts["cd"]+=1
-                  else:
-                      counts["other_or_unknown"]+=1
-              if page>=pages:
-                  break
-              if page>=100:
-                  print("Partial scan: page limit reached")
-                  break
-              page+=1
-          print("Pages scanned:",page,"of",pages)
-          print("Aggregate counts:",dict(counts))
-          print("Format histogram:",dict(formats))
+                  seller=item["seller"]["username"].casefold()
+                  if seller in sellers:
+                      duplicates+=1
+                  sellers.add(seller)
+              except urllib.error.HTTPError as e:
+                  errors+=1
+                  print("HTTP error:",e.code)
+                  if e.code==429:
+                      break
+          print("Unique Lithuanian sellers:",len(sellers))
+          print("Duplicates:",duplicates)
+          print("Non-Lithuanian or unknown:",non_lt)
+          print("Errors:",errors)
           PY
