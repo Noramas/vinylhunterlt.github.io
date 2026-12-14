@@ -28,11 +28,17 @@ jobs:
           rp.parse(rules.splitlines())
           rate=rp.request_rate(agent)
           delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          if not rp.can_fetch(agent,base): raise RuntimeError("Restricted")
-          time.sleep(delay)
-          h=fetch(base)
-          for link,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',h,re.S):
-              label=unescape(re.sub(r"<[^>]+>"," ",label)).strip()
-              if re.search("vinil|lietuvi|plokštel",link+" "+label,re.I):
-                  print("LINK",urljoin(base,unescape(link)),label[:150])
+          for path in ("collections/lietuviskos-vinilines-ploksteles","collections/vinyl-lp-all"):
+              url=base+path
+              if not rp.can_fetch(agent,url): raise RuntimeError("Restricted")
+              time.sleep(delay)
+              h=fetch(url)
+              print("COLLECTION",path)
+              links=list(dict.fromkeys(re.findall(r'href="([^"]*/products/[^"]+)"',h)))
+              print("PRODUCT LINKS",links[:40])
+              for m in list(re.finditer(r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>',h,re.S))[:5]:
+                  print("JSONLD",m.group(1)[:4000])
+              for m in list(re.finditer(r'href="[^"]*/products/[^"]+"',h))[:3]:
+                  print("CARD HTML",h[max(0,m.start()-1200):m.end()+3500])
+              print("PAGINATION",re.findall(r'href="([^"]*[?&]page=\d+[^"]*)"',h)[:30])
           PY
