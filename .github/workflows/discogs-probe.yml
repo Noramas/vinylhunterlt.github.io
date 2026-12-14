@@ -1,0 +1,29 @@
+name: Discogs API test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test official API
+        env:
+          DISCOGS_TOKEN: ${{ secrets.DISCOGS_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error, time
+          token = os.environ.get("DISCOGS_TOKEN")
+          if not token:
+              raise SystemExit("DISCOGS_TOKEN missing")
+          for path in ["/oauth/identity", "/database/search?artist=Depeche%20Mode&release_title=Violator&type=release&per_page=1", "/marketplace/stats/1"]:
+              req = urllib.request.Request("https://api.discogs.com"+path, headers={"Authorization":"Discogs token="+token,"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
+              try:
+                  with urllib.request.urlopen(req, timeout=30) as response:
+                      data=json.load(response)
+                      print(path.split("?")[0], "HTTP", response.status, "fields:", ", ".join(sorted(data.keys())))
+              except urllib.error.HTTPError as e:
+                  print(path.split("?")[0], "HTTP", e.code)
+                  raise SystemExit(1)
+              time.sleep(2)
+          PY
