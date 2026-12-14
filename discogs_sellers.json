@@ -4,6 +4,10 @@
     {
       "listing_id": 4609330054,
       "expected_ships_from": "Lithuania"
+    },
+    {
+      "listing_id": 4571495772,
+      "expected_ships_from": "Lithuania"
     }
   ]
 }
