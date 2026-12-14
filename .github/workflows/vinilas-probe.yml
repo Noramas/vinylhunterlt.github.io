@@ -1,0 +1,41 @@
+name: Vinilo Studija test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect public catalog
+        run: |
+          python - <<'PY'
+          import urllib.request,urllib.robotparser,re,time
+          base="https://vinilas.lt"
+          agent="VinylHunterLT/0.5"
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":agent}),timeout=30) as r:
+                  return r.read().decode("utf-8","replace")
+          rules=get(base+"/robots.txt")
+          if not re.search(r"^User-agent:",rules,re.M|re.I):
+              raise RuntimeError("Invalid robots response")
+          rp=urllib.robotparser.RobotFileParser()
+          rp.parse(rules.splitlines())
+          rate=rp.request_rate(agent)
+          delay=max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          for path in ["/e-parduotuve/?filter=1&filter_ploksteles-bukle=naudota&product_cat=vinilas","/e-parduotuve/"]:
+              url=base+path
+              print("Allowed:",rp.can_fetch(agent,url),path)
+              if not rp.can_fetch(agent,url):
+                  continue
+              time.sleep(delay)
+              html=get(url)
+              print("Length:",len(html))
+              for marker in ["type-product","instock","outofstock","add_to_cart_button","product_cat-lietuviska","page-numbers"]:
+                  print(marker,html.count(marker))
+              cards=re.findall(r'<li\\b[^>]*class="[^"]*type-product[^"]*"[^>]*>.*?</li>',html,re.S)
+              print("Cards:",len(cards))
+              for card in cards[:3]:
+                  print("Sample:",card[:5000])
+              print("Pagination:",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html)[:12])
+          PY
