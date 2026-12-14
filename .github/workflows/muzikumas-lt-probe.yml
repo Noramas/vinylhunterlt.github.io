@@ -17,11 +17,13 @@ jobs:
           from html import unescape
           rp=RobotFileParser()
           rp.parse(fetch(BASE+"/robots.txt").splitlines())
-          url=BASE+"/vinilines-ploksteles/"
+          url=BASE+"/lietuviska-muzika/"
           if not rp.can_fetch("VinylHunterLT/0.5",url):
               raise RuntimeError("Restricted")
           time.sleep(10)
           page=fetch(url)
+          for classes,card in re.findall(r'<li\b[^>]*class="([^"]*\btype-product\b[^"]*)"[^>]*>(.*?)</li>',page,re.S):
+              print("CARD",classes,clean(card)[:180])
           for link,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',page,re.S):
               if re.search(r'lietuvi|/lt/|lietuvis',link+" "+clean(label),re.I):
                   print("LINK",urljoin(url,unescape(link)),clean(label)[:150])
