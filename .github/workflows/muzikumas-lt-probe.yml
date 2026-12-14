@@ -1,0 +1,28 @@
+name: Muzikumas Lithuanian test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -u - <<'PY'
+          from muzikumas import fetch,clean,BASE
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urljoin
+          import re,time
+          from html import unescape
+          rp=RobotFileParser()
+          rp.parse(fetch(BASE+"/robots.txt").splitlines())
+          url=BASE+"/vinilines-ploksteles/"
+          if not rp.can_fetch("VinylHunterLT/0.5",url):
+              raise RuntimeError("Restricted")
+          time.sleep(10)
+          page=fetch(url)
+          for link,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',page,re.S):
+              if re.search(r'lietuvi|/lt/|lietuvis',link+" "+clean(label),re.I):
+                  print("LINK",urljoin(url,unescape(link)),clean(label)[:150])
+          PY
