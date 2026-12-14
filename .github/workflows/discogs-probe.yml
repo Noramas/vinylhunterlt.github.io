@@ -18,7 +18,10 @@ jobs:
               req=urllib.request.Request("https://api.discogs.com"+path,headers={"Authorization":"Discogs token="+token,"User-Agent":"VinylHunterLT/0.5 +https://vinylhunterlt.github.io/"})
               with urllib.request.urlopen(req,timeout=30) as r:
                   return json.load(r)
-          identity=get("/oauth/identity")
+          listing=get("/marketplace/listings/4609330054")
+          print("Listing fields:",sorted(listing.keys()))
+          identity=listing["seller"]
+          print("Seller fields:",sorted(identity.keys()))
           time.sleep(2)
           try:
               data=get("/users/"+urllib.parse.quote(identity["username"],safe="")+"/inventory?status=For%20Sale&per_page=5")
