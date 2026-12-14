@@ -59,5 +59,10 @@
     "name": "Vinylomania",
     "url": "https://vinylomania.lt/produkto-kategorija/lietuviu/",
     "enabled": true
+  },
+  {
+    "name": "CDholikas",
+    "url": "https://cdholikas.lt/",
+    "enabled": true
   }
 ]
