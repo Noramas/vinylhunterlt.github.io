@@ -38,8 +38,14 @@ jobs:
           print("LENGTH",len(html))
           for marker in ["woocommerce","type-product","instock","product-miniature","shopify","add_to_cart_button"]:
               print(marker,html.count(marker))
+          cards=re.findall(r'<li\b[^>]*class="([^"]*\btype-product\b[^"]*)"[^>]*>(.*?)</li>',html,re.S)
+          print("CARDS",len(cards))
+          for classes,card in cards[:4]:
+              print("CARD",classes,card[:4500])
+          print("COUNT",re.findall(r'<p[^>]*class="[^"]*woocommerce-result-count[^"]*"[^>]*>(.*?)</p>',html,re.S))
+          print("PAGINATION",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html))
           for href,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',html,re.S|re.I):
               label=re.sub(r"<[^>]+>","",unescape(label)).strip()
-              if label and re.search(r"vinil|plokšt|plokst|naudot|nauj|parduotuv|katalog|shop|lietuvi",label,re.I):
+              if label and ("produkto-kategorija" in href or "filter_" in href or re.search(r"vinil|plokšt|plokst|naudot|nauj|parduotuv|katalog|shop|lietuvi",label,re.I)):
                   print("LINK",urljoin(url,unescape(href)),label[:150])
           PY
