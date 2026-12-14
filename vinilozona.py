@@ -60,7 +60,8 @@ def check_vinilozona(source):
             "per_page": 100,
             "orderby": "id",
             "order": "asc",
-            "page": page
+            "page": page,
+            **({"category":19} if source.get("lt_only") else {})
         })
 
         url = BASE + "/wp-json/wc/store/v1/products?" + params
