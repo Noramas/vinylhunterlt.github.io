@@ -6,13 +6,13 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - run: |
           python -u - <<'PY'
           from vinilaieu import check_vinilaieu
-          rows=check_vinilaieu({"name":"Vinilai.eu"},page_limit=1)
+          rows=check_vinilaieu({"name":"Vinilai.eu"})
           print("TOTAL",len(rows))
           print("SAMPLE",rows[:3])
           PY
