@@ -1,0 +1,36 @@
+name: Pegasas API and catalog test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check public catalog access
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.robotparser, re, time
+          agent="VinylHunterLT/0.5"
+          base="https://www.pegasas.lt"
+          url=base+"/muzika/vinilines-ploksteles/"
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":agent}),timeout=30) as r:
+                  return r.read().decode("utf-8","replace")
+          rules=get(base+"/robots.txt")
+          if not re.search(r"^User-agent:",rules,re.M|re.I):
+              raise RuntimeError("Invalid robots response")
+          rp=urllib.robotparser.RobotFileParser()
+          rp.parse(rules.splitlines())
+          print("Catalog allowed:",rp.can_fetch(agent,url))
+          if not rp.can_fetch(agent,url):
+              raise SystemExit("Catalog restricted")
+          rate=rp.request_rate(agent)
+          time.sleep(max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
+          html=get(url)
+          print("HTML length:",len(html))
+          for marker in ["Sandėlyje","Pegaso klubo kaina","product-item-info","product-item-link","price-box","application/ld+json","Išsiųsime"]:
+              print(marker,html.count(marker))
+          for m in list(re.finditer(r'<[^>]+class="[^"]*product-item-info[^"]*"[^>]*>',html))[:2]:
+              print("Sample card:",html[m.start():m.start()+7000])
+          PY
