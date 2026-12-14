@@ -3,29 +3,22 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: vinylomania-scan
+  cancel-in-progress: false
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
-      - name: Test catalog reader
+      - name: Validate full catalog
         run: |
           python -u - <<'PY'
-          from vinylomania import check_vinylomania, fetch, BASE, AGENT
-          from urllib.robotparser import RobotFileParser
+          from vinylomania import check_vinylomania
           from collections import Counter
-          import re, time
-          rows=check_vinylomania({"name":"Vinylomania"},page_limit=2)
-          print("COUNTS",Counter(r["type"] for r in rows))
+          rows=check_vinylomania({"name":"Vinylomania"})
+          print("TOTAL",len(rows))
+          print("COUNTS",Counter((r["country_group"],r["type"]) for r in rows))
           print("SAMPLE",rows[:2])
-          rp=RobotFileParser()
-          rp.parse(fetch(BASE+"/robots.txt").splitlines())
-          url=BASE+"/produkto-kategorija/lietuviu/"
-          if not rp.can_fetch(AGENT,url):
-              raise RuntimeError("Restricted category")
-          rate=rp.request_rate(AGENT)
-          time.sleep(max(15,rp.crawl_delay(AGENT) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
-          html=fetch(url)
-          print("LT CLASSES",re.findall(r'<li\b[^>]*class="([^"]*\btype-product\b[^"]*)"',html)[:5])
           PY
