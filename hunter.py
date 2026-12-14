@@ -4,6 +4,7 @@ import time
 import html
 from pathlib import Path
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 from urllib.parse import urlparse, parse_qs, urlencode
 from urllib.robotparser import RobotFileParser
@@ -389,22 +390,36 @@ def main():
     new_count = 0
     source_attempts = load("status.json", {}).get("source_attempts", {})
     skipped = []
+    night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
+    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas"}
 
     for source in load("sources.json", []):
         if not source.get("enabled"):
             continue
 
-        if source["name"] in ("Vinilo namai", "Vinyloteka", "iMuzika", "Muzikumas", "Atlikėjų parduotuvės", "Vinilai.eu"):
-            last = source_attempts.get(source["name"])
-            if last and (datetime.fromisoformat(now) - datetime.fromisoformat(last)).total_seconds() < (86400 if source["name"] == "Vinilai.eu" else 43200 if source["name"] in ("Vinyloteka", "iMuzika") else 3600 if source["name"] == "Atlikėjų parduotuvės" else 18000):
-                skipped.append(source["name"])
-                continue
-        source_attempts[source["name"]] = now
+        name = source["name"]
+        full = night and name in mixed | {"Vinilai.eu"}
+        lt_only = name in mixed and not full
+        if name == "Vinilai.eu" and not night:
+            skipped.append(name)
+            continue
+        attempt_key = name + (":full" if full else ":lt")
+        interval = 86400 if full else 3600 if name == "Atlikėjų parduotuvės" else 0
+        # Allow a daily scan even if yesterday started slightly later.
+        last = source_attempts.get(attempt_key)
+        if last and ((full and datetime.fromisoformat(last).astimezone(ZoneInfo("Europe/Vilnius")).date() == datetime.now(ZoneInfo("Europe/Vilnius")).date()) or (not full and (datetime.fromisoformat(now)-datetime.fromisoformat(last)).total_seconds() < interval)):
+            skipped.append(name)
+            continue
+        source_attempts[attempt_key] = now
         try:
-            found = check_source(source)
+            found = check_source({**source, "lt_only": lt_only})
+            if lt_only:
+                found = [r for r in found if r.get("country_group") == "lt"]
+                if not found:
+                    raise RuntimeError("No Lithuanian records; preserving previous catalog")
 
             for key in list(records):
-                if records[key].get("source") == source["name"]:
+                if records[key].get("source") == source["name"] and (not lt_only or records[key].get("country_group") == "lt"):
                     del records[key]
 
             for record in found:
