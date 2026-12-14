@@ -23,7 +23,7 @@ jobs:
           rp.parse(rules.splitlines())
           rate=rp.request_rate(agent)
           delay=max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          for path in ["/e-parduotuve/?filter=1&filter_ploksteles-bukle=naudota&product_cat=vinilas","/e-parduotuve/"]:
+          for path in ["/e-parduotuve/?filter=1&filter_ploksteles-bukle=naudota&product_cat=vinilas","/e-parduotuve/?filter=1&filter_ploksteles-bukle=nauja&product_cat=vinilas"]:
               url=base+path
               print("Allowed:",rp.can_fetch(agent,url),path)
               if not rp.can_fetch(agent,url):
