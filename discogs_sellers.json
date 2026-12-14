@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "sellers": [
+    {
+      "listing_id": 4609330054,
+      "expected_ships_from": "Lithuania"
+    }
+  ]
+}
