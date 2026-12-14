@@ -33,9 +33,9 @@ jobs:
               print("Length:",len(html))
               for marker in ["type-product","instock","outofstock","add_to_cart_button","product_cat-lietuviska","page-numbers"]:
                   print(marker,html.count(marker))
-              cards=re.findall(r'<li\\b[^>]*class="[^"]*type-product[^"]*"[^>]*>.*?</li>',html,re.S)
-              print("Cards:",len(cards))
-              for card in cards[:3]:
-                  print("Sample:",card[:5000])
+              matches=list(re.finditer(r'<[^>]+class=["\x27][^"\x27]*\btype-product\b[^"\x27]*["\x27][^>]*>',html,re.I))
+              print("Card starts:",len(matches))
+              for m in matches[:3]:
+                  print("Sample:",html[m.start():m.start()+6500])
               print("Pagination:",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html)[:12])
           PY
