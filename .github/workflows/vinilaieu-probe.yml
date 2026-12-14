@@ -38,14 +38,14 @@ jobs:
           print("LENGTH",len(html))
           for marker in ["woocommerce","type-product","instock","product-miniature","shopify","add_to_cart_button"]:
               print(marker,html.count(marker))
-          cards=re.findall(r'<li\b[^>]*class="([^"]*\btype-product\b[^"]*)"[^>]*>(.*?)</li>',html,re.S)
-          print("CARDS",len(cards))
-          for classes,card in cards[:4]:
-              print("CARD",classes,card[:4500])
-          print("COUNT",re.findall(r'<p[^>]*class="[^"]*woocommerce-result-count[^"]*"[^>]*>(.*?)</p>',html,re.S))
-          print("PAGINATION",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html))
-          for href,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',html,re.S|re.I):
-              label=re.sub(r"<[^>]+>","",unescape(label)).strip()
-              if label and ("produkto-kategorija" in href or "filter_" in href or re.search(r"vinil|plokšt|plokst|naudot|nauj|parduotuv|katalog|shop|lietuvi",label,re.I)):
-                  print("LINK",urljoin(url,unescape(href)),label[:150])
+          for slug in ["veronika-fischer-band-aufstehn","donna-summer-live-and-more","peter-gabriel-peter-gabriel-lp-album"]:
+              url=base+"/produktas/"+slug+"/"
+              if not rp.can_fetch(agent,url):
+                  raise RuntimeError("Restricted product")
+              time.sleep(max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
+              page=get(url)
+              print("PRODUCT",url)
+              for pattern in [r'<table\b[^>]*class="[^"]*woocommerce-product-attributes[^"]*"[^>]*>.*?</table>',r'<div\b[^>]*class="[^"]*woocommerce-product-details__short-description[^"]*"[^>]*>.*?</div>',r'<div\b[^>]*id="tab-description"[^>]*>.*?</div>']:
+                  for part in re.findall(pattern,page,re.S):
+                      print(re.sub(r"<[^>]+>"," ",unescape(part))[:5000])
           PY
