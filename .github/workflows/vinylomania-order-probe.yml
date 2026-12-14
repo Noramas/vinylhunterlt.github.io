@@ -1,0 +1,44 @@
+name: Vinylomania ordering test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: vinylomania-scan
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -u - <<'PY'
+          from vinylomania import fetch,BASE,AGENT
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urlencode
+          import re,time
+          rp=RobotFileParser()
+          rp.parse(fetch(BASE+"/robots.txt").splitlines())
+          rate=rp.request_rate(AGENT)
+          delay=max(15,rp.crawl_delay(AGENT) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          def page(path,kind,order):
+              q={"filter_formatas":"lp,2lp,lpcd","query_type_formatas":"or","filter_bukle":kind,"query_type_bukle":"or"}
+              if order: q["orderby"]=order
+              url=BASE+path+"?"+urlencode(q)
+              if not rp.can_fetch(AGENT,url): raise RuntimeError("Restricted")
+              time.sleep(delay)
+              h=fetch(url)
+              ids=re.findall(r'<li\b[^>]*class="[^"]*\btype-product\b[^"]*\bpost-(\d+)\b',h)
+              print("PAGE",path,kind,order,"IDS",ids)
+              print("COUNT",re.findall(r'<p[^>]*class="[^"]*woocommerce-result-count[^"]*"[^>]*>(.*?)</p>',h,re.S))
+              print("NEXT",re.findall(r'<a\b[^>]*class="[^"]*\bnext page-numbers\b[^"]*"[^>]*href="([^"]+)"',h))
+              return set(ids)
+          for order in ("","id","title"):
+              a=page("/prekes/page/130/","naudota,naudota-en",order)
+              b=page("/prekes/page/131/","naudota,naudota-en",order)
+              c=page("/prekes/page/130/","naudota,naudota-en",order)
+              print("OVERLAP",order,a&b,"REPEAT MATCH",a==c)
+          for kind in ("naujas","naudota,naudota-en"):
+              page("/produkto-kategorija/lietuviu/",kind,"")
+          PY
