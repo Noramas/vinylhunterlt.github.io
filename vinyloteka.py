@@ -34,7 +34,7 @@ def check_vinyloteka(source):
     seen = set()
     expected = None
     for page in range(1, 301):
-        products, headers = get("products", {"per_page": 100, "stock_status": "instock", "page": page})
+        products, headers = get("products", {"per_page": 100, "stock_status": "instock", "page": page, **({"category":372} if source.get("lt_only") else {})})
         pages = int(headers["X-WP-TotalPages"])
         total = int(headers["X-WP-Total"])
         if expected is None:
