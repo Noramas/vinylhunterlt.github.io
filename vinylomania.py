@@ -26,13 +26,14 @@ def check_vinylomania(source, page_limit=None):
     records = {}
     all_ids = set()
     for kind, label in (("naujas", "nauji"), ("naudota,naudota-en", "naudoti")):
-        url = BASE + "/prekes/?filter_formatas=lp,2lp,lpcd&query_type_formatas=or&filter_bukle=" + kind + "&query_type_bukle=or"
+        url = BASE + ("/produkto-kategorija/lietuviu/" if source.get("lt_only") else "/prekes/") + "?orderby=id&filter_formatas=lp,2lp,lpcd&query_type_formatas=or&filter_bukle=" + kind + "&query_type_bukle=or"
         visited = set()
         seen = set()
+        last_id = -1
         expected = None
         while url:
             q = parse_qs(urlsplit(url).query)
-            if url in visited or len(visited) >= 600 or urlsplit(url).hostname != "vinylomania.lt" or q.get("filter_bukle") != [kind] or q.get("filter_formatas") != ["lp,2lp,lpcd"]:
+            if url in visited or len(visited) >= 600 or urlsplit(url).hostname != "vinylomania.lt" or q.get("orderby") != ["id"] or q.get("filter_bukle") != [kind] or q.get("filter_formatas") != ["lp,2lp,lpcd"]:
                 raise RuntimeError("Invalid pagination")
             if not robots.can_fetch(AGENT, url):
                 raise RuntimeError("Restricted by robots.txt")
@@ -56,8 +57,11 @@ def check_vinylomania(source, page_limit=None):
                 if not pid:
                     raise RuntimeError("Missing product ID")
                 key = source["name"] + ":" + pid.group(1)
+                if int(pid.group(1)) <= last_id:
+                    raise RuntimeError(f"Unstable ID order: {kind} page {len(visited)} ID {key} after {last_id}")
+                last_id = int(pid.group(1))
                 if key in all_ids:
-                    raise RuntimeError("Repeated product or overlapping filters")
+                    raise RuntimeError(f"Repeated product or overlapping filters: {kind} page {len(visited)} ID {key}")
                 all_ids.add(key)
                 seen.add(key)
                 if not {"instock", "purchasable", "product-type-simple"} <= flags or "add_to_cart_button" not in card or "onbackorder" in flags:
