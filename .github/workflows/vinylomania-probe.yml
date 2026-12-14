@@ -7,10 +7,11 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Inspect public catalog
+      - name: Verify combined filters
         run: |
           python -u - <<'PY'
           import urllib.request, urllib.robotparser, re, time
+          from html import unescape
           base="https://vinylomania.lt"
           agent="VinylHunterLT/0.5"
           def get(url):
@@ -21,20 +22,22 @@ jobs:
               raise RuntimeError("Invalid robots response")
           rp=urllib.robotparser.RobotFileParser()
           rp.parse(rules.splitlines())
-          url=base+"/prekes/"
-          print("Allowed:",rp.can_fetch(agent,url))
-          if not rp.can_fetch(agent,url):
-              raise SystemExit("Catalog restricted")
           rate=rp.request_rate(agent)
-          time.sleep(max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
-          html=get(url)
-          print("Length:",len(html))
-          for marker in ["type-product","instock","outofstock","add_to_cart_button","pre-order","page-numbers"]:
-              print(marker,html.count(marker))
-          matches=list(re.finditer(r'<[^>]+class="[^"]*\btype-product\b[^"]*"[^>]*>',html,re.I))
-          print("Card starts:",len(matches))
-          for m in matches[:3]:
-              print("Sample:",html[m.start():m.start()+6000])
-          for m in list(re.finditer(r'<(?:a|input|option)\b[^>]*(?:format|bukle|pa_format|pa_bukle|page-numbers)[^>]*>',html,re.I))[:40]:
-              print("Filter or pagination:",m.group(0))
+          delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          for kind in ["naujas","naudota,naudota-en"]:
+              url=base+"/prekes/?filter_formatas=lp,2lp,lpcd&query_type_formatas=or&filter_bukle="+kind+"&query_type_bukle=or"
+              if not rp.can_fetch(agent,url):
+                  raise RuntimeError("Catalog restricted")
+              time.sleep(delay)
+              html=get(url)
+              print("FILTER",kind)
+              print("RESULT",re.findall(r'<p[^>]*class="[^"]*woocommerce-result-count[^"]*"[^>]*>(.*?)</p>',html,re.S))
+              cards=re.findall(r'<li\b[^>]*class="([^"]*\btype-product\b[^"]*)"[^>]*>(.*?)</li>',html,re.S)
+              print("CARDS",len(cards))
+              for classes,card in cards[:5]:
+                  print("CLASSES",classes)
+                  print("TITLE",re.findall(r'<h6[^>]*>(.*?)</h6>',card,re.S))
+              print("PAGINATION",re.findall(r'<a[^>]*class="[^"]*page-numbers[^"]*"[^>]*>',html)[-8:])
+              print("LT LINKS",[unescape(x) for x in re.findall(r'href="([^"]*(?:lietuvisk|lietuvi%C5%A1k)[^"]*)"',html,re.I)][:15])
+              print("SELECTED FILTERS",re.findall(r'<li[^>]*class="[^"]*chosen[^"]*"[^>]*>.*?</li>',html,re.S)[:10])
           PY
