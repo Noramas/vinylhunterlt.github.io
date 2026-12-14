@@ -29,7 +29,7 @@ def check_muzikumas(source):
     records = {}
     seen = set()
     for n in range(1, 301):
-        url = BASE + "/vinilines-ploksteles/?product-page=" + str(n)
+        url = BASE + ("/lietuviska-muzika/" if source.get("lt_only") else "/vinilines-ploksteles/") + "?product-page=" + str(n)
         if not robots.can_fetch(AGENT, url):
             raise RuntimeError("Restricted by robots.txt")
         time.sleep(delay)
@@ -45,6 +45,8 @@ def check_muzikumas(source):
                 raise RuntimeError("Missing product ID")
             pid = pid.group(1)
             ids.add(pid)
+            if source.get("lt_only") and ("product_cat-cd" in c or not any(re.fullmatch(r"product_cat-(?:\d+)?lp", flag) for flag in c)):
+                continue
             if not {"instock", "purchasable", "product-type-simple"} <= c or "onbackorder" in c:
                 continue
             if "add_to_cart_button" not in card:
