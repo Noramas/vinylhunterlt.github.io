@@ -203,6 +203,9 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "Vinylomania":
+        from vinylomania import check_vinylomania
+        return check_vinylomania({**source, "lt_only": True})
     if source["name"] == "Vinilai.eu":
         from vinilaieu import check_vinilaieu
         return check_vinilaieu(source)
@@ -399,7 +402,7 @@ def main():
 
         name = source["name"]
         full = night and name in mixed | {"Vinilai.eu"}
-        lt_only = name in mixed and not full
+        lt_only = (name in mixed and not full) or name == "Vinylomania"
         if name == "Vinilai.eu" and not night:
             skipped.append(name)
             continue
