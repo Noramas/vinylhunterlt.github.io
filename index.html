@@ -130,6 +130,7 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 #albumDialog{color:#eee;background:#191919;border:1px solid #665437;border-radius:16px;width:min(760px,94vw);max-height:88dvh;padding:0;overflow:auto}#albumDialog::backdrop{background:#000b}body:has(#albumDialog[open]){overflow:hidden}
 .album-head{display:flex;gap:15px;align-items:center;padding:18px}.album-head .cover{flex-shrink:0}.album-close{position:sticky;top:0;z-index:2;display:flex;justify-content:flex-end;background:#191919;padding:8px 12px}.album-content{padding:0 18px 18px}.album-offer{display:flex;align-items:center;gap:12px;padding:12px 0;border-bottom:1px solid #39342c}.album-offer>div{flex:1;min-width:0;overflow-wrap:anywhere}.album-offer .price{font-size:19px;white-space:nowrap}.album-offer .link{margin:0}.related-album{display:flex;align-items:center;text-align:left;gap:12px;width:100%;white-space:normal;margin:6px 0}.related-album .cover{width:55px;height:55px;flex-shrink:0}.related-album>span{flex:1}.album-note{color:#aaa;font-size:12px}
 @media(max-width:600px){.searchbar{grid-template-columns:1fr 1fr}.searchfield{grid-column:1/-1}.searchbar .filters{grid-template-columns:1fr 1fr}.searchbar .shops{min-width:0}.searchbar input,.searchbar select{font-size:12px}.album-offer{flex-wrap:wrap}.album-offer>div{flex-basis:45%}.album-offer .link{font-size:12px}}
+.offer-count{font-size:12px;color:#dfb875;margin:3px 0 6px;font-weight:600}
 </style>
 </head>
 <body>
@@ -303,6 +304,9 @@ document.getElementById("closeAlbum").setAttribute("aria-label",t("Uždaryti"));
 document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer"><div><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p></div><span class="price">${money(x)}</span><a class="link" href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
 if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
 }
+let offerCounts=new Map();
+function rebuildOfferCounts(){offerCounts=new Map();for(const r of records){if(!comparable(r))continue;const a=artistKey(r),b=albumKey(r);if(!a||!b)continue;const k=JSON.stringify([a,b]);offerCounts.set(k,(offerCounts.get(k)||0)+1);}}
+function offerCount(r){return offerCounts.get(JSON.stringify([artistKey(r),albumKey(r)]))||0;}
 let filteredItems=[];
 let shown=0;
 const PAGE_SIZE=50;
@@ -370,6 +374,7 @@ alt="${t("Albumo viršelis")}">`:`<div class="cover cover-placeholder" role="img
 <span class="discount">${t(" Atpigo")}</span>`:""}
 
 <div class="price">${safe(r.price)}</div>
+${offerCount(r)?`<div class="offer-count">${t("Pasiūlymai: ")}${offerCount(r)}</div>`:""}
 
 </div><div class="record-meta">${r.country_group==="lt"?
 `<span class="tag">${t("🇱🇹 Lietuviška")}</span>`:""}
@@ -477,6 +482,7 @@ merged.set(r.id,r);
 }
 
 records=Array.from(merged.values());
+rebuildOfferCounts();
 
 updateShops();
 render();
