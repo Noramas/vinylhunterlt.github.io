@@ -1,0 +1,24 @@
+name: Muzikumas catalog comparison
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -u - <<'PY'
+          from muzikumas import check_muzikumas
+          full=check_muzikumas({"name":"Muzikumas"})
+          lt=check_muzikumas({"name":"Muzikumas","lt_only":True})
+          a={r["id"]:r for r in full if r["country_group"]=="lt"}
+          b={r["id"]:r for r in lt if r["country_group"]=="lt"}
+          print("FULL LT",len(a),"TARGET LT",len(b))
+          for k in sorted(a.keys()-b.keys()):
+              print("MISSING",k,a[k]["artist"],a[k]["album"],a[k]["url"])
+          for k in sorted(b.keys()-a.keys()):
+              print("EXTRA",k,b[k]["artist"],b[k]["album"],b[k]["url"])
+          PY
