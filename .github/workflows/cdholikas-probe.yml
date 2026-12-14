@@ -1,0 +1,38 @@
+name: CDholikas test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          python -u - <<'PY'
+          from urllib.request import Request,urlopen
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urljoin
+          from html import unescape
+          import re,time
+          base="https://cdholikas.lt/"
+          agent="VinylHunterLT/0.5"
+          def fetch(url):
+              with urlopen(Request(url,headers={"User-Agent":agent}),timeout=30) as r:
+                  print("URL",r.geturl(),r.status)
+                  return r.read().decode("utf-8","replace")
+          rules=fetch(base+"robots.txt")
+          print("ROBOTS",rules[:5000])
+          if not re.search(r"^User-agent:",rules,re.M|re.I): raise RuntimeError("Invalid robots")
+          rp=RobotFileParser()
+          rp.parse(rules.splitlines())
+          rate=rp.request_rate(agent)
+          delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          if not rp.can_fetch(agent,base): raise RuntimeError("Restricted")
+          time.sleep(delay)
+          h=fetch(base)
+          for link,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',h,re.S):
+              label=unescape(re.sub(r"<[^>]+>"," ",label)).strip()
+              if re.search("vinil|lietuvi|plokštel",link+" "+label,re.I):
+                  print("LINK",urljoin(base,unescape(link)),label[:150])
+          PY
