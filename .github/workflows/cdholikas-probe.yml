@@ -6,35 +6,14 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 30
     steps:
+      - uses: actions/checkout@v4
       - run: |
           python -u - <<'PY'
-          from urllib.request import Request,urlopen
-          from urllib.robotparser import RobotFileParser
-          from urllib.parse import urljoin
-          from html import unescape
-          import re,time
-          base="https://cdholikas.lt/"
-          agent="VinylHunterLT/0.5"
-          def fetch(url):
-              with urlopen(Request(url,headers={"User-Agent":agent}),timeout=30) as r:
-                  print("URL",r.geturl(),r.status)
-                  return r.read().decode("utf-8","replace")
-          rules=fetch(base+"robots.txt")
-          print("ROBOTS",rules[:5000])
-          if not re.search(r"^User-agent:",rules,re.M|re.I): raise RuntimeError("Invalid robots")
-          rp=RobotFileParser()
-          rp.parse(rules.splitlines())
-          rate=rp.request_rate(agent)
-          delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
-          url=base+"collections/vinyl-lp-all?filter.v.availability=1"
-          if not rp.can_fetch(agent,url): raise RuntimeError("Restricted")
-          time.sleep(delay)
-          h=fetch(url)
-          print("STOCK COUNT",re.findall(r'Yra sandėlyje</span>\s*<span class="count">(\d+)</span>',h))
-          print("NEXT",re.findall(r'<a[^>]*href="([^"]+)"[^>]*>',h)[-80:])
-          cards=re.split(r'<div class="f-column product-column">',h)[1:]
-          for c in cards:
-              print("TITLE",re.findall(r'<span class="reversed-link__text">(.*?)</span>',c,re.S)[:1],"PRICE",re.findall(r'<span class="f-price-item f-price-item--(?:regular|sale)">([^<]*)</span>',c),"BADGES",re.findall(r'<div class="custom-badge-text">(.*?)</div>',c,re.S))
+          from cdholikas import check_cdholikas
+          from collections import Counter
+          rows=check_cdholikas({"name":"CDholikas"})
+          print("TOTAL",len(rows),Counter(r["country_group"] for r in rows))
+          print("SAMPLE",rows[:5])
           PY
