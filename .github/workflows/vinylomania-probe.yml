@@ -1,0 +1,40 @@
+name: Vinylomania test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Inspect public catalog
+        run: |
+          python -u - <<'PY'
+          import urllib.request, urllib.robotparser, re, time
+          base="https://vinylomania.lt"
+          agent="VinylHunterLT/0.5"
+          def get(url):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":agent}),timeout=30) as r:
+                  return r.read().decode("utf-8","replace")
+          rules=get(base+"/robots.txt")
+          if not re.search(r"^User-agent:",rules,re.M|re.I):
+              raise RuntimeError("Invalid robots response")
+          rp=urllib.robotparser.RobotFileParser()
+          rp.parse(rules.splitlines())
+          url=base+"/prekes/"
+          print("Allowed:",rp.can_fetch(agent,url))
+          if not rp.can_fetch(agent,url):
+              raise SystemExit("Catalog restricted")
+          rate=rp.request_rate(agent)
+          time.sleep(max(10,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0))
+          html=get(url)
+          print("Length:",len(html))
+          for marker in ["type-product","instock","outofstock","add_to_cart_button","pre-order","page-numbers"]:
+              print(marker,html.count(marker))
+          matches=list(re.finditer(r'<[^>]+class="[^"]*\btype-product\b[^"]*"[^>]*>',html,re.I))
+          print("Card starts:",len(matches))
+          for m in matches[:3]:
+              print("Sample:",html[m.start():m.start()+6000])
+          for m in list(re.finditer(r'<(?:a|input|option)\b[^>]*(?:format|bukle|pa_format|pa_bukle|page-numbers)[^>]*>',html,re.I))[:40]:
+              print("Filter or pagination:",m.group(0))
+          PY
