@@ -75,6 +75,9 @@ def check_imuzika(source):
         "country_group": "lt"
     })
 
+    if source.get("lt_only"):
+        return lt
+
     foreign = scan_imuzika({
         **source,
         "url": BASE + "/17-vinilines-ploksteles",
