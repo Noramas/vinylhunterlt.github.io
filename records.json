@@ -1,5 +1,23 @@
 [
   {
+    "id": "Vinylomania:88270",
+    "artist": "Giedrė",
+    "album": "Kiaurai Sielas",
+    "price": "40.00 €",
+    "price_value": 40.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/giedre-kiaurai-sienas/",
+    "image": "https://vinylomania.lt/wp-content/uploads/2024/07/maxresdefault-300x277.jpg",
+    "first_seen": "2026-12-15T14:01:10.185199+00:00"
+  },
+  {
     "id": "Vinylomania:111864",
     "artist": "Giedrė",
     "album": "Akustiškai Vol. II",
@@ -439795,7 +439813,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/pikaso-nebyliu-namai-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/10/Pikaso-Nebyliu-Namai.jpg",
-    "stock": 274,
+    "stock": 273,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
