@@ -308,7 +308,7 @@ if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
 Object.assign(translations,{"Likutis: ":"Stock: ","Pigiausio pasiūlymo likutis: ":"Lowest-price offer stock: "," vnt.":" units"});
 function stockText(r){return Number.isInteger(r?.stock)&&r.stock>=0?String(r.stock)+t(" vnt."):"—";}
 let cheapestOffers=new Map();
-function cheapestStock(r){const x=cheapestOffers.get(JSON.stringify([artistKey(r),albumKey(r)]))||r;return `<div class="stock-count">${t(offerCount(r)>1?"Pigiausio pasiūlymo likutis: ":"Likutis: ")}${stockText(x)}${offerCount(r)>1?" · "+safe(t(x.seller||x.source)):""}</div>`;}
+function cheapestStock(r){const x=cheapestOffers.get(JSON.stringify([artistKey(r),albumKey(r)]))||r;return `<div class="stock-count">${t("Likutis: ")}${stockText(x)}${offerCount(r)>1?" · "+safe(t(x.seller||x.source)):""}</div>`;}
 let offerCounts=new Map();
 function rebuildOfferCounts(){offerCounts=new Map();cheapestOffers=new Map();for(const r of records){if(!comparable(r))continue;const a=artistKey(r),b=albumKey(r);if(!a||!b)continue;const k=JSON.stringify([a,b]);offerCounts.set(k,(offerCounts.get(k)||0)+1);if(!cheapestOffers.has(k)||price(r)<price(cheapestOffers.get(k)))cheapestOffers.set(k,r);}}
 function offerCount(r){return offerCounts.get(JSON.stringify([artistKey(r),albumKey(r)]))||(comparable(r)?1:0);}
