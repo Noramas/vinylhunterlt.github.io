@@ -1,5 +1,23 @@
 [
   {
+    "id": "iMuzika:81634",
+    "artist": "Angelou",
+    "album": "Rodeo 1LP",
+    "price": "49.00 €",
+    "price_value": 49.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/81634-angelou-rodeo-lp.html",
+    "image": "https://www.imuzika.lt/26966-home_default/angelou-rodeo-lp.webp",
+    "first_seen": "2026-12-15T12:30:57.769871+00:00"
+  },
+  {
     "id": "Vinilo zona:17642",
     "artist": "Various",
     "album": "Kuschelrock 4  3LP",
@@ -439873,7 +439891,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
-    "stock": 31,
+    "stock": 29,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
