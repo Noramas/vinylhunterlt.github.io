@@ -364392,8 +364392,8 @@
     "id": "Vinyloteka:116512",
     "artist": "Andrius Mamontovas",
     "album": "Šiaurės Naktis. Pusė Penkių. 2LP",
-    "price": "249.00 €",
-    "price_value": 249.0,
+    "price": "199.00 €",
+    "price_value": 199.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -364406,7 +364406,9 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/pop-rock/andrius-mamontovas-siaures-naktis-puse-penkiu-2lp/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2025/11/R-13327579-1552220175-3420.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
+    "first_seen": "2026-12-12T23:27:41.602020+00:00",
+    "previous_price": "249.00 €",
+    "price_changed_at": "2026-12-15T15:31:03.149716+00:00"
   },
   {
     "id": "Vinyloteka:115227",
