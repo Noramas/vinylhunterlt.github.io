@@ -20192,6 +20192,24 @@
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
+    "id": "iMuzika:81978",
+    "artist": "BA.",
+    "album": "NAUTO 1LP",
+    "price": "40.00 €",
+    "price_value": 40.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/81978-ba-nauto-lp-3.html",
+    "image": "https://www.imuzika.lt/27384-home_default/ba-nauto-lp-3.webp",
+    "first_seen": "2026-12-14T14:31:00.456847+00:00"
+  },
+  {
     "id": "iMuzika:81969",
     "artist": "MONIKA LIU",
     "album": "KODĖL TU ČIA? 1LP",
@@ -20243,24 +20261,6 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/55267-solo-ansamblis-olos-black-1lp-0628070631810.html",
     "image": "https://www.imuzika.lt/11209-home_default/solo-ansamblis-olos-black-1lp.webp",
-    "first_seen": "2026-12-14T14:31:00.456847+00:00"
-  },
-  {
-    "id": "iMuzika:81978",
-    "artist": "BA.",
-    "album": "NAUTO 1LP",
-    "price": "40.00 €",
-    "price_value": 40.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/81978-ba-nauto-lp-3.html",
-    "image": "https://www.imuzika.lt/27384-home_default/ba-nauto-lp-3.webp",
     "first_seen": "2026-12-14T14:31:00.456847+00:00"
   },
   {
@@ -441596,11 +441596,11 @@
     "first_seen": "2026-12-12T04:09:10.711395+00:00"
   },
   {
-    "id": "iMuzika:102006",
-    "artist": "POLIARIZUOTI STIKLAI",
-    "album": "GYVAI 1LP",
-    "price": "39.00 €",
-    "price_value": 39.0,
+    "id": "iMuzika:96112",
+    "artist": "BA.",
+    "album": "MIXTAPE VOL.1 1LP",
+    "price": "40.00 €",
+    "price_value": 40.0,
     "type": "nauji",
     "label": "Nauja plokštelė",
     "country_group": "lt",
@@ -441609,8 +441609,8 @@
     "year": "",
     "record_label": "",
     "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/102006-poliarizuoti-stiklai-gyvai-1lp-2300000009415.html",
-    "image": "https://www.imuzika.lt/61729-home_default/poliarizuoti-stiklai-gyvai-1lp.webp",
+    "url": "https://www.imuzika.lt/lp/96112-ba-mixtape-vol1-1lp-2300000008975.html",
+    "image": "https://www.imuzika.lt/41726-home_default/ba-mixtape-vol1-1lp.webp",
     "first_seen": "2026-12-11T11:55:06.842614+00:00"
   },
   {
@@ -441629,6 +441629,24 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/64317-abudu-vietos-pasauly-2lp-1000000000610.html",
     "image": "https://www.imuzika.lt/21762-home_default/abudu-vietos-pasauly-2lp.webp",
+    "first_seen": "2026-12-11T11:55:06.842614+00:00"
+  },
+  {
+    "id": "iMuzika:102006",
+    "artist": "POLIARIZUOTI STIKLAI",
+    "album": "GYVAI 1LP",
+    "price": "39.00 €",
+    "price_value": 39.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/102006-poliarizuoti-stiklai-gyvai-1lp-2300000009415.html",
+    "image": "https://www.imuzika.lt/61729-home_default/poliarizuoti-stiklai-gyvai-1lp.webp",
     "first_seen": "2026-12-11T11:55:06.842614+00:00"
   },
   {
@@ -441665,24 +441683,6 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp-single/101848-ba-solo-ansamblis-jv2026-10in-2300000009354.html",
     "image": "https://www.imuzika.lt/61304-home_default/ba-solo-ansamblis-jv2026-10in.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
-  },
-  {
-    "id": "iMuzika:96112",
-    "artist": "BA.",
-    "album": "MIXTAPE VOL.1 1LP",
-    "price": "40.00 €",
-    "price_value": 40.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/96112-ba-mixtape-vol1-1lp-2300000008975.html",
-    "image": "https://www.imuzika.lt/41726-home_default/ba-mixtape-vol1-1lp.webp",
     "first_seen": "2026-12-11T11:55:06.842614+00:00"
   },
   {
