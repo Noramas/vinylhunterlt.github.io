@@ -15,6 +15,14 @@ def fetch(url):
             raise RuntimeError("Unexpected redirect")
         return r.read().decode("utf-8", "replace")
 
+def read_stock(html):
+    for classes, body in re.findall(r'<p\b[^>]*class="([^"]*)"[^>]*>(.*?)</p>', html, re.S):
+        if {"stock", "in-stock"} <= set(classes.split()):
+            match = re.search(r'\bLiko\s+(\d+)\b', clean(body), re.I)
+            if match:
+                return int(match.group(1))
+    return None
+
 def check_vinylomania(source, page_limit=None):
     rules = fetch(BASE + "/robots.txt")
     if not re.search(r"^User-agent:", rules, re.M | re.I):
@@ -82,7 +90,15 @@ def check_vinylomania(source, page_limit=None):
                 amount = float(amounts[-1].replace(",", "."))
                 if amount <= 0:
                     raise RuntimeError("Invalid price")
-                records[key] = dict(id=key, artist=artist, album=album, price=f"{amount:.2f} €", price_value=amount,
+                product_url = urljoin(url, unescape(link.group(1)))
+                stock = read_stock(card)
+                if stock is None and "product_cat-lietuviu" in flags and urlsplit(product_url).hostname == "vinylomania.lt" and robots.can_fetch(AGENT, product_url):
+                    time.sleep(delay)
+                    try:
+                        stock = read_stock(fetch(product_url))
+                    except Exception as exc:
+                        print("VINYLOMANIA STOCK", key, str(exc), flush=True)
+                records[key] = dict(stock=stock, id=key, artist=artist, album=album, price=f"{amount:.2f} €", price_value=amount,
                     type=label, label="Nauja plokštelė" if label=="nauji" else "Naudota plokštelė",
                     country_group="lt" if "product_cat-lietuviu" in flags else "foreign",
                     condition="", sleeve_condition="", year="", record_label="", source=source["name"],
