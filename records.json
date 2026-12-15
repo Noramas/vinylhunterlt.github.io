@@ -1,5 +1,23 @@
 [
   {
+    "id": "Vinylomania:111864",
+    "artist": "Giedrė",
+    "album": "Akustiškai Vol. II",
+    "price": "40.00 €",
+    "price_value": 40.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/giedre-akustiskai-vol-ii/",
+    "image": "https://vinylomania.lt/wp-content/uploads/2026/03/Giedre-Akustiskai-Vol.2-768x768-1-300x300.jpg",
+    "first_seen": "2026-12-15T13:30:58.058532+00:00"
+  },
+  {
     "id": "iMuzika:81634",
     "artist": "Angelou",
     "album": "Rodeo 1LP",
@@ -437022,7 +437040,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/saule-ir-jura-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Saule-ir-jura-scaled-e1739772893149.jpg",
-    "stock": 23,
+    "stock": 22,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -439264,7 +439282,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/galera-garsu-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/05/Galera.jpg",
-    "stock": 62,
+    "stock": 61,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -439834,7 +439852,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/garbanotas-vieta-ir-laikas-nesvarbu-ir-uzsimerke-susitiksim-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Garbanotas-Vieta-ir-Laikas-Nesvarbu-ir-Uzsimerke-Susitiksim.jpg",
-    "stock": 66,
+    "stock": 65,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
