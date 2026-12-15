@@ -1,0 +1,96 @@
+name: GreenLP quick refresh
+on:
+  schedule:
+    - cron: '4,14,24,34,44,54 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: vinyl-hunter
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Refresh known Lithuanian records
+        run: |
+          git pull --ff-only origin main
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone
+          from urllib.parse import urlencode
+          from urllib.robotparser import RobotFileParser
+          from greenlp import fetch, BASE, AGENT
+          from hunter import load, save
+          records = load("records.json", [])
+          history = load("history.json", {})
+          ids = sorted({int(r["id"].split(":")[1]) for r in records if r["id"].startswith("GreenLP:") and r.get("country_group") == "lt"})
+          robots = RobotFileParser()
+          robots.parse(fetch(BASE + "/robots.txt").splitlines())
+          found = {}
+          for i in range(0, len(ids), 100):
+              batch = ids[i:i+100]
+              url = BASE + "/wp-json/wc/store/v1/products?" + urlencode({"include": ",".join(map(str,batch)), "per_page": 100})
+              if not robots.can_fetch(AGENT, url):
+                  raise RuntimeError("robots.txt disallows request")
+              products = json.loads(fetch(url))
+              if not isinstance(products, list):
+                  raise RuntimeError("Unexpected API response")
+              for p in products:
+                  if p["id"] not in batch:
+                      raise RuntimeError("Unexpected product ID")
+                  found[p["id"]] = p
+          now = datetime.now(timezone.utc).isoformat()
+          changed = 0
+          result = []
+          for r in records:
+              if not (r["id"].startswith("GreenLP:") and r.get("country_group") == "lt"):
+                  result.append(r)
+                  continue
+              p = found.get(int(r["id"].split(":")[1]))
+              if p is None:
+                  result.append(r)
+                  continue
+              if p.get("is_in_stock") is False or p.get("is_purchasable") is False or p.get("is_on_backorder") is True:
+                  changed += 1
+                  continue
+              before = r.copy()
+              prices = p["prices"]
+              if prices.get("currency_code") != "EUR":
+                  raise RuntimeError("Unexpected currency")
+              scale = 10 ** int(prices.get("currency_minor_unit", 2))
+              amount = int(prices["price"]) / scale
+              price = f"{amount:.2f} €"
+              if prices.get("price_range"):
+                  amount = int(prices["price_range"]["min_amount"]) / scale
+                  maximum = int(prices["price_range"]["max_amount"]) / scale
+                  price = f"{amount:.2f}–{maximum:.2f} €"
+              if r["price"] != price:
+                  r["previous_price"] = r["price"]
+                  r["price_changed_at"] = now
+              r["price"] = price
+              r["price_value"] = amount
+              r["stock"] = p.get("extensions", {}).get("gtm4wp", {}).get("item", {}).get("stocklevel")
+              history[r["id"]] = {"first_seen": r.get("first_seen", now), "price": price}
+              changed += r != before
+              result.append(r)
+          if changed:
+              save("records.json", result)
+              save("history.json", history)
+          print(f"Requested {len(ids)}, returned {len(found)}, changed {changed}")
+          PY
+      - name: Save changed data
+        run: |
+          git config user.name "Vinyl Hunter LT"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add records.json history.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh GreenLP prices and stock"
+            git pull --rebase origin main
+            git push origin main
+          fi
