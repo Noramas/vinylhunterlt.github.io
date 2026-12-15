@@ -1,5 +1,24 @@
 [
   {
+    "id": "GreenLP:18958",
+    "artist": "SEL",
+    "album": "Tarp Tavęs ir Manęs  2LP",
+    "price": "90.00 €",
+    "price_value": 90.0,
+    "type": "nauji",
+    "label": "Nauja",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "GreenLP",
+    "url": "https://greenlp.lt/sel-tarp-taves-ir-manes-2lp/",
+    "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sel-Tarp-Taves-ir-Manes.jpeg",
+    "stock": 240,
+    "first_seen": "2026-12-15T16:31:01.163082+00:00"
+  },
+  {
     "id": "Vinylomania:119386",
     "artist": "G&G Sindikatas",
     "album": "Pikti ir nuožmūs",
@@ -436204,7 +436223,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/alina-orlova-laukinis-suo-dingo-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Alina-suo.png",
-    "stock": 287,
+    "stock": 286,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -439947,7 +439966,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
-    "stock": 29,
+    "stock": 27,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -440023,7 +440042,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sraiges-efektas-lobomatas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sraiges-Efektas-Lobomatas.jpg",
-    "stock": 29,
+    "stock": 28,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
