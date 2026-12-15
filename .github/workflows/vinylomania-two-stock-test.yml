@@ -1,0 +1,34 @@
+name: Vinylomania two stock test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Test public Store API
+        run: |
+          python - <<'PY'
+          import json,time
+          from urllib.request import Request,urlopen
+          from urllib.robotparser import RobotFileParser
+          base="https://vinylomania.lt"
+          agent="VinylHunterLT/0.7"
+          def fetch(url):
+              return urlopen(Request(url,headers={"User-Agent":agent}),timeout=20).read().decode()
+          robots=RobotFileParser()
+          robots.parse(fetch(base+"/robots.txt").splitlines())
+          url=base+"/wp-json/wc/store/v1/products?include=119386,88270&per_page=2"
+          if not robots.can_fetch(agent,url):
+              raise RuntimeError("robots.txt disallows API")
+          time.sleep(3)
+          start=time.monotonic()
+          products=json.loads(fetch(url))
+          assert isinstance(products,list)
+          for p in products:
+              assert p["id"] in (119386,88270)
+              print(json.dumps({k:p.get(k) for k in ("id","name","is_in_stock","low_stock_remaining","add_to_cart","extensions")},ensure_ascii=False))
+          print("Returned:",len(products),"Seconds:",round(time.monotonic()-start,2))
+          PY
