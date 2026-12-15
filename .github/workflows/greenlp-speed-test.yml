@@ -1,0 +1,39 @@
+name: GreenLP speed test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Measure stock API
+        run: |
+          python - <<'PY'
+          import json,time
+          from urllib.parse import urlencode
+          from urllib.robotparser import RobotFileParser
+          from greenlp import fetch,BASE,AGENT
+          start=time.monotonic()
+          records=json.load(open("records.json"))
+          ids=sorted({int(r["id"].split(":")[1]) for r in records if r["id"].startswith("GreenLP:") and r.get("country_group")=="lt"})
+          robots=RobotFileParser()
+          robots.parse(fetch(BASE+"/robots.txt").splitlines())
+          found=set()
+          for i in range(0,len(ids),100):
+              batch=ids[i:i+100]
+              url=BASE+"/wp-json/wc/store/v1/products?"+urlencode({"include":",".join(map(str,batch)),"per_page":100})
+              if not robots.can_fetch(AGENT,url):
+                  raise RuntimeError("robots.txt disallows request")
+              products=json.loads(fetch(url))
+              if not isinstance(products,list):
+                  raise RuntimeError("Unexpected API response")
+              for p in products:
+                  if p["id"] not in batch:
+                      raise RuntimeError("API ignored include filter")
+                  found.add(p["id"])
+                  print(p["id"],p.get("prices",{}).get("price"),p.get("extensions",{}).get("gtm4wp",{}).get("item",{}).get("stocklevel"),p.get("is_in_stock"))
+          print(f"Requested: {len(ids)}, returned: {len(found)}, elapsed: {time.monotonic()-start:.2f}s")
+          PY
