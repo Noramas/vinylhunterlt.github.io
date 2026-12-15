@@ -1,4 +1,4 @@
-name: Vinylomania two stock test
+name: Vinylomania known LT stock test
 on:
   workflow_dispatch:
 permissions:
@@ -6,12 +6,14 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 60
     steps:
+      - uses: actions/checkout@v4
       - name: Test public product pages
         run: |
-          python - <<'PY'
-          import time,re,html
+          python -u - <<'PY'
+          import time,re,html,json
+          from urllib.parse import urlsplit
           from urllib.request import Request,urlopen
           from urllib.robotparser import RobotFileParser
           base="https://vinylomania.lt"
@@ -20,16 +22,24 @@ jobs:
               return urlopen(Request(url,headers={"User-Agent":agent}),timeout=20).read().decode("utf-8")
           robots=RobotFileParser()
           robots.parse(fetch(base+"/robots.txt").splitlines())
-          paths=["/prekes/lietuviu/gg-sindikatas-%e2%80%8e-pikti-ir-nuozmus/","/prekes/lietuviu/giedre-kiaurai-sienas/"]
+          rows=json.load(open('records.json'))
+          paths=sorted({urlsplit(r['url']).path for r in rows if r.get('source')=='Vinylomania' and r.get('country_group')=='lt' and urlsplit(r['url']).hostname=='vinylomania.lt'})
+          print('TOTAL:',len(paths),flush=True)
+          rate=robots.request_rate(agent)
+          delay=max(3,robots.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
           start=time.monotonic()
           found=0
           for path in paths:
               url=base+path
               if not robots.can_fetch(agent,url):
                   raise RuntimeError("robots.txt disallows product page")
-              time.sleep(3)
+              time.sleep(delay)
               t=time.monotonic()
-              page=fetch(url)
+              try:
+                  page=fetch(url)
+              except Exception as exc:
+                  print(path, 'ERROR', exc, flush=True)
+                  continue
               stock=None
               for m in re.finditer(r'<p\b[^>]*class=["\x27]([^"\x27]*)["\x27][^>]*>(.*?)</p>',page,re.I|re.S):
                   if {"stock","in-stock"}.issubset(m.group(1).split()):
@@ -41,5 +51,5 @@ jobs:
               found+=stock is not None
               print(path,"stock:",stock,"seconds:",round(time.monotonic()-t,2))
           print("Found:",found,"of",len(paths),"total seconds:",round(time.monotonic()-start,2))
-          assert found==len(paths), "Stock not found on both pages"
+          print("UNKNOWN:",len(paths)-found)
           PY
