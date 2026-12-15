@@ -9,7 +9,7 @@ concurrency:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -17,6 +17,10 @@ jobs:
           from vinylomania import check_vinylomania
           from collections import Counter
           rows=check_vinylomania({"name":"Vinylomania","lt_only":True})
+          for r in rows:
+              print(r["id"], r["artist"], r["album"], "STOCK", r.get("stock"))
+          print("KNOWN STOCK",sum(r.get("stock") is not None for r in rows))
+          print("UNKNOWN STOCK",sum(r.get("stock") is None for r in rows))
           print("TOTAL",len(rows))
           print("COUNTS",Counter((r["country_group"],r["type"]) for r in rows))
           PY
