@@ -16,21 +16,24 @@ def main():
     records = load("records.json", [])
     data = load("stock_history.json", {})
     now = datetime.now(timezone.utc).isoformat()
-    def observe(record, stock):
+    def observe(record, stock, at=now):
         if isinstance(stock, str) and stock.isdigit():
             stock = int(stock)
         if type(stock) is not int or stock < 0:
             return
         item = data.setdefault(record["id"], {"observations": []})
-        item.update(artist=record.get("artist"), album=record.get("album"), source=record["source"], url=record.get("url"), last_checked=now)
+        item.update(artist=record.get("artist"), album=record.get("album"), source=record["source"], url=record.get("url"), last_checked=at)
         points = item["observations"]
-        if not points or points[-1]["at"] != now:
-            points.append({"at": now, "stock": stock})
+        if not points or at > points[-1]["at"]:
+            points.append({"at": at, "stock": stock})
+        elif at < points[-1]["at"]:
+            return
         item["stock"] = stock
 
     for r in records:
         if r.get("source") == "GreenLP" and not r.get("stock_stale"):
-            observe(r, r.get("stock"))
+            if r.get("stock_checked_at"):
+                observe(r, r.get("stock"), r["stock_checked_at"])
     candidates = [r for r in records if r.get("source") == "Vinylomania" and r.get("country_group") == "lt" and urlsplit(r.get("url", "")).hostname == "vinylomania.lt"]
     candidates.sort(key=lambda r: data.get(r["id"], {}).get("last_attempt", ""))
     try:
