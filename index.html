@@ -149,14 +149,15 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 <script>
 (function(){
 const key="vhAnalyticsConsent",id="G-B3ZGD3BQLY";
-let started=false;
+let started=false,allowed=false;
+window.vhTrack=function(name,params){if(allowed&&started&&typeof window.gtag==="function")window.gtag("event",name,params);};
 function read(){try{return localStorage.getItem(key)}catch{return null}}
-function start(){if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}
+function start(){allowed=true;window["ga-disable-"+id]=false;if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}
 function init(){
 const panel=document.getElementById("analyticsConsent");
 const show=()=>{panel.hidden=false};
 document.getElementById("analyticsSettings").onclick=show;
-function choose(value){try{localStorage.setItem(key,value)}catch{}panel.hidden=true;if(value==="yes"){start()}else{window["ga-disable-"+id]=true;document.cookie.split(";").forEach(v=>{const n=v.split("=")[0].trim();if(/^_ga($|_)/.test(n)){for(const d of ["","; domain="+location.hostname,"; domain=."+location.hostname])document.cookie=n+"=; Max-Age=0; path=/"+d}});if(started)location.reload()}}
+function choose(value){try{localStorage.setItem(key,value)}catch{}panel.hidden=true;if(value==="yes"){start()}else{allowed=false;window["ga-disable-"+id]=true;document.cookie.split(";").forEach(v=>{const n=v.split("=")[0].trim();if(/^_ga($|_)/.test(n)){for(const d of ["","; domain="+location.hostname,"; domain=."+location.hostname])document.cookie=n+"=; Max-Age=0; path=/"+d}});if(started)location.reload()}}
 document.getElementById("analyticsAccept").onclick=()=>choose("yes");
 document.getElementById("analyticsReject").onclick=()=>choose("no");
 if(read()==="yes")start();else if(read()!=="no")show();
@@ -189,7 +190,7 @@ document.addEventListener("DOMContentLoaded",init);
 
 <main>
 
-<div class="searchbar"><div class="searchfield"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render()"></div>
+<div class="searchbar"><div class="searchfield"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input id="search" data-placeholder="Ieškoti atlikėjo ar albumo..." placeholder="Ieškoti atlikėjo ar albumo..." oninput="render();vhSearchChanged()"></div>
 
 <div class="filters">
 <input id="maxprice" type="number" min="0" data-placeholder="Kaina iki €" placeholder="Kaina iki €" oninput="render()">
@@ -240,7 +241,7 @@ let favorites=new Set();let favoritesOnly=false;
 try{const saved=JSON.parse(localStorage.getItem("vhFavorites")||"[]");if(Array.isArray(saved))favorites=new Set(saved);}catch{}
 function updateFavorites(){document.getElementById("favoritesCount").textContent=favorites.size;const b=document.getElementById("favoritesButton");b.classList.toggle("active",favoritesOnly);b.setAttribute("aria-pressed",String(favoritesOnly));}
 function toggleFavorites(){if(stockMode){stockMode=false;favoritesOnly=false;}favoritesOnly=!favoritesOnly;updateFavorites();render();}
-function toggleFavorite(id){if(favorites.has(id))favorites.delete(id);else favorites.add(id);try{localStorage.setItem("vhFavorites",JSON.stringify([...favorites]));}catch{}updateFavorites();rememberFavorites();if(favoritesOnly||stockMode)render();else for(const b of document.querySelectorAll(".favorite-toggle")){if(b.dataset.id===id){b.classList.toggle("saved",favorites.has(id));b.textContent=favorites.has(id)?"♥":"♡";b.setAttribute("aria-pressed",String(favorites.has(id)));b.setAttribute("aria-label",t(favorites.has(id)?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą"));}}}
+function toggleFavorite(id){const item=records.find(x=>String(x.id)===String(id))||favoriteMeta[id]||stockHistory[id];if(!favorites.has(id)&&item)vhAlbumEvent("add_to_wishlist",item);if(favorites.has(id))favorites.delete(id);else favorites.add(id);try{localStorage.setItem("vhFavorites",JSON.stringify([...favorites]));}catch{}updateFavorites();rememberFavorites();if(favoritesOnly||stockMode)render();else for(const b of document.querySelectorAll(".favorite-toggle")){if(b.dataset.id===id){b.classList.toggle("saved",favorites.has(id));b.textContent=favorites.has(id)?"♥":"♡";b.setAttribute("aria-pressed",String(favorites.has(id)));b.setAttribute("aria-label",t(favorites.has(id)?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą"));}}}
 document.getElementById("results").addEventListener("click",e=>{const b=e.target.closest(".favorite-toggle");if(b){toggleFavorite(b.dataset.id);return;}if(e.target.closest("a,button"))return;const card=e.target.closest(".record");if(card)openAlbum(card.dataset.recordId);});
 document.getElementById("results").addEventListener("keydown",e=>{if(e.target.matches(".record")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openAlbum(e.target.dataset.recordId);}});
 let records=[];
@@ -337,6 +338,7 @@ albumDialog.addEventListener("click",e=>{if(e.target===albumDialog){const b=albu
 document.getElementById("albumDetails").addEventListener("click",e=>{const b=e.target.closest("[data-related]");if(b)openAlbum(b.dataset.related);});
 function openAlbum(id){
 const r=records.find(x=>String(x.id)===id);if(!r)return;
+vhAlbumEvent("view_item",r);
 const sameArtist=records.filter(x=>comparable(x)&&artistKey(r)&&artistKey(x)===artistKey(r)).sort((a,b)=>price(a)-price(b));
 const key=albumKey(r);
 const offers=sameArtist.filter(x=>key&&albumKey(x)===key);
@@ -575,6 +577,29 @@ t("Nepavyko atnaujinti visų duomenų.");
 }
 }
 
+function vhAlbumEvent(name,r){
+const artist=String(r.artist||"").slice(0,100),album=String(r.album||"").slice(0,100),shop=String(r.seller||r.source||"").slice(0,100);
+window.vhTrack(name,{artist_name:artist,album_name:album,shop_name:shop,items:[{item_id:String(r.id||"").slice(0,100),item_name:album||"Unknown",item_brand:artist,item_category:"Vinyl",affiliation:shop}]});
+}
+let vhSearchTimer;
+function vhSearchChanged(){
+clearTimeout(vhSearchTimer);
+vhSearchTimer=setTimeout(()=>{
+const q=normalizeSearch(document.getElementById("search").value);
+if(q.length<2||stockMode||!records.length)return;
+// Only send catalog-derived names, never arbitrary visitor text.
+const match=records.find(r=>normalizeSearch(r.artist)===q)||records.find(r=>normalizeSearch(r.album)===q);
+const term=match?(normalizeSearch(match.artist)===q?match.artist:match.album):"(unclassified)";
+window.vhTrack("search",{search_term:String(term).slice(0,100),result_count:filteredItems.length,search_found:filteredItems.length?"yes":"no"});
+},1500);
+}
+document.addEventListener("click",e=>{
+const a=e.target.closest("a.link[href]");if(!a)return;
+let url;try{url=new URL(a.href);if(!["http:","https:"].includes(url.protocol))return;}catch{return;}
+const r=records.find(x=>x.url===a.getAttribute("href")||x.url===a.href)||Object.values(stockHistory).find(x=>x.url===a.href);
+if(r)vhAlbumEvent("shop_click",r);
+else window.vhTrack("shop_click",{shop_name:url.hostname.slice(0,100)});
+},true);
 applyLanguage();
 applyView();
 updateFavorites();
