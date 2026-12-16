@@ -519,6 +519,8 @@ def main():
                     "price": record["price"]
                 }
 
+                if record.get("source") == "GreenLP" and type(record.get("stock")) is int and not record.get("stock_stale"):
+                    record["stock_checked_at"] = now
                 records[key] = record
 
             checked.append(source["name"] + (" – " + source["artist_filter"] if source.get("artist_shop") else ""))
