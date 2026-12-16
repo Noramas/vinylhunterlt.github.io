@@ -1682,7 +1682,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sel-tarp-taves-ir-manes-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sel-Tarp-Taves-ir-Manes.jpeg",
-    "stock": 157,
+    "stock": 155,
     "first_seen": "2026-12-15T16:31:01.163082+00:00"
   },
   {
@@ -442986,6 +442986,26 @@
     "url": "https://www.imuzika.lt/lp/64605-solo-ansamblis-saord-sarmxrd-2lp.html",
     "image": "https://www.imuzika.lt/22222-home_default/solo-ansamblis-saord-sarmxrd-2lp.webp",
     "first_seen": "2026-12-11T11:55:06.842614+00:00"
+  },
+  {
+    "id": "iMuzika:96948",
+    "artist": "JESSICA SHY",
+    "album": "LIEPA 1LP",
+    "price": "109.00 €",
+    "price_value": 109.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "iMuzika",
+    "url": "https://www.imuzika.lt/lp/96948-jessica-shy-liepa-1lp-2300000009163.html",
+    "image": "https://www.imuzika.lt/42716-home_default/jessica-shy-liepa-1lp.webp",
+    "first_seen": "2026-12-11T11:55:06.842614+00:00",
+    "previous_price": "99.00 €",
+    "price_changed_at": "2026-12-16T07:30:59.709025+00:00"
   },
   {
     "id": "iMuzika:96947",
