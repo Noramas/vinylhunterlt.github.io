@@ -17377,7 +17377,7 @@
   },
   "Vinyloteka:136739": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "40.00 €"
+    "price": "45.00 €"
   },
   "Vinyloteka:136737": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
@@ -65545,7 +65545,7 @@
   },
   "Vinyloteka:46526": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "41.00 €"
+    "price": "42.00 €"
   },
   "Vinyloteka:46510": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
@@ -66485,7 +66485,7 @@
   },
   "Vinyloteka:44928": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "30.00 €"
+    "price": "31.00 €"
   },
   "Vinyloteka:44923": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
@@ -67201,7 +67201,7 @@
   },
   "Vinyloteka:43590": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
-    "price": "40.00 €"
+    "price": "42.00 €"
   },
   "Vinyloteka:43539": {
     "first_seen": "2026-12-12T23:27:41.602020+00:00",
@@ -76741,7 +76741,7 @@
   },
   "iMuzika:98339": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
-    "price": "83.00 €"
+    "price": "75.00 €"
   },
   "iMuzika:98338": {
     "first_seen": "2026-12-13T09:18:33.051399+00:00",
@@ -88729,7 +88729,7 @@
   },
   "Vinyloteka:45410": {
     "first_seen": "2026-12-14T12:30:23.843123+00:00",
-    "price": "44.00 €"
+    "price": "40.00 €"
   },
   "iMuzika:102016": {
     "first_seen": "2026-12-14T12:45:59.280579+00:00",
@@ -90317,7 +90317,7 @@
   },
   "iMuzika:97377": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "19.00 €"
+    "price": "15.00 €"
   },
   "iMuzika:66521": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
@@ -90373,7 +90373,7 @@
   },
   "Vinyloteka:135621": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "60.00 €"
+    "price": "56.00 €"
   },
   "Vinyloteka:135020": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
@@ -93246,5 +93246,333 @@
   "Vinilo namai:https://vinilonamai.lt/?product=justinas-jarutis-greatest-hits-kitos-liudnos-dainos": {
     "first_seen": "2026-12-15T20:23:33.285972+00:00",
     "price": "45.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=billie-eilish-happier-than-ever-2": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=gazebo-the-best-of-gazebo": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "38.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=kraftwerk-motherboard": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "28.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=various-technobase-fm": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "24.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=various-euro-disco-history-1985": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "24.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=various-symphonic-opera-metal-vol-4": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "24.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=foreigner-i-want-to-know-what-love-is-the-ballads": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "37.00 €"
+  },
+  "Vinilo namai:https://vinilonamai.lt/?product=morphine-cocoon": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "37.00 €"
+  },
+  "Vinilo zona:2589": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "15.00 €"
+  },
+  "Vinilo zona:2745": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "25.00 €"
+  },
+  "Vinilo zona:4080": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "15.00 €"
+  },
+  "Vinilo zona:4532": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinilo zona:5998": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinilo zona:6615": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "15.00 €"
+  },
+  "Vinilo zona:8887": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "40.00 €"
+  },
+  "Vinilo zona:11176": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "12.00 €"
+  },
+  "Vinilo zona:11417": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "25.00 €"
+  },
+  "Vinilo zona:11591": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "16.00 €"
+  },
+  "Vinilo zona:13320": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "15.00 €"
+  },
+  "Vinilo zona:13713": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "14.00 €"
+  },
+  "Vinilo zona:14265": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "35.00 €"
+  },
+  "Vinilo zona:16100": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "12.00 €"
+  },
+  "Vinilo zona:20280": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "40.00 €"
+  },
+  "Vinilo zona:20988": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinilo zona:25968": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "55.00 €"
+  },
+  "Vinilo zona:26857": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinilo zona:27349": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "15.00 €"
+  },
+  "Vinilo zona:31990": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "35.00 €"
+  },
+  "Vinilo zona:32190": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "12.00 €"
+  },
+  "iMuzika:102020": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "49.00 €"
+  },
+  "Vinyloteka:138106": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "33.00 €"
+  },
+  "Vinyloteka:138065": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "36.00 €"
+  },
+  "Vinyloteka:136683": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "56.00 €"
+  },
+  "Vinyloteka:136192": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "33.00 €"
+  },
+  "Vinyloteka:134768": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "43.00 €"
+  },
+  "Vinyloteka:134718": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "53.00 €"
+  },
+  "Vinyloteka:134717": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:133896": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "52.00 €"
+  },
+  "Vinyloteka:131582": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:130428": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "25.00 €"
+  },
+  "Vinyloteka:130323": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinyloteka:129101": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "43.00 €"
+  },
+  "Vinyloteka:126078": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "43.00 €"
+  },
+  "Vinyloteka:121543": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "26.00 €"
+  },
+  "Vinyloteka:113265": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "60.00 €"
+  },
+  "Vinyloteka:109643": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinyloteka:109021": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "60.00 €"
+  },
+  "Vinyloteka:108752": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "45.00 €"
+  },
+  "Vinyloteka:107087": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:105901": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "45.00 €"
+  },
+  "Vinyloteka:105530": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "38.00 €"
+  },
+  "Vinyloteka:103306": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "24.00 €"
+  },
+  "Vinyloteka:99530": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "37.00 €"
+  },
+  "Vinyloteka:96158": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "32.00 €"
+  },
+  "Vinyloteka:94095": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "22.00 €"
+  },
+  "Vinyloteka:89151": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:88299": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinyloteka:87532": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:82339": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:81667": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "54.00 €"
+  },
+  "Vinyloteka:79967": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "26.00 €"
+  },
+  "Vinyloteka:77948": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "36.00 €"
+  },
+  "Vinyloteka:77582": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "37.00 €"
+  },
+  "Vinyloteka:74775": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "42.00 €"
+  },
+  "Vinyloteka:70493": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "36.00 €"
+  },
+  "Vinyloteka:69675": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "29.00 €"
+  },
+  "Vinyloteka:69183": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "26.00 €"
+  },
+  "Vinyloteka:65696": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:61450": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "41.00 €"
+  },
+  "Vinyloteka:61013": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "36.00 €"
+  },
+  "Vinyloteka:60417": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "28.00 €"
+  },
+  "Vinyloteka:56876": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinyloteka:56759": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:55103": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "39.00 €"
+  },
+  "Vinyloteka:50867": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "37.00 €"
+  },
+  "Vinyloteka:50823": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "22.00 €"
+  },
+  "Vinyloteka:48330": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "56.00 €"
+  },
+  "Vinyloteka:46821": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "30.00 €"
+  },
+  "Vinyloteka:46522": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "35.00 €"
+  },
+  "Vinyloteka:46475": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "28.00 €"
+  },
+  "Vinyloteka:45102": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "41.00 €"
+  },
+  "Vinyloteka:44056": {
+    "first_seen": "2026-12-15T22:16:12.523250+00:00",
+    "price": "31.00 €"
   }
 }

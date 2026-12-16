@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-15T20:23:33.285972+00:00",
-  "total_records": 23172,
-  "new_records": 3,
+  "last_check": "2026-12-15T22:16:12.523250+00:00",
+  "total_records": 23170,
+  "new_records": 82,
   "lithuanian_records": 1474,
   "checked_sources": [
     "Atlikėjų parduotuvės",
@@ -12,6 +12,7 @@
     "GreenLP",
     "Vinyloteka",
     "Muzikumas",
+    "Vinilai.eu",
     "Vinylomania",
     "CDholikas"
   ],
@@ -24,27 +25,25 @@
     "iMuzika": "2026-12-14T09:31:04.646142+00:00",
     "Muzikumas": "2026-12-14T09:31:04.646142+00:00",
     "Atlikėjų parduotuvės": "2026-12-14T11:30:55.373866+00:00",
-    "Atlikėjų parduotuvės:lt": "2026-12-15T20:23:33.285972+00:00",
+    "Atlikėjų parduotuvės:lt": "2026-12-15T22:16:12.523250+00:00",
     "Vinilo namai:lt": "2026-12-15T20:23:33.285972+00:00",
     "Vinilo zona:lt": "2026-12-15T20:23:33.285972+00:00",
     "iMuzika:lt": "2026-12-15T20:23:33.285972+00:00",
-    "LPManija:lt": "2026-12-15T20:23:33.285972+00:00",
-    "GreenLP:lt": "2026-12-15T20:23:33.285972+00:00",
+    "LPManija:lt": "2026-12-15T22:16:12.523250+00:00",
+    "GreenLP:lt": "2026-12-15T22:16:12.523250+00:00",
     "Vinyloteka:lt": "2026-12-15T20:23:33.285972+00:00",
     "Muzikumas:lt": "2026-12-15T20:23:33.285972+00:00",
-    "Vinylomania:lt": "2026-12-15T20:23:33.285972+00:00",
+    "Vinylomania:lt": "2026-12-15T22:16:12.523250+00:00",
     "CDholikas:lt": "2026-12-15T20:23:33.285972+00:00",
-    "Vinilo namai:full": "2026-12-14T22:01:06.269047+00:00",
-    "Vinilo zona:full": "2026-12-14T22:01:06.269047+00:00",
-    "iMuzika:full": "2026-12-14T22:01:06.269047+00:00",
-    "Vinyloteka:full": "2026-12-14T22:01:06.269047+00:00",
-    "Muzikumas:full": "2026-12-14T22:01:06.269047+00:00",
-    "Vinilai.eu:full": "2026-12-14T22:01:06.269047+00:00",
-    "CDholikas:full": "2026-12-14T22:01:06.269047+00:00"
+    "Vinilo namai:full": "2026-12-15T22:16:12.523250+00:00",
+    "Vinilo zona:full": "2026-12-15T22:16:12.523250+00:00",
+    "iMuzika:full": "2026-12-15T22:16:12.523250+00:00",
+    "Vinyloteka:full": "2026-12-15T22:16:12.523250+00:00",
+    "Muzikumas:full": "2026-12-15T22:16:12.523250+00:00",
+    "Vinilai.eu:full": "2026-12-15T22:16:12.523250+00:00",
+    "CDholikas:full": "2026-12-15T22:16:12.523250+00:00"
   },
-  "skipped_sources": [
-    "Vinilai.eu"
-  ],
+  "skipped_sources": [],
   "errors": [],
   "mode": "live"
 }
