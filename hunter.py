@@ -428,6 +428,17 @@ def main():
             continue
 
         name = source["name"]
+        if name == "Atlikėjų parduotuvės":
+            from artists import SHOPS
+            for seller, artist, start in SHOPS:
+                key = name + ":" + start
+                last = source_attempts.get(key)
+                if last and (datetime.fromisoformat(now)-datetime.fromisoformat(last)).total_seconds() < 3600:
+                    skipped.append(name + " – " + artist)
+                    continue
+                source_attempts[key] = now
+                tasks.append(({**source, "artist_shop": start, "artist_filter": artist, "seller_filter": seller}, False, 900))
+            continue
         full = night and name in mixed | {"Vinilai.eu"}
         lt_only = (name in mixed and not full) or name == "Vinylomania"
         if name == "Vinilai.eu" and not night:
@@ -444,8 +455,15 @@ def main():
         tasks.append((source, lt_only, 7200 if full else 900))
 
     from concurrent.futures import ThreadPoolExecutor
+    from threading import Lock
+    artist_host_lock = Lock()
+    def execute(source, lt_only, limit):
+        if source.get("artist_shop") and source.get("seller_filter") == "Muzikos herojai":
+            with artist_host_lock:
+                return run_isolated(source, lt_only, limit)
+        return run_isolated(source, lt_only, limit)
     with ThreadPoolExecutor(max_workers=max(1, len(tasks))) as pool:
-        futures = [(source, lt_only, pool.submit(run_isolated, source, lt_only, limit))
+        futures = [(source, lt_only, pool.submit(execute, source, lt_only, limit))
                    for source, lt_only, limit in tasks]
         results = []
         for source, lt_only, future in futures:
@@ -464,7 +482,7 @@ def main():
                     raise RuntimeError("No Lithuanian records; preserving previous catalog")
 
             for key in list(records):
-                if records[key].get("source") == source["name"] and (not lt_only or records[key].get("country_group") == "lt"):
+                if records[key].get("source") == source["name"] and (not lt_only or records[key].get("country_group") == "lt") and (not source.get("artist_shop") or (records[key].get("artist") == source["artist_filter"] and records[key].get("seller") == source["seller_filter"])):
                     del records[key]
 
             for record in found:
@@ -503,11 +521,11 @@ def main():
 
                 records[key] = record
 
-            checked.append(source["name"])
+            checked.append(source["name"] + (" – " + source["artist_filter"] if source.get("artist_shop") else ""))
 
         except Exception as error:
             errors.append({
-                "source": source["name"],
+                "source": source["name"] + (" – " + source["artist_filter"] if source.get("artist_shop") else ""),
                 "error": str(error)
             })
 
