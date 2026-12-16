@@ -145,6 +145,24 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 .stock-count{font-size:12px;color:inherit;margin:3px 0;overflow-wrap:anywhere}
 .stock-panel{background:#191919eF;border:1px solid #665437;border-radius:14px;padding:16px;margin:12px 0}.stock-entry{border-top:1px solid #39342c;padding:14px 0;display:grid;grid-template-columns:85px 1fr minmax(150px,1fr);gap:14px;align-items:center}.stock-entry .cover{width:85px;height:85px}.stock-entry svg{width:100%;max-width:330px}.stock-entry button{margin-top:8px}.stock-entry small{display:block}.stock-entry .price{font-size:20px}@media(max-width:600px){.stock-entry{grid-template-columns:65px 1fr}.stock-entry .cover{width:65px;height:65px}.stock-entry .stock-chart{grid-column:1/-1}}[hidden]{display:none!important}
 </style>
+<script>
+(function(){
+const key="vhAnalyticsConsent",id="G-B3ZGD3BQLY";
+let started=false;
+function read(){try{return localStorage.getItem(key)}catch{return null}}
+function start(){if(started)return;started=true;window.dataLayer=window.dataLayer||[];window.gtag=function(){window.dataLayer.push(arguments)};gtag("js",new Date());gtag("config",id,{allow_google_signals:false,allow_ad_personalization_signals:false});const s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id="+id;document.head.appendChild(s)}
+function init(){
+const panel=document.getElementById("analyticsConsent");
+const show=()=>{panel.hidden=false};
+document.getElementById("analyticsSettings").onclick=show;
+function choose(value){try{localStorage.setItem(key,value)}catch{}panel.hidden=true;if(value==="yes"){start()}else{window["ga-disable-"+id]=true;document.cookie.split(";").forEach(v=>{const n=v.split("=")[0].trim();if(/^_ga($|_)/.test(n)){for(const d of ["","; domain="+location.hostname,"; domain=."+location.hostname])document.cookie=n+"=; Max-Age=0; path=/"+d}});if(started)location.reload()}}
+document.getElementById("analyticsAccept").onclick=()=>choose("yes");
+document.getElementById("analyticsReject").onclick=()=>choose("no");
+if(read()==="yes")start();else if(read()!=="no")show();
+}
+document.addEventListener("DOMContentLoaded",init);
+})();
+</script>
 </head>
 <body>
 
@@ -196,7 +214,15 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 <p style="max-width:760px;margin:0 auto 12px;line-height:1.6;color:#aaa">Vinil.lt – vinilinių plokštelių paieška ir kainų palyginimas. Atrask lietuviškų bei užsienio atlikėjų LP, naujus leidimus ir Lietuvos muzikos parduotuvių pasiūlymus. Plokštelės perkamos tiesiogiai pardavėjų svetainėse.</p>
 VINYL HUNTER LT © 2026<br>
 <span data-i18n="Versija 0.5">Versija 0.5</span>
+<br><button id="analyticsSettings" type="button" style="margin-top:10px">Slapukų nustatymai / Cookie settings</button>
 </footer>
+<section id="analyticsConsent" hidden aria-label="Analitikos slapukai" style="position:fixed;bottom:12px;left:12px;right:12px;max-width:560px;margin:auto;z-index:9999;background:#222;color:#fff;border:1px solid #777;border-radius:12px;padding:16px;box-shadow:0 4px 24px #0008">
+<strong>Analitikos slapukai / Analytics cookies</strong>
+<p>Su tavo sutikimu naudojame „Google Analytics“ lankomumui ir nuorodų paspaudimams matuoti. Atsisakius svetainė veiks kaip įprastai. Pasirinkimą gali pakeisti puslapio apačioje.</p>
+<p style="font-size:13px">With your consent, Google Analytics measures visits and link clicks. You can decline or change your choice anytime.</p>
+<p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" style="color:#dfb875">Google privatumo politika / Privacy policy</a></p>
+<div style="display:flex;gap:8px;flex-wrap:wrap"><button id="analyticsReject" type="button" style="border:1px solid #888">Atmesti / Decline</button><button id="analyticsAccept" type="button" style="border:1px solid #888">Sutikti / Accept</button></div>
+</section>
 
 <script>
 const translations={"Būklė nenurodyta":"Condition unspecified","Įsiminti":"Saved","Įsiminti pasiūlymą":"Save offer","Pašalinti iš įsimintų":"Remove saved offer","Rask. Palygink. Klausyk.":"Find. Compare. Listen.","☰ Sąrašas":"☰ List","▦ Tinklelis":"▦ Grid","Nepraleisk savo plokštelės":"Never miss your record","🇱🇹 Lietuviškos":"🇱🇹 Lithuanian","🌍 Užsienio":"🌍 International","Visos":"All","🕒 Nauji radiniai":"🕒 New finds","Naujos":"New","Naudotos":"Used","Anonsai":"Announcements","Atpigusios":"Price drops","Ieškoti atlikėjo ar albumo...":"Search artist or album...","Kaina iki €":"Max price €","Naujausi radiniai":"Latest finds","Pigiausios":"Lowest price","Brangiausios":"Highest price","Pagal atlikėją":"By artist","Parduotuvės: visos":"Stores: all","Visos parduotuvės":"All stores","Kraunami duomenys...":"Loading data...","Rodyti daugiau":"Show more","Versija 0.5":"Version 0.5","Parduotuvės: ":"Stores: ","visos":"all"," iš ":" of ","Rasta plokštelių: ":"Records found: ","Albumo viršelis":"Album cover"," Atpigo":" Price dropped","🇱🇹 Lietuviška":"🇱🇹 Lithuanian","Būklė nepatikslinta":"Condition unspecified","Vinilas: ":"Vinyl: ","Viršelis: ":"Sleeve: ","Aptikta: ":"Found: ","Peržiūrėti pasiūlymą":"View offer","Plokštelių nerasta.":"No records found.","Rodyti daugiau (":"Show more (","LT tikrinimas: ":"Main scan: "," | Šaltiniai: ":" | Sources: "," | Klaidos: ":" | Errors: "," | Užsienio tikrinimas: ":" | International scan: "," | Iš viso: ":" | Total: "," | Užsienio duomenys neatnaujinti":" | International data not updated","Nepavyko atnaujinti visų duomenų.":"Could not update all data.","Nauja plokštelė":"New record","Naudota plokštelė":"Used record","Atlikėjų parduotuvės":"Artist stores","Nežinoma":"Unknown"};
