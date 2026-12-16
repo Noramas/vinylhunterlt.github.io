@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-16T03:01:24.644967+00:00",
+  "last_check": "2026-12-16T06:25:24.552998+00:00",
   "total_records": 23169,
   "new_records": 0,
   "lithuanian_records": 1473,
@@ -8,7 +8,6 @@
     "LPManija",
     "Vinyloteka",
     "Muzikumas",
-    "Vinylomania",
     "CDholikas"
   ],
   "source_attempts": {
@@ -20,16 +19,16 @@
     "iMuzika": "2026-12-14T09:31:04.646142+00:00",
     "Muzikumas": "2026-12-14T09:31:04.646142+00:00",
     "Atlikėjų parduotuvės": "2026-12-14T11:30:55.373866+00:00",
-    "Atlikėjų parduotuvės:lt": "2026-12-16T03:01:24.644967+00:00",
-    "Vinilo namai:lt": "2026-12-16T03:01:24.644967+00:00",
-    "Vinilo zona:lt": "2026-12-16T03:01:24.644967+00:00",
-    "iMuzika:lt": "2026-12-16T03:01:24.644967+00:00",
-    "LPManija:lt": "2026-12-16T03:01:24.644967+00:00",
-    "GreenLP:lt": "2026-12-16T03:01:24.644967+00:00",
-    "Vinyloteka:lt": "2026-12-16T03:01:24.644967+00:00",
-    "Muzikumas:lt": "2026-12-16T03:01:24.644967+00:00",
-    "Vinylomania:lt": "2026-12-16T03:01:24.644967+00:00",
-    "CDholikas:lt": "2026-12-16T03:01:24.644967+00:00",
+    "Atlikėjų parduotuvės:lt": "2026-12-16T06:25:24.552998+00:00",
+    "Vinilo namai:lt": "2026-12-16T06:25:24.552998+00:00",
+    "Vinilo zona:lt": "2026-12-16T06:25:24.552998+00:00",
+    "iMuzika:lt": "2026-12-16T06:25:24.552998+00:00",
+    "LPManija:lt": "2026-12-16T06:25:24.552998+00:00",
+    "GreenLP:lt": "2026-12-16T06:25:24.552998+00:00",
+    "Vinyloteka:lt": "2026-12-16T06:25:24.552998+00:00",
+    "Muzikumas:lt": "2026-12-16T06:25:24.552998+00:00",
+    "Vinylomania:lt": "2026-12-16T06:25:24.552998+00:00",
+    "CDholikas:lt": "2026-12-16T06:25:24.552998+00:00",
     "Vinilo namai:full": "2026-12-15T22:16:12.523250+00:00",
     "Vinilo zona:full": "2026-12-15T22:16:12.523250+00:00",
     "iMuzika:full": "2026-12-15T22:16:12.523250+00:00",
@@ -44,19 +43,23 @@
   "errors": [
     {
       "source": "Atlikėjų parduotuvės",
-      "error": "<urlopen error timed out>"
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-u', '/home/runner/work/vinylhunterlt.github.io/vinylhunterlt.github.io/hunter.py', '--source', '{\"name\": \"Atlik\\\\u0117j\\\\u0173 parduotuv\\\\u0117s\", \"enabled\": true, \"lt_only\": false}', '/tmp/tmplhyw9qrh/result.json']' returned non-zero exit status 1."
     },
     {
       "source": "Vinilo namai",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-u', '/home/runner/work/vinylhunterlt.github.io/vinylhunterlt.github.io/hunter.py', '--source', '{\"name\": \"Vinilo namai\", \"url\": \"https://vinilonamai.lt/?product_cat=lpnew-liet\", \"country_group\": \"lt\", \"type\": \"nauji\", \"enabled\": true, \"lt_only\": true}', '/tmp/tmpvm3i9_wb/result.json']' returned non-zero exit status 1."
     },
     {
       "source": "Vinilo zona",
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-u', '/home/runner/work/vinylhunterlt.github.io/vinylhunterlt.github.io/hunter.py', '--source', '{\"name\": \"Vinilo zona\", \"url\": \"https://vinilozona.lt/?product_cat=lietuviska\", \"category_id\": 19, \"country_group\": \"lt\", \"type\": \"nepatikslinta\", \"enabled\": true, \"lt_only\": true}', '/tmp/tmp4ojm0ved/result.json']' returned non-zero exit status 1."
     },
     {
       "source": "GreenLP",
-      "error": "<urlopen error timed out>"
+      "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-u', '/home/runner/work/vinylhunterlt.github.io/vinylhunterlt.github.io/hunter.py', '--source', '{\"name\": \"GreenLP\", \"url\": \"https://greenlp.lt/\", \"country_group\": \"lt\", \"type\": \"nauji\", \"enabled\": true, \"lt_only\": false}', '/tmp/tmp2_ohb_he/result.json']' returned non-zero exit status 1."
+    },
+    {
+      "source": "Vinylomania",
+      "error": "Source timed out after 15 min"
     }
   ],
   "mode": "live"
