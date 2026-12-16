@@ -384,6 +384,26 @@ def check_source(source):
 
     return results
 
+def run_isolated(source, lt_only, limit):
+    import subprocess
+    import sys
+    import tempfile
+    import socket
+
+    with tempfile.TemporaryDirectory() as tmp:
+        output = str(Path(tmp) / "result.json")
+        payload = json.dumps({**source, "lt_only": lt_only})
+        print("Checking:", source["name"], "limit:", limit, flush=True)
+        try:
+            subprocess.run(
+                [sys.executable, "-u", str(Path(__file__).resolve()),
+                 "--source", payload, output],
+                timeout=limit, check=True
+            )
+        except subprocess.TimeoutExpired:
+            raise RuntimeError(f"Source timed out after {limit // 60} min")
+        return json.loads(Path(output).read_text(encoding="utf-8"))
+
 def main():
     now = datetime.now(timezone.utc).isoformat()
     old = load("records.json", [])
@@ -399,6 +419,7 @@ def main():
     night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
     mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas"}
 
+    tasks = []
     for source in load("sources.json", []):
         if not source.get("enabled"):
             continue
@@ -417,8 +438,23 @@ def main():
             skipped.append(name)
             continue
         source_attempts[attempt_key] = now
+        tasks.append((source, lt_only, 7200 if full else 900))
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=max(1, len(tasks))) as pool:
+        futures = [(source, lt_only, pool.submit(run_isolated, source, lt_only, limit))
+                   for source, lt_only, limit in tasks]
+        results = []
+        for source, lt_only, future in futures:
+            try:
+                results.append((source, lt_only, future.result(), None))
+            except Exception as error:
+                results.append((source, lt_only, None, error))
+
+    for source, lt_only, found, error in results:
         try:
-            found = check_source({**source, "lt_only": lt_only})
+            if error is not None:
+                raise error
             if lt_only:
                 found = [r for r in found if r.get("country_group") == "lt"]
                 if not found:
@@ -497,4 +533,11 @@ def main():
     print("Errors:", errors)
 
 if __name__ == "__main__":
-    main()
+    import sys
+    import socket
+    socket.setdefaulttimeout(30)
+    if len(sys.argv) == 4 and sys.argv[1] == "--source":
+        result = check_source(json.loads(sys.argv[2]))
+        Path(sys.argv[3]).write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
+    else:
+        main()
