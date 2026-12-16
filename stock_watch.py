@@ -24,7 +24,7 @@ def main():
         item = data.setdefault(record["id"], {"observations": []})
         item.update(artist=record.get("artist"), album=record.get("album"), source=record["source"], url=record.get("url"), last_checked=now)
         points = item["observations"]
-        if not points or points[-1]["stock"] != stock:
+        if not points or points[-1]["at"] != now:
             points.append({"at": now, "stock": stock})
         item["stock"] = stock
 
