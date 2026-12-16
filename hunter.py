@@ -208,7 +208,7 @@ def check_source(source):
         return check_cdholikas(source)
     if source["name"] == "Vinylomania":
         from vinylomania import check_vinylomania
-        return check_vinylomania({**source, "lt_only": True})
+        return check_vinylomania({**source, "lt_only": True, "check_stock": False})
     if source["name"] == "Vinilai.eu":
         from vinilaieu import check_vinilaieu
         return check_vinilaieu(source)
@@ -402,7 +402,10 @@ def run_isolated(source, lt_only, limit):
             )
         except subprocess.TimeoutExpired:
             raise RuntimeError(f"Source timed out after {limit // 60} min")
-        return json.loads(Path(output).read_text(encoding="utf-8"))
+        data = json.loads(Path(output).read_text(encoding="utf-8"))
+        if "error" in data:
+            raise RuntimeError(data["error"])
+        return data["records"]
 
 def main():
     now = datetime.now(timezone.utc).isoformat()
@@ -468,6 +471,9 @@ def main():
                 key = record["id"]
                 prior = previous.get(key, {})
                 known = history.get(key, {})
+                if record.get("stock") is None and prior.get("stock") is not None:
+                    record["stock"] = prior["stock"]
+                    record["stock_stale"] = True
 
                 record["first_seen"] = known.get(
                     "first_seen",
@@ -537,7 +543,21 @@ if __name__ == "__main__":
     import socket
     socket.setdefaulttimeout(30)
     if len(sys.argv) == 4 and sys.argv[1] == "--source":
-        result = check_source(json.loads(sys.argv[2]))
-        Path(sys.argv[3]).write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
+        import urllib.error
+        source = json.loads(sys.argv[2])
+        for attempt in range(3):
+            try:
+                result = check_source(source)
+                Path(sys.argv[3]).write_text(json.dumps({"records": result}, ensure_ascii=False), encoding="utf-8")
+                break
+            except (urllib.error.URLError, TimeoutError, OSError) as exc:
+                print(source["name"], "network attempt", attempt + 1, str(exc), flush=True)
+                if attempt == 2 or isinstance(exc, urllib.error.HTTPError):
+                    Path(sys.argv[3]).write_text(json.dumps({"error": str(exc)}), encoding="utf-8")
+                    break
+                time.sleep(15 * (attempt + 1))
+            except Exception as exc:
+                Path(sys.argv[3]).write_text(json.dumps({"error": str(exc)}), encoding="utf-8")
+                break
     else:
         main()
