@@ -1682,7 +1682,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sel-tarp-taves-ir-manes-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sel-Tarp-Taves-ir-Manes.jpeg",
-    "stock": 164,
+    "stock": 158,
     "first_seen": "2026-12-15T16:31:01.163082+00:00"
   },
   {
@@ -1702,6 +1702,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gg-sindikatas-%e2%80%8e-pikti-ir-nuozmus/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/12/R-37948656-1784740459-3136-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-15T14:31:03.247525+00:00"
   },
   {
@@ -1721,6 +1722,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedre-kiaurai-sienas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/maxresdefault-300x277.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-15T14:01:10.185199+00:00"
   },
   {
@@ -1740,6 +1742,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedre-akustiskai-vol-ii/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/Giedre-Akustiskai-Vol.2-768x768-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-15T13:30:58.058532+00:00"
   },
   {
@@ -2444,44 +2447,6 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/2659-ac-dc-let-there-be-rock-lp-5099751076117.html",
     "image": "https://www.imuzika.lt/43305-home_default/ac-dc-let-there-be-rock-lp.webp",
-    "first_seen": "2026-12-14T22:01:06.269047+00:00"
-  },
-  {
-    "id": "GreenLP:18875",
-    "artist": "Lilas ir Innomine",
-    "album": "AKNB  LP",
-    "price": "35.00–60.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "GreenLP",
-    "url": "https://greenlp.lt/lilas-ir-innomine-aknb-lp-kopija/",
-    "image": "https://greenlp.lt/wp-content/uploads/2025/11/Lilas-ir-Innomine-AKNB.jpg",
-    "stock": null,
-    "first_seen": "2026-12-14T22:01:06.269047+00:00"
-  },
-  {
-    "id": "GreenLP:18880",
-    "artist": "Lilas ir Innomine",
-    "album": "2009 – 2020  2LP",
-    "price": "50.00–75.00 €",
-    "price_value": 50.0,
-    "type": "nauji",
-    "label": "Nauja",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "GreenLP",
-    "url": "https://greenlp.lt/lilas-ir-innomine-2009-2020-2lp/",
-    "image": "https://greenlp.lt/wp-content/uploads/2026/12/Lilas-Ir-Innomine-2009-–-2020.jpg",
-    "stock": null,
     "first_seen": "2026-12-14T22:01:06.269047+00:00"
   },
   {
@@ -15493,6 +15458,44 @@
     "first_seen": "2026-12-14T22:01:06.269047+00:00"
   },
   {
+    "id": "GreenLP:18875",
+    "artist": "Lilas ir Innomine",
+    "album": "AKNB  LP",
+    "price": "35.00–60.00 €",
+    "price_value": 35.0,
+    "type": "nauji",
+    "label": "Nauja",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "GreenLP",
+    "url": "https://greenlp.lt/lilas-ir-innomine-aknb-lp-kopija/",
+    "image": "https://greenlp.lt/wp-content/uploads/2025/11/Lilas-ir-Innomine-AKNB.jpg",
+    "stock": null,
+    "first_seen": "2026-12-14T22:01:06.269047+00:00"
+  },
+  {
+    "id": "GreenLP:18880",
+    "artist": "Lilas ir Innomine",
+    "album": "2009 – 2020  2LP",
+    "price": "50.00–75.00 €",
+    "price_value": 50.0,
+    "type": "nauji",
+    "label": "Nauja",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "GreenLP",
+    "url": "https://greenlp.lt/lilas-ir-innomine-2009-2020-2lp/",
+    "image": "https://greenlp.lt/wp-content/uploads/2026/12/Lilas-Ir-Innomine-2009-–-2020.jpg",
+    "stock": null,
+    "first_seen": "2026-12-14T22:01:06.269047+00:00"
+  },
+  {
     "id": "CDholikas:11110029230426",
     "artist": "Cultor",
     "album": "Cultor",
@@ -16013,6 +16016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algirdas-klova-%e2%80%8e-versmes-tekme/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-14839366-1582674219-6735.jpeg-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16032,6 +16036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jurga-%e2%80%8e-jurga/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/02/R-15720116-1596547179-5837.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16051,6 +16056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/biplan-%e2%80%8e-nuo-nulio-iki-menulio/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/02/R-14430496-1574375670-6542.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16070,6 +16076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/dzordana-%e2%80%8e-labirintas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/02/R-17458033-1613572719-2765.jpeg-300x263.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16089,6 +16096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/jazz/contemporary-jazz/giedrius-nakas-%e2%80%8e-no-fear-full-of-love/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/06/R-13061651-1547379750-8659.jpeg-300x258.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16108,6 +16116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedrius-nakas-burtai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/06/download.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16127,6 +16136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/girmante-ir-polevikov-trio-upes/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/10/DSC_0279-2-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16146,6 +16156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/blues-rock-lt/robertas-semeniukas-aleksandr-belkin-amber-blues/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/01/Amber_Blues_3000×3000-copy-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16165,6 +16176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nate-wooley-liudas-mockunas-barry-guy-arkady-gotesman-%e2%80%8e-nox/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/01/R-16297863-1606806051-9718.jpeg-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16184,6 +16196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/robertas-semeniukas-six-strings-upstream/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/01/R-17508268-1615294266-4297.jpeg.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16203,6 +16216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/solo-ansamblis-%e2%80%8e-olos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/03/R-14809601-1582033778-7192-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16222,6 +16236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedre-kilciauskiene-dykumos-ir-gatves/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/04/R-22247956-1645452491-7333-300x297.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16241,6 +16256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedrius-nakas-the-dream-i-forget/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/06/a2722461309_10-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16260,6 +16276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/hardrock/kvadratas-%e2%80%8e-metaline-naktis-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/08/R-16168212-1604607781-3052-300x293.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16279,6 +16296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pompa-labai-mallonu-pre-order-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/10/1-300x300.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16298,6 +16316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/ba-nauto-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/12/R-24886070-1666277360-7106-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16317,6 +16336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/marijus-aleksa-paulius-kilbauskas-%e2%80%8e-music-for-non-existent-movie/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/02/download.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16336,6 +16356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/elnio-rago-miskas-a-downbeat-dream-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/02/R-20255269-1631809204-1996-300x290.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16355,6 +16376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/jauti-dziaugsmas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/02/download.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16374,6 +16396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/garbanotas-%e2%80%8e-heart-in-a-plastic-bag/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/02/R-25223083-1669020543-3057-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16393,6 +16416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/twentytwentyone-diissc-orchestra-%e2%80%8e-split/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/03/R-11809335-1522758429-5796-300x294.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16412,6 +16436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/andrej-polevikov-folk-tales/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/04/maxresdefault-300x169.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16431,6 +16456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/monika-liu-%e2%80%8e-kodel-tu-cia/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/05/R-27000300-1683440890-5089-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16450,6 +16476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/antis-sa-2023-remaster/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/06/R-26184518-1677042558-4848-300x297.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16469,6 +16496,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kamaniu-silelis-ziureti-i-saule/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/a3084167304_65-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16488,6 +16516,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/indie/homechestra-habits/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-27536394-1688125607-3590-300x294.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16507,6 +16536,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/monika-linkyte-healing-12/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-27036312-1687168602-4293-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16526,6 +16556,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/indie/alina-orlova-laumzirgiai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-27536103-1688123425-4773-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16545,6 +16576,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ministry-of-echology-horizon/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/09/R-26022349-1675780568-7407-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16564,6 +16596,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/siela-juodo-opiumo-zeme/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/09/R-27038295-1683747743-3605-300x288.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16583,6 +16616,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/alina-orlova-mutabor/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/09/R-14834134-1585133758-7019-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16602,6 +16636,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algis-fediajevas-%e2%80%8e-po-treju-metu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/11/R-28870969-1699732241-2468-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16621,6 +16656,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pompa-mallonu-deluxe-pre-order/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/11/pompa-mallonu-deluxe-cover-vinyl-crop-300x214.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16640,6 +16676,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/saulius-petreikis-jurese-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/12/R-13289347-1551463309-5384-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16659,6 +16696,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/aleksandras-makejevas-tevelis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/12/IMG_1980-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16678,6 +16716,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/donis-svilpiai-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-21003541-1637081556-4726-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16697,6 +16736,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/andaja-pavidalai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-25933069-1675158945-5653-300x294.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16716,6 +16756,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/romowe-rikoito-nawamar/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-12919674-1544536747-3893-300x270.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16735,6 +16776,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/abudu-gaisras/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-15780028-1597659543-4891-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16754,6 +16796,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kipras-masanauskas-romas-lileikis-requiem-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-29399905-1705423345-7344-300x297.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16773,6 +16816,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lainius-su-saule-patrimpas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-13170188-1549267338-5289-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16792,6 +16836,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lainius-perkunas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/download-1.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16811,6 +16856,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lainius-pykuolis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/20240224_144348-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16830,6 +16876,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/saules-kliosas-paskambink-man/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/Saules_Kliosas_Paskambink_Man_Virselis-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16849,6 +16896,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/indie/sisters-on-wire-horizontai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-28085374-1693510878-3659-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16868,6 +16916,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/vairas-visu-laiku-auksine-kolekcija-2-dalis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/thumbnail-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16887,6 +16936,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/dziugas-sirvys-tarp-eiluciu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-29925703-1708976326-4071-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16906,6 +16956,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/jauti-dziaugsmas-raudonas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/02/download.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16925,6 +16976,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/andrius-mamontovas-perlai-ir-sakuros/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/03/R-15614855-1594577327-3312-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16944,6 +16996,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/hardrock/sbs-spicy-bits-of-scandal/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/03/R-29883040-1708603449-3082-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16963,6 +17016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/daumantas-kirilauskas-beethoven/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/ab67616d00001e0205fab6a18ce81f878e471a6a.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -16982,6 +17036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/alina-orlova-laukinis-suo-dingo/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/c6cb2ff8-4174-4be3-be2f-a478cb8945ec-300x292.jpeg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17001,6 +17056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/abudu-vietos-pasauly-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/05/https___images.genius.com_caf6aa403ef20dbce703a72bcaae2aa6.1000x1000x1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17020,6 +17076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/petunija-%e2%80%8e-two-in-somnia-your-highness/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-30528022-1714332705-5500-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17039,6 +17096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/pelenai-pelenai-i/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/IMG_3693-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17058,6 +17116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/jazz/fusion/castor-stetson-moksha/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/R-26475473-1679468747-9632-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17077,6 +17136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/illume-bus-ride/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/1712662517-26947-300x300.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17096,6 +17156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/solo-ansamblis-roe-deers-saord-sarmxrd-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/08/R-31236376-1721133160-3868-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17115,6 +17176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gytis-simanavicius-as-cia-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/1724415093-69033-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17134,6 +17196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/hardrock/mr-jumbo-necropolis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-29938093-1709412119-5047-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17153,6 +17216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gediminas-dapkevicius-viziju-simfonija-zaltys/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/dapkevicius-gediminas-viziju-simfonija-zaltys-lp-300x375.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17172,6 +17236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/punk/dr-green-the-sounds-of-black-white-radio-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/10/R-30778473-1716654863-6466-300x309.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17191,6 +17256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/punk/bora-battery-cage-the-split-program/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/10/R-30484034-1713888654-1410-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17210,6 +17276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/fc-baseball-%e2%80%8e-luna/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/11/R-18835483-1621697038-7387-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17229,6 +17296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/fc-baseball-zveryne/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/11/R-22357813-1687288237-7451-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17248,6 +17316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/fc-baseball-as-sakydamas-kursiu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/11/R-27295383-1685978001-7226-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17267,6 +17336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/monika-liu-ir-lnobt-simfoninis-orkestras-live/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/12/a2663643813_16-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17286,6 +17356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/delfinai-svajones/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/12/Vinilo-Preview-Delfinai_transparent-300x295.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17305,6 +17376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/trio-claviola-vytautas-giedraitis-jurgis-juozapaitis-ugne-antanaviciute-trio-claviola/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/12/R-12709267-1540481103-3376-300x225.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17324,6 +17396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vaidas-baumila-apzavai-baltas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/01/R-31960739-1728666408-1486-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17343,6 +17416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gintas-roze-paranorama-12/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/01/a0592736039_16-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17362,6 +17436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gingas-tirpsta/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/02/R-3057753-1527173274-6933-300x306.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17381,6 +17456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-masanauskas-%e2%80%8e-senieji-vilniaus-stogai-geriausios-dainos-1960-1969/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/02/R-29905750-1708791625-9983-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17400,6 +17476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/pelenai-pelenai-ii/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/02/Pelenai-II-cover-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17419,6 +17496,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/konstantinas-lilas-niekas-nera-tikra/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-25479160-1671184065-2164-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17438,6 +17516,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/blues-rock-lt/arina-veto-bank-how-are-you-a-m-e-r-i-k-a/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-3294217-1324373731-300x267.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17457,6 +17536,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/modus-%e2%80%8e-modus-1994-1998/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-27665748-1705752371-4650-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17476,6 +17556,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/kamaniu-silelis-arti/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/a0203917247_16-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17495,6 +17576,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/andrius-mamontovas-mono-arba-stereo/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-2621939-1680428240-7552-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17514,6 +17596,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/pop/pop-synth-pop/kandis-%e2%80%8e-uz-poliarinio-rato/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-17115903-1611680856-7665-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17533,6 +17616,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/zas-doze/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-33686856-1744552791-8279-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17552,6 +17636,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/domas-zeromskas-infinite-itinerant/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/05/R-13267348-1551035285-1579-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17571,6 +17656,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/solo-ansamblis-scenos-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/05/R-33886329-1747142882-4951-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17590,6 +17676,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lilas-ir-innomine-%e2%80%8e-2009-2020-live-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/05/R-18975484-1632742733-4986-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17609,6 +17696,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gabriele-vilkickyte-%e2%80%8e-vilko-svelnumas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/07/R-33868689-1750818630-6221-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17628,6 +17716,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vaidas-baumila-vienodai-zydi-sodai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/07/baumila.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17647,6 +17736,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/d-i-k-v-a-s-ir-martyna-gedvilaite-daugiau-niekada/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/07/R-34638412-1753456895-5017-300x315.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17666,6 +17756,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/agne-buskeviciute-new-start/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/08/ab67616d0000b273dfb15c63fbb2b9d4a1f14a21-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17685,6 +17776,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/agne-buskeviciute-new-start-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/08/ab67616d0000b27350512c44248c0680d414dc56-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17704,6 +17796,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/jauti-too-fat-to-run/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/08/R-13396079-1553412373-1122-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17723,6 +17816,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ciurlionis-m-k-rokas-zubovas-keturios-meditacijos-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-33399590-1744264357-3388-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17742,6 +17836,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/saule-ir-zuvys-%e2%80%8e-saule-ir-zuvys/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/IMG_0692-300x296.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17761,6 +17856,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/eiktubaiktu-eiktubaiktu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-35046242-1757353851-8203-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17780,6 +17876,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/rondo-nuo-provincijos-iki-rondo-archyvai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/11/atsisiųsti-1.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17799,6 +17896,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/pop/pop-synth-pop/punkto-%e2%80%8e-qq/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/11/R-32471427-1733832618-3208-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17818,6 +17916,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/rinkinys-xx-amziaus-kaledos-graziausiu-ziemos-svenciu-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/12/XX-Amziaus-Kaledos-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17837,6 +17936,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jovani-dazniai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/12/Jovani-Dazniai-768x768-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17856,6 +17956,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/pop/pop-synth-pop/subtilus-blast/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/12/R-33636780-1744215504-6522-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17875,6 +17976,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vyacheslav-ganelin-deniss-pashkevich-arkady-gotesman-variations-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-13586403-1557375469-9560-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17894,6 +17996,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/jazz/free-jazz/vladimir-chekasin-%e5%bc%97%e6%8b%89%e5%9f%ba%e7%b1%b3%e5%b0%94%c2%b7%e5%88%87%e5%8d%a1%e8%be%9b-vladimir-tarasov-%e5%bc%97%e6%8b%89%e5%9f%ba%e7%b1%b3%e5%b0%94%c2%b7%e5%a1%94%e6%8b%89%e7%b4%a2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-15439427-1597561452-4445-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17913,6 +18016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/saulius-mykolaitis-mykolaitis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-19282420-1624706926-1379-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17932,6 +18036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gg-sindikatas-%e2%80%8e-99/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-29922958-1708897408-3708-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17951,6 +18056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gg-sindikatas-%e2%80%8e-alchemija-2lp-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-32677068-1735912173-7386-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17970,6 +18076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jazzu-alisa-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/02/Jazzu-Alisa-144-768x768-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -17989,6 +18096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lilas-ir-innomine-%e2%80%8e-aknb/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/02/R-36122695-1767745495-5112-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18008,6 +18116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/marijonas-mikutavicius-saules-vartai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/Marijonas-Mikutavicius-Saules-Vartai-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18027,6 +18136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-kernagis-%e2%80%8e-dainos-teatras-4-lp-box-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/BOX-300x309.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18046,6 +18156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pre-order-lina-stalyte-vasaros-naktys/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/vasaros-naktys-lina-stalyte-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18065,6 +18176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/punk/bora-%e2%80%8e-spit-into-kismets-face/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/R-35695621-1763454422-8604-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18084,6 +18196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/punk/toro-bravo-pergaliu-dalybos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/R-35941672-1766166345-2543-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18103,6 +18216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/rebel-heart-rh/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/images.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18122,6 +18236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gg-sindikatas-gatves-lyga-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/R-21394279-1640035330-2091-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18141,6 +18256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-evangelija-nuo-romo/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/R-14834200-1582567908-7963-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18160,6 +18276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/rokas-yan-melodramos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/RokasYan-Melodramos-768x768-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18179,6 +18296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/indie/fc-baseball-noriu-kad-tau-pasisektu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/04/R-34286998-1750100326-5177-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18198,6 +18316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/mcloud-nynx-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/04/McLoud-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18217,6 +18336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/mcloud-god-is-over-rated/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/04/Mcloud-768x768-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18236,6 +18356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/despotin-fam-greicio-12/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/04/R-31372393-1722504013-9933-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18255,6 +18376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/viktorija-gecyte-gene-perla-mother/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/04/ab67616d00001e02b6b79319a22da7852faf44d3.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18274,6 +18396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gabrielius-vagelis-zydesiu-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-28746448-1698661125-2247-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18293,6 +18416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jurijus-pabaigos-pradzia/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-30840396-1717233834-2431-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18312,6 +18436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lift91-tape-1-12/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-12493469-1536501407-3339-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18331,6 +18456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/pelenai-pelenai-iii-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/IMG_8465-300x299.jpeg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18350,6 +18476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/ba-mixtape-vol-1/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/07/R-37937889-1784639698-8824-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18369,6 +18496,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/tele-bim-bam-vaikystes-dainos-spalvotas-rozinis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/12/TBB1-300x295.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18388,6 +18516,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/tele-bim-bam-vaikystes-dainos-spalvotas-melynas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/12/TBB1-300x295.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18407,6 +18536,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/plie-we-know-exactly-what-were-doing/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/09/R-32857620-1737036133-8464-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18426,6 +18556,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/liudni-slibinai-viskas-netrukus-baigsis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/09/R-37550883-1780734289-3073-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18445,6 +18576,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/veronika-povilioniene-su-petru-vysniausku-duetai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/09/Veronika-Povilioniene-Antologija-CD-Su-Petru-VysniauskuDuetai-768x768-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18464,6 +18596,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/roko-laboratorija-pauksciai-virs-miesto/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/10/IMG_0806-300x302.jpeg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18483,6 +18616,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/austieja-vuora/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/10/IMG_0808-300x307.jpeg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18502,6 +18636,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-siskauskas-geriausios-akimirkos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/10/IMG_0809-300x300.jpeg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18521,6 +18656,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/data-diem-viskas-pasikeis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/10/R-38520924-1790269315-8634-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18540,6 +18676,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/v-vidis-ceci-nest-pas-une-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/12/vidis-po-dvieju-desimtmeciu-pirmasis-solo-albumas-43553-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18559,6 +18696,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/rinkinys-xx-amziaus-kaledos-graziausiu-ziemos-svenciu-dainos-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/12/XX-Amziaus-Kaledos-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18578,6 +18716,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/rokas-yan-alkis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/12/Rokas-Yan-Alkis-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18597,6 +18736,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ten-walls-game/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/12/Ten-Walls-Game-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18616,6 +18756,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/marina-granovskaja-abarius-trio-%e2%80%8e-midnight-song/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-3013851-1347895528-6249.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18635,6 +18776,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-birstonas-86-dziazo-muzikos-festivalis-1-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-3351680-1326973443.jpeg-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18654,6 +18796,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kopu-balsai-%e2%80%8e-dainuokit-vyturiai-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-2667002-1389559484-5992.jpeg.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18673,6 +18816,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/armonika-%e2%80%8e-oi-tai-dyvas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-8596523-1464849506-6024.jpeg-300x314.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18692,6 +18836,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/b-gorbulskis-%e2%80%8e-tau-gimtine-musu-daina/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-3080295-1316015626.jpeg-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18711,6 +18856,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/armonika-%e2%80%8e-tai-graziai-augino/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-3758569-1343223887-6284.jpeg-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18730,6 +18876,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/%d0%bc%d0%b5%d0%bb%d0%be%d0%b4%d0%b8%d1%8f-%e2%80%8e-c60-28505-009/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-2977245-1369418940-8592.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18749,6 +18896,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/%d0%b2%d0%bb%d0%b0%d0%b4%d0%b8%d0%bc%d0%b8%d1%80-%d1%87%d0%b5%d0%ba%d0%b0%d1%81%d0%b8%d0%bd-%e2%80%8e-%d0%b2%d0%be%d1%81%d0%bf%d0%be%d0%bc%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d1%8f/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/06/R-1614497-1235475594.jpeg-300x293.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18768,6 +18916,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ganelin-cekasin-tarasov-%e2%80%8e-poi-segue/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/06/R-3013851-1347895528-6249.jpeg-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18787,6 +18936,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ganelin-tarasov-%e2%80%8e-opus-a2-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/06/R-601449-1488158721-5093.jpeg-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18806,6 +18956,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-birstonas-86-dziazo-muzikos-festivalis-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/06/R-3352318-1327053218.jpeg-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18825,6 +18976,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/marina-granovskaja-kestutis-lusas-%e2%80%8e-dziazo-kompozicijos-jazz-compositions-%d0%b4%d0%b6%d0%b0%d0%b7%d0%be%d0%b2%d1%8b%d0%b5-%d0%ba%d0%be%d0%bc%d0%bf%d0%be%d0%b7%d0%b8%d1%86%d0%b8/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/06/R-1664871-1235474932.jpeg-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18844,6 +18996,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gintauto-abariaus-dziazo-kvartetas-gintautas-abarius-jazz-quartet-%d0%b4%d0%b6%d0%b0%d0%b7-%d0%ba%d0%b2%d0%b0%d1%80%d1%82%d0%b5%d1%82-%d0%b3%d0%b8%d0%bd%d1%82%d0%b0%d1%83%d1%82%d0%b0%d1%81%d0%b0/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/07/R-1614503-1237702073.jpeg-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18863,6 +19016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/antanas-sabaniauskas-%e2%80%8e-dainuoja-antanas-sabaniauskas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-2033977-1326450552.jpeg-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18882,6 +19036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/antanas-dvarionas-%e2%80%8e-antanas-dvarionas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-3783885-1344266816-1587.jpeg-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18901,6 +19056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kipras-petrauskas-%e2%80%8e-kipras-petrauskas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-3845491-1346674520-9274.jpeg-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18920,6 +19076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kipras-petrauskas-%e2%80%8e-%d0%ba%d0%b8%d0%bf%d1%80%d0%b0%d1%81-%d0%bf%d0%b5%d1%82%d1%80%d0%b0%d1%83%d1%81%d0%ba%d0%b0%d1%81-%d1%82%d0%b5%d0%bd%d0%be%d1%80/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-3372371-1327876967.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18939,6 +19096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/teisutis-makacinas-%e2%80%8e-vargonu-ir-simfonine-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-3718810-1342028914-1700.jpeg-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18958,6 +19116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/valstybinis-m-k-ciurlionio-kvartetas-bela-bartok-giedrius-kuprevicius-%e2%80%8e-%d0%ba%d0%b2%d0%b0%d1%80%d1%82%d0%b5%d1%82-%e2%84%96-6-%d1%88%d0%b5%d1%81%d1%82%d1%8c-%d0%bf%d1%8c%d0%b5/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-3696783-1359747330-5457.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18977,6 +19136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/balys-dvarionas-beatrice-grinceviciute-%e2%80%8e-lietuviu-liaudies-dainos-vaikams/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/10/R-6144237-1412176925-9149.jpeg-1-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -18996,6 +19156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-svedas-%e2%80%8e-kuriniai-kanklems/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-5597175-1398528872-6227.jpeg-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19015,6 +19176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-nabazas-%e2%80%8e-kamerine-instrumentine-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-3716438-1341517825-5347.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19034,6 +19196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/classical/early-music/mergaiciu-choras-liepaites-%e2%80%8e-dainuoja-mergaiciu-choras-liepaites-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-6008245-1408695057-1872.jpeg-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19053,6 +19216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/classical/early-music/g-f-hendelis-lietuvos-tsr-zemes-ukio-ministerijos-liaudies-misrus-choras-dobilas-dirigente-grazina-vaisnoraite-lietuvos-kamerinis-orkestras-dirigentas-saulius-sondeckis-%e2%80%8e/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-4883235-1378572923-7174.jpeg-300x306.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19072,6 +19236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/stasys-simkus-%e2%80%8e-vai-pute-pute-lietuviu-liaudies-dainos-balsui-ir-fortepijonui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-4835042-1376989019-8347.jpeg-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19091,6 +19256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/stasys-simkus-kauno-valstybinis-choras-%e2%80%8e-harmonizuotos-lietuviu-liaudies-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-5080019-1481069549-5279.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19110,6 +19276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/stepas-grauzinis-%e2%80%8e-stepas-grauzinis-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-2909219-1316077178.jpeg-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19129,6 +19296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/sutaras-%e2%80%8e-lietuviu-dainos-ir-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-3628844-1338481615-9069.jpeg-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19148,6 +19316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-juozapaitis-vilniaus-kvartetas-%e2%80%8e-kvartetas-nr-2-nr-3/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-12021920-1526731016-4151.jpeg-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19167,6 +19336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-jurgutis-%e2%80%8e-koncertas-smuikui-ir-kameriniam-orkestrui-ricerkaras-vaikas-ir-pauksciai-ciurlionio-uzrasai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-3726196-1341920644-5356.jpeg-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19186,6 +19356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-laurusas-%e2%80%8e-kamerine-vokaline-ir-instrumentine-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-3632232-1338498743-2927.jpeg-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19205,6 +19376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/valstybinis-vilniaus-kvartetas-juozas-rimas-boccherini-mozart-%e2%80%8e-%d0%ba%d0%b2%d0%b8%d0%bd%d1%82%d0%b5%d1%82-%d0%b4%d0%bb%d1%8f-%d0%b3%d0%be%d0%b1%d0%be%d1%8f-%d0%b4%d0%b2%d1%83/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/11/R-3633200-1338499127-7879.jpeg-2-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19224,6 +19396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/antis-%e2%80%8e-anties-dovanele-3/",
     "image": "https://vinylomania.lt/wp-content/uploads/2020/04/R-10455040-1497786491-8198.jpeg-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19243,6 +19416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-dabar-kai-galima/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/05/R-3587975-1336491828.jpeg-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19262,6 +19436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vaclovas-daunoras-%e2%80%8e-tarptautinio-vokalistu-konkurso-tuluzoje-grand-prix-laimetojas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/05/R-3570390-1335772908.jpeg.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19281,6 +19456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/j-gruodis-%e2%80%8e-kuriniai-chorui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/05/R-3669729-1339677713-1219.jpeg-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19300,6 +19476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/sigitas-geda-t-makacinas-%e2%80%8e-kaip-kiskis-vilko-namus-sergejo/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/05/R-2016828-1283215816.jpeg-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19319,6 +19496,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/antanas-rekasius-%e2%80%8e-antrasis-styginis-kvartetas-saules-rezginiai-antrasis-puciamuju-kvintetas-auto-collage/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/06/R-3819043-1345651020-7928.jpeg-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19338,6 +19516,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kazys-boruta-baltaragio-malunas-fragmentai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/08/R-3717466-1341587220-5007.jpeg-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19357,6 +19536,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/eduardas-miezelaitis-cia-lietuva/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/11/R-2106605-1306598726.jpeg-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19376,6 +19556,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/heavy-metal/katedra-natus-in-articulo-mortis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2021/12/R-2116596-1453656217-6168.jpeg-1-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19395,6 +19576,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giacomo-puccini-irena-milkeviciute-the-orchestra-of-the-state-academic-theatre-of-opera-and-ballet-of-the-lithuanian-ssr-conductor-jonas-aleksa-%e2%80%8e-madama-butterfly-opera-excerpt/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/02/R-4262339-1360271124-2699-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19414,6 +19596,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/classical/opera/vaclovas-daunoras-operu-arijos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/02/R-4953129-1562923116-3744-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19433,6 +19616,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-festivalis-vilniaus-bokstai-72/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/02/R-3031528-1315601115-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19452,6 +19636,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-prisipazink/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/03/R-3579132-1336046547-300x306.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19471,6 +19656,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/laimonas-noreika-is-xix-a-pabaigos-lietuviu-poezijos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/03/R-3846345-1346695664-9143-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19490,6 +19676,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kazimiera-kymantaite-skaito-kazimiera-kymantaite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/03/R-4263606-1360141981-9278-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19509,6 +19696,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vladimir-chekasin-%d0%b2%d0%bb-%d1%87%d0%b5%d0%ba%d0%b0%d1%81%d0%b8%d0%bd-%d0%b0-%d0%bc%d0%be%d0%b6%d0%bd%d0%be-%d0%bb%d0%b8-%d1%82%d0%b0%d0%ba/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/06/R-933883-1379016343-2262-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19528,6 +19716,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-lituanika-87/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/08/R-2805112-1301834592-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19547,6 +19736,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/eduardas-kaniava-neapolietiskos-melodijos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2022/11/R-3649043-1338828992-4459-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19566,6 +19756,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/trimitas-vytis-zygis-i-vilniu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/02/R-4062494-1354019991-8321-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19585,6 +19776,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonis-kaledojant-po-naujikus/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-2030207-1438078363-4485-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19604,6 +19796,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/povilas-dikcius-vokaline-ir-kamerine-instrumentine-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-3633721-1338482386-9471-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19623,6 +19816,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-juozapaitis-kamerine-instrumentine-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-3771601-1343764052-8886-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19642,6 +19836,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/raimondas-katilius-larisa-lobkova-vitali-paganini-castelnuovo-tedesco-dvorak-wieniawski-cakona-kampanela-juros-snabzdesys-figaro-romantines-pjeses-variacijos-originalia-tema/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-3967233-1351160621-5566-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19661,6 +19856,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ltsr-valstybinis-akademinis-nusipelnes-dainu-ir-sokiu-liaudies-ansamblis-lietuva-lietuviu-liaudies-sokiai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/10/R-3337127-1326364207-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19680,6 +19876,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kornelija-kalinauskaite-halina-znaidzilauskaite-svajonele/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/11/R-3643636-1338628072-7886-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19699,6 +19896,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lietuvos-tsr-akluju-draugijos-puciamuju-instrumentu-orkestras-lietuvos-tsr-akluju-draugijos-puciamuju-instrumentu-orkestras/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/01/R-3174234-1325149090-300x296.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19718,6 +19916,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lukosiukas-pelene/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-4871976-1421262110-2528.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19737,6 +19936,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/jazz/free-jazz/ganelin-chekasin-tarasov-semplice/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-1952309-1254656090-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19756,6 +19956,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/a-milnas-pukuotuko-pasaulis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/02/R-2422559-1321950012-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19775,6 +19976,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ratilio-ratilio/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/03/R-2521449-1294578264-300x285.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19794,6 +19996,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-folk-music-of-the-lithuanian-ssr-lietuvos-tsr-liaudies-muzika-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/03/R-5079774-1695722735-8057-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19813,6 +20016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/v-gubariovas-v-telksnys-didysis-burtininkas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/R-4007213-1352206274-3808-300x307.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19832,6 +20036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedrius-kuprevicius-%e2%80%8e-ugnies-medziokle-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/R-2521250-1464418530-1403-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19851,6 +20056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/hiperbole-%e2%80%8e-hiperbole-82/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/R-2021384-1370845497-5307-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19870,6 +20076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/oktava-mindaugas-tamosiunas-%e2%80%8e-mindaugo-tamosiuno-kuriniai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/R-2539751-1688917927-9276-300x297.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19889,6 +20096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-gintarine-pora-75/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/04/R-3053262-1454433521-1632-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19908,6 +20116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/anatolijus-senderovas-kameriniai-kuriniai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/05/R-4272056-1360423397-1620-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19927,6 +20136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/justinas-marcinkevicius-laimonas-noreika-siena-poemos-fragmentai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/05/R-5704405-1400438203-6127-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19946,6 +20156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/joseph-haydn-franz-schubert-vilnius-state-quartet-styginiu-kvartetas-op-54-nr-2-styginiu-kvartetas-op-125-nr-1/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/05/R-3648902-1338822174-1726-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19965,6 +20176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/erzvilko-bandoniju-ansamblis-visi-folklorinis-ansamblis-%e2%80%8e-zemaiciu-sokiai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-3636727-1338397668-9428-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -19984,6 +20196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/antanas-jonynas-skaito-antanas-jonynas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-3724985-1678355576-8468-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20003,6 +20216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/juozo-tiskaus-vadovaujamas-ansamblis-juozo-tiskaus-vadovaujamas-ansamblis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-5666302-1399375943-4788-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20022,6 +20236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/sutartine-prano-tamosaicio-harmonizuotos-lietuviu-liaudies-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-4282926-1360839610-3366-300x307.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20041,6 +20256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/maironis-maironis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-5366763-1562835750-3849-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20060,6 +20276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/respublikiniu-mokytoju-namu-azuoliuko-vyru-choras-vytautas-miskinis-%e2%80%8e-is-tu-kloniu-is-tu-giriu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-5153255-1554560668-5638-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20079,6 +20296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/%d0%ba%d0%be%d0%bd%d1%81%d1%82%d0%b0%d0%bd%d1%82%d0%b8%d0%bd-%d0%bf%d0%b5%d1%82%d1%80%d0%be%d1%81%d1%8f%d0%bd-%d1%82%d0%b0%d1%82%d0%b5%d0%b2%d0%b8%d0%ba-%d0%be%d0%b3%d0%b0%d0%bd%d0%b5%d1%81%d1%8f/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-4798698-1682783086-7041-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20098,6 +20316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/laimonas-noreika-adomas-mickevicius-skaito-laimonas-noreika-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/06/R-1623053-1678358657-3392-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20117,6 +20336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/rock-en/folk-rock-en/vytauto-kernagio-vadovaujamas-ansamblis-eik-savo-keliu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/R-16038757-1602342684-2034-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20136,6 +20356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/vairas-vairas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/R-2422553-1350205077-9165-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20155,6 +20376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/pop/pop-synth-pop/vairas-vairas-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/R-1991923-1350241674-9551-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20174,6 +20396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/viktoras-malinauskas-%e2%80%8e-viaceslavo-ganelino-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/07/R-3043079-1694601064-1729-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20193,6 +20416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ona-valiukeviciute-mano-teviskei/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/08/R-5610496-1397927048-3015-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20212,6 +20436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/classical/opera/kipras-petrauskas-kipras-petrauskas-10/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/08/R-3060277-1689265336-3549-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20231,6 +20456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/kostas-kubilinskas-molio-motiejukas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-19706215-1628254643-1064-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20250,6 +20476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/v-pietaris-lapes-ir-vilko-draugyste/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-9701967-1485855325-4718-300x286.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20269,6 +20496,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/dvi-mamytes-ir-dvi-dukrytes-baltijos-vejelis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-19490947-1626274495-4269-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20288,6 +20516,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algerd-brazis-kur-banguoja-nemunelis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-5701928-1400345005-1541-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20307,6 +20536,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lietuviu-liaudies-pasakos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-2422569-1283215483-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20326,6 +20556,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/eugenijus-svarcas-raudonkepuraite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-5280519-1413106629-7831-300x309.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20345,6 +20576,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lietuviu-liaudies-pasakos-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-2422575-1283215443-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20364,6 +20596,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kopu-balsai-kopu-balsai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-1688680-1351451705-5204-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20383,6 +20616,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ltsr-valstybinis-puciamuju-instrumentu-orkestras-trimitas-estradinis-koncertas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-3035156-1349888401-6477-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20402,6 +20636,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedre-kaukaite-lithuanian-chamber-orchestra-conducted-by-s-sondeckis-musica-humana-%e2%80%8e-giedre-kaukaite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/10/R-4397507-1363894148-8276-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20421,6 +20656,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/birute-almonaityte-%e2%80%8e-dainuoja-birute-almonaityte/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/10/R-3640125-1338467601-2312-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20440,6 +20676,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/a-raudonikis-lietuvos-televizijos-ir-radijo-moteru-vokalinis-oktetas-a-raudonikio-estradines-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/10/R-3057499-1454743067-5374-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20459,6 +20696,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/berniuku-ir-jaunuoliu-choras-azuoliukas-kaledu-giesmes/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/12/R-2848389-1427273979-4137-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20478,6 +20716,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/nerija-nerija/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/12/R-4990043-1405954544-7876-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20497,6 +20736,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/estradines-melodijos-vokalinis-instrumentinis-ansamblis-estradines-melodijos-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/01/R-3033033-1347900683-3002-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20516,6 +20756,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vygandas-telksnys-vygando-telksnio-estradines-dainos-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/01/R-2917128-1367855195-8821-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20535,6 +20776,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/estradines-melodijos-estradines-melodijos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/01/R-3239940-1321889905-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20554,6 +20796,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/virgis-stakenas-%e2%80%8e-vakaras-balades/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/02/R-2523074-1475825253-8033-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20573,6 +20816,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/mikalojus-novikas-dainuokim-po-du/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-1755288-1360009877-5796-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20592,6 +20836,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/a-lindgren-mazylis-ir-karlsonas-kuris-gyvena-ant-stogo/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/09/R-9465880-1481055051-6005-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20611,6 +20856,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nijole-tallat-kelpsaite-%e2%80%8e-nijole-tallat-kelpsaite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-3149584-1365799825-2141-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20630,6 +20876,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/%d1%82%d1%80%d0%b8%d0%be-%d1%81%d0%be%d0%b2%d1%80%d0%b5%d0%bc%d0%b5%d0%bd%d0%bd%d0%be%d0%b9-%d0%b4%d0%b6%d0%b0%d0%b7%d0%be%d0%b2%d0%be%d0%b9-%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b8siuolaikines-dziazo-mu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-4074362-1354375368-3378-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20649,6 +20896,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-aukstaitija-valsai-polkos-marsai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-3656973-1347916466-6272-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20668,6 +20916,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/konradas-kaveckas-susitikt-tave-noreciau-velei-konrado-kavecko-kuriniai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-30111878-1710579519-8840-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20687,6 +20936,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nijole-sciukaite-dainuoja-nijole-sciukaite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-5367374-1605201970-5463-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20706,6 +20956,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lietuvos-televizijos-ir-radijo-vyru-vokalinis-oktetas-lietuvos-televizijos-ir-radijo-vyru-vokalinis-oktetas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-3986660-1351714080-7369-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20725,6 +20976,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-festivalis-vilniaus-bokstai-74/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-3041627-1352028737-6092-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20744,6 +20996,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/rimvydas-racevicius-%e2%80%8e-estradiniai-kuriniai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-3238801-1325410103-300x295.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20763,6 +21016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/luokes-etnografinis-ansamblis-patalkiu-vakarone/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-9461127-1480972559-9906-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20782,6 +21036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ziuru-kaimo-etnografinis-ansamblis-ziuru-kaimo-etnografinis-ansamblis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-3241115-1321950281-1.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20801,6 +21056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nele-paltiniene-ir-eugenijus-ivanauskas-dainuoja-nele-paltiniene-ir-eugenijus-ivanauskas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-28223650-1694356315-1729-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20820,6 +21076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algimantas-raudonikis-nijole-sciukaite-skinsiu-raudona-roze/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-5234909-1388841999-7106-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20839,6 +21096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vilniaus-aidai-vilniaus-aidai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-19036864-1622994160-4913-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20858,6 +21116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jurgis-gaizauskas-sokiai-ir-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-13864589-1562853388-4016-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20877,6 +21136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/juozas-baltusis-%e2%80%8e-kurybinis-vakaras/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-4033207-1353429869-4979-300x308.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20896,6 +21156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/armonika-lietuvos-televizijos-ir-radijo-ansamblis-armonika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-5617339-1398097569-9808.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20915,6 +21176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/hardrock/plackartas-nueitas-kelias/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-1993341-1317633871-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20934,6 +21196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-vilniaus-bokstai-76/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-3039374-1501061710-7605-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20953,6 +21216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-festivalis-vilniaus-bokstai-71/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/04/R-2690681-1368207796-7572-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20972,6 +21236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/cd-golden-parazyth-%e2%80%8e-all-the-truth-about-blue-monkeys/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/05/R-2210449-1293800966-300x270.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -20991,6 +21256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/viktoras-kuprevicius-ir-giedrius-kuprevicius-kauno-varpu-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/05/R-3564747-1335478336-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21010,6 +21276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/estradines-melodijos-estradines-melodijos-10/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/07/R-3122919-1325073063-300x297.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21029,6 +21296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ansamblis-armonika-kas-tevynei-nusilenks/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/07/R-4101460-1427274060-1963-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21048,6 +21316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vilija-grigonyte-egidijus-sipavicius-vilija-grigonyte-egidijus-sipavicius/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/07/R-1993344-1682867157-7963-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21067,6 +21336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-kernagis-ir-kabaretas-tarp-girnu-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-1763440-1293458633-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21086,6 +21356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nerija-%e2%80%8e-dainu-nupinsim-pyne-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2023/08/R-3051299-1350848093-5276-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21105,6 +21376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nerija-ir-maziems-ir-dideliems-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2024/12/R-4990216-1397725606-4714-300x285.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21124,6 +21396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-kuriniai-fortepijonui-1907-1909/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-3814622-1345482261-2502-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21143,6 +21416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-kuriniai-fortepijonui-1904-1906/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-3814036-1345456534-2863-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21162,6 +21436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/beatrice-grinceviciute-romualdas-gudas-irena-leonaviciute-a-rekasius-%e2%80%8e-abc-daineles-ir-eilerasciai-vaikams/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-4077248-1456309776-4307-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21181,6 +21456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/nerija-%e2%80%8e-uztraukim-vyrai-daina-2lp/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-4951767-1583931429-9160-300x313.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21200,6 +21476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/mikas-vaitkevicius-m-vaitkeviciaus-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-9465747-1680193536-8941-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21219,6 +21496,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/benjaminas-gorbulskis-liepaites-azuoliukas-zeme-gimta/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-3878875-1347883997-7674-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21238,6 +21516,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/mikas-vaitkevicius-miko-vaitkeviciaus-estradines-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-5050964-1468085637-6546-300x307.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21257,6 +21536,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nijole-tallat-kelpsaite-nijole-tallat-kelpsaite/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-34210384-1749401428-2782-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21276,6 +21556,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-kvartetas-do-minor-kuriniai-vargonams/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/09/R-5059068-1383402118-1302-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21295,6 +21576,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/v-ganelinas-velnio-nuotaka-2lp-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/05/R-2485556-1295819958-300x298.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21314,6 +21596,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/jazz/contemporary-jazz/%d0%b2%d0%bb%d0%b0%d0%b4%d0%b8%d0%bc%d0%b8%d1%80-%d1%87%d0%b5%d0%ba%d0%b0%d1%81%d0%b8%d0%bdv-cekasinas-%e2%80%8e-prisiminimai%d0%b2%d0%be%d1%81%d0%bf%d0%be%d0%bc%d0%b8%d0%bd%d0%b0%d0%bd/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-1614497-1235475594-300x293.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21333,6 +21616,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-liaudies-dainos-chorams-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3575432-1336144722-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21352,6 +21636,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/osvaldas-balakauskas-%e2%80%8e-osvaldo-balakausko-kuriniai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-6115710-1466674852-1048-300x305.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21371,6 +21656,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/bronius-kutavicius-%e2%80%8e-kamerine-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-4536498-1370116305-2988-300x309.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21390,6 +21676,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-jurgutis-donelaitis-oratorija-sonata-obojui-ir-fortepijonui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-5307645-1679663331-3140-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21409,6 +21696,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/senosios-muzikos-ansamblis-senosios-muzikos-ansamblis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-4782426-1375436581-2418-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21428,6 +21716,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-tamulionis-algirdas-martinaitis-mindaugas-urbaitis-septynios-meiles-elegijos-gyvojo-vandens-klavyras-styginis-kvartetas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3600301-1336902427-6105-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21447,6 +21736,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/osvaldas-balakauskas-antroji-simfonija-orgija-katarsis-koncertas-obojui-klavesinui-ir-styginiams/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-14581181-1577557557-9897-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21466,6 +21756,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/o-balakauskas-a-rekasius-j-domarkas-%e2%80%8e-simfonija-diafonija-kapricio/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-4373833-1363251473-4235-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21485,6 +21776,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/antanas-rekasius-juozas-domarkas-latvijos-radijo-simfoninis-orkestras-ii-siuita-is-baleto-gestantis-kryzius-iv-simfonija-koncertas-fleitai-ir-kameriniam-orkestrui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3806126-1634912075-5386-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21504,6 +21796,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/liuda-ir-kestutis-grybauskai-%e2%80%8e-lietuviu-tarybiniu-kompozitoriu-kuriniai-fortepijoniam-ansambliui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3826001-1345983347-4138-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21523,6 +21816,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/bernardas-vasiliauskas-gediminas-kviklys-lietuvos-vargonai-vilniaus-universitetas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-26887070-1682500311-2354-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21542,6 +21836,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-vaznelis-%e2%80%8e-dainu-ir-ariju-recitalis/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-9597656-1487766727-3568-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21561,6 +21856,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ausra-stasiunaite-kamerinis-ansamblis-vadovas-i-kucinskas-g-f-telemann-l-n-clerambault-ach-herr-strafe-mich-nicht-orfejas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3652443-1338980081-4534-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21580,6 +21876,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/raimondas-katilius-%e2%80%8e-%d1%81%d0%be%d0%bd%d0%b0%d1%82%d0%b0-%e2%84%96-6-%d0%b4%d0%bb%d1%8f-%d1%81%d0%ba%d1%80%d0%b8%d0%bf%d0%ba%d0%b8-%d1%81%d0%be%d0%bb%d0%be-%d0%b8%d0%b7-%d0%b8/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3774350-1343906655-9885-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21599,6 +21896,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/r-katilius-l-lobkova-lietuviu-tarybiniu-kompozitoriu-kuriniai-smuikui-ir-fortepijonui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3742193-1342542190-1891-300x303.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21618,6 +21916,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algis-grigas-%e2%80%8e-algis-grigas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/10/R-3681581-1408087314-7866-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21637,6 +21936,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/alvydas-jegelevicius-%e2%80%8e-prie-vilneles/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/11/R-3241576-1325071155-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21656,6 +21956,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/%d0%b2-%d1%87%d0%b5%d0%ba%d0%b0%d1%81%d0%b8%d0%bdvladimir-chekasin-%e2%80%8e-nomen-nescio%d0%bd%d0%b5%d0%ba%d0%be%d0%b5-%d0%bb%d0%b8%d1%86%d0%be/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/11/R-5176870-1386768027-3652-300x307.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21675,6 +21976,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/egle-perkumaite-%e2%80%8e-piano/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/11/R-3952785-1350490009-7842-300x306.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21694,6 +21996,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/birute-vainiunaite-v-laurusas-b-kutavicius-f-bajoras-o-balakauskas-%e2%80%8e-kuriniai-fortepijonui/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/11/R-4678530-1371984525-7923-300x286.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21713,6 +22016,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vilniaus-valstybinio-v-kapsuko-universiteto-folklorinis-ansamblis-lietuva-dainu-krastas-2/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/12/R-26593346-1680183123-7517-1-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21732,6 +22036,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lietuviu-liaudies-pasakos-3/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-1989724-1257080563.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21751,6 +22056,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kauno-elektros-gamyklos-vokalinis-instrumentinis-ansamblis-a-navako-vadovaujamas-ansamblis-vokalines-ir-instrumentines-jaunimo-grupes/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-4460859-1631447584-6459-300x306.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21770,6 +22076,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/jazz/free-jazz/vladimir-tarasov-atto-iv/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-506976-1683307450-1096-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21789,6 +22096,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/l-s-t-korp-neo-lithuania-orkestras-%e2%80%8e-tik-tau-vienai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-3174969-1319127890-300x309.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21808,6 +22116,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/grazina-apanaviciute-operu-arijos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-4496087-1367157583-3505-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21827,6 +22136,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/birute-almonaityte-birute-almonaityte/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-4801971-1375978765-3716-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21846,6 +22156,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/stanislovas-rubinovas-dainuoja-stanislovas-rubinovas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/01/R-3727080-1341944216-6722-1-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21865,6 +22176,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-is-vilniaus-bokstu-74/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/03/R-1774488-1317633668-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21884,6 +22196,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lietuvos-radijo-ir-televizijos-moteru-oktetas-lietuvos-radijo-ir-televizijos-moteru-oktetas-10/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/05/R-3130946-1325759421-300x302.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21903,6 +22216,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/edmundas-kuodis-ir-jonas-girijotas-edmundas-kuodis-ir-jonas-girijotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/05/R-3167836-1318935144-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21922,6 +22236,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gracijus-pauga-kaip-muzika-lietus-gracijaus-paugos-estradines-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-36340363-1769608400-6561-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21941,6 +22256,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/aurarey-recipe-for-disaster-spalvotas/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/1714730906-48074-300x300.png",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21960,6 +22276,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-tomas-vaisieta-%e2%80%8e-rex/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-9600552-1483459098-4666-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21979,6 +22296,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/juozas-marcinkus-%e2%80%8e-dainuoja-juozas-marcinkus-10/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-3708779-1341235484-5485-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -21998,6 +22316,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-babravicius-%e2%80%8e-tau-jaunyste-7/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-3472122-1331721207-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22017,6 +22336,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-lietuviska-estrada/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-7430505-1441373113-6897-300x304.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22036,6 +22356,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/maironis-kauno-valstybinis-choras-kur-bega-sesupe-chorai/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-4101530-1364926429-8723-300x308.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22055,6 +22376,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/trimitas-%d1%82%d1%80%d0%b8%d0%bc%d0%b8%d1%82%d0%b0%d1%81/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-3895938-1348498734-5377-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22074,6 +22396,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kauno-valstybinis-choras-kauno-valstybinis-choras/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/06/R-5773084-1402336373-6099-300x313.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22093,6 +22416,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/liaudies-muzikos-teatro-trupe-%e2%80%8e-baudziavos-laiku-pasakojimai-dainos/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/07/R-11545204-1518252131-1857-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22112,6 +22436,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kipras-petrauskas-kipras-petrauskas-3x10/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/09/R-3670695-1341398764-6580-300x300.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22131,6 +22456,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ltsr-valstybinis-puciamuju-instrumentu-orkestras-trimitas-gedulinga-muzika/",
     "image": "https://vinylomania.lt/wp-content/uploads/2026/10/R-3655392-1621698957-4275-300x299.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -22150,6 +22476,7 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vytautas-kernagis-ir-kabaretas-tarp-girnu/",
     "image": "https://vinylomania.lt/wp-content/uploads/2025/03/R-1763440-1293458633-300x301.jpg",
+    "stock_stale": true,
     "first_seen": "2026-12-14T17:30:58.928414+00:00"
   },
   {
@@ -378242,27 +378569,6 @@
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=bronius-kutavicius-oratorios",
-    "artist": "BRONIUS KUTAVIČIUS",
-    "album": "ORATORIOS",
-    "price": "30.00 €",
-    "price_value": 30.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=bronius-kutavicius-oratorios",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/09/LPNMIC-03.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
     "id": "Vinilo namai:https://vinilonamai.lt/?product=jamie-cullum-the-pianoman-at-christmas",
     "artist": "JAMIE CULLUM",
     "album": "THE PIANOMAN AT CHRISTMAS",
@@ -381098,27 +381404,6 @@
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=leopoldas-digrys-vargonai-ir-orkestras-tradicinis-naujuju-metu-koncertas-paveikslu-galerijoje",
-    "artist": "LEOPOLDAS DIGRYS ( VARGONAI ) IR ORKESTRAS",
-    "album": "TRADICINIS NAUJŲJŲ METŲ KONCERTAS PAVEIKSLŲ GALERIJOJE",
-    "price": "10.00 €",
-    "price_value": 10.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=leopoldas-digrys-vargonai-ir-orkestras-tradicinis-naujuju-metu-koncertas-paveikslu-galerijoje",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2022/10/3236C9AA-36A2-451D-855E-ED1FAF98C237.jpeg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
     "id": "Vinilo namai:https://vinilonamai.lt/?product=vana-stoikovica-a-b-c-vanja-stoikovic",
     "artist": "VANA STOIKOVICA & A B C",
     "album": "VANJA STOIKOVIC",
@@ -381137,48 +381422,6 @@
     "source": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product=vana-stoikovica-a-b-c-vanja-stoikovic",
     "image": "https://vinilonamai.lt/wp-content/uploads/2022/10/572DA292-39D1-481F-9DDA-296AEE2CE1BD.jpeg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-gintarine-pora-75",
-    "artist": "VILNIAUS PLOKŠTELIŲ ĮRAŠŲ STUDIJOS PRAMOGINĖS MUZIKOS ORKESTRAS",
-    "album": "GINTARINĖ PORA 75",
-    "price": "8.00 €",
-    "price_value": 8.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-gintarine-pora-75",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2022/11/F976D028-D3D1-4A02-A93C-43998872CF89.jpeg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=vincas-kudirka-juozas-naujalis-tautiska-giesme-lietuva-brangi",
-    "artist": "VINCAS KUDIRKA & JUOZAS NAUJALIS",
-    "album": "TAUTIŠKA GIESMĖ & LIETUVA BRANGI",
-    "price": "5.00 €",
-    "price_value": 5.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=vincas-kudirka-juozas-naujalis-tautiska-giesme-lietuva-brangi",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2022/11/544BD244-3809-4FD9-B84A-713A2012580E.jpeg",
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
@@ -385676,27 +385919,6 @@
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=nele-paltiniene-ir-eugenijus-ivanauskas-nele-paltiniene-ir-eugenijus-ivanauskas-kopija",
-    "artist": "NELĖ PALTINIENĖ IR EUGENIJUS IVANAUSKAS",
-    "album": "DAINUOJA NELĖ PALTINIENĖ IR EUGENIJUS IVANAUSKAS",
-    "price": "5.00 €",
-    "price_value": 5.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=nele-paltiniene-ir-eugenijus-ivanauskas-nele-paltiniene-ir-eugenijus-ivanauskas-kopija",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2021/07/LPLT324.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
     "id": "Vinilo namai:https://vinilonamai.lt/?product=edward-power-biggs-bach",
     "artist": "EDWARD POWER BIGGS",
     "album": "BACH",
@@ -385757,48 +385979,6 @@
     "source": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product=paul-mauriat-gone-is-love",
     "image": "https://vinilonamai.lt/wp-content/uploads/2023/10/LPPA-149.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=bronius-jonusas-leiskit-i-tevyne-dainosmarsai",
-    "artist": "BRONIUS JONUŠAS",
-    "album": "LEISKIT Į TĖVYNĘ ( DAINOS,MARŠAI )",
-    "price": "8.00 €",
-    "price_value": 8.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=bronius-jonusas-leiskit-i-tevyne-dainosmarsai",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2023/10/LPLTA-25.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=trimitas-vytis-zygis-i-vilniu",
-    "artist": "TRIMITAS , VYTIS",
-    "album": "ŽYGIS Į VILNIŲ",
-    "price": "7.00 €",
-    "price_value": 7.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=trimitas-vytis-zygis-i-vilniu",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2023/10/LPLTA-26.jpg",
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
@@ -386660,48 +386840,6 @@
     "source": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product=elton-john-the-very-best-of-elton-john",
     "image": "https://vinilonamai.lt/wp-content/uploads/2024/10/LPNER13.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=nerija-dainu-nupinsim-pyne-8",
-    "artist": "NERIJA",
-    "album": "DAINŲ NUPINSIM PYNĘ…",
-    "price": "9.00 €",
-    "price_value": 9.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=nerija-dainu-nupinsim-pyne-8",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2022/10/098F81EF-1D31-4719-A554-C7D69A5E6F0F.jpeg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=kvieciame-i-pajuri-ir-gargzdus-estradines-dainos-2",
-    "artist": "KVIEČIAME Į PAJŪRĮ IR GARGŽDUS",
-    "album": "ESTRADINĖS DAINOS",
-    "price": "9.00 €",
-    "price_value": 9.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=kvieciame-i-pajuri-ir-gargzdus-estradines-dainos-2",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2021/07/LPLT325.jpg",
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
@@ -388028,27 +388166,6 @@
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=varpas-varpas",
-    "artist": "VARPAS",
-    "album": "VARPAS",
-    "price": "7.00 €",
-    "price_value": 7.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=varpas-varpas",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2021/03/LPLT204-1.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
     "id": "Vinilo namai:https://vinilonamai.lt/?product=raimonds-pauls-serloks-holms",
     "artist": "RAIMONDS PAULS",
     "album": "ŠERLOKS HOLMS",
@@ -388088,27 +388205,6 @@
     "source": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product=akvarium-akvarium",
     "image": "https://vinilonamai.lt/wp-content/uploads/2025/03/LPEU-06.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=various-kvieciame-i-pajuri-ir-gargzdus",
-    "artist": "VARIOUS",
-    "album": "KVIEČIAME Į PAJŪRĮ IR GARGŽDUS",
-    "price": "4.00 €",
-    "price_value": 4.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=various-kvieciame-i-pajuri-ir-gargzdus",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/03/LPEU-07.jpg",
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
@@ -388991,174 +389087,6 @@
     "source": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product=eartha-kitt-cest-si-bon-and-her-greatest-hits",
     "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPPA-218.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=ganelin-tarasov-opus-a2",
-    "artist": "GANELIN / TARASOV",
-    "album": "OPUS A2",
-    "price": "17.00 €",
-    "price_value": 17.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=ganelin-tarasov-opus-a2",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPPA-219.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=vladimir-tarasov-atto",
-    "artist": "VLADIMIR TARASOV",
-    "album": "ATTO",
-    "price": "12.00 €",
-    "price_value": 12.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=vladimir-tarasov-atto",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-81.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=ganelin-cekasin-tarasov-pai-segue",
-    "artist": "GANELIN ČEKASIN TARASOV",
-    "album": "PAI SEGUE",
-    "price": "17.00 €",
-    "price_value": 17.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=ganelin-cekasin-tarasov-pai-segue",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-82.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=vladimir-tarasov-atto-iii",
-    "artist": "VLADIMIR TARASOV",
-    "album": "ATTO III ” DRUMTHEATRE”",
-    "price": "19.00 €",
-    "price_value": 19.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=vladimir-tarasov-atto-iii",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-83.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=trio-vjaceslava-ganelina-ancora-da-capo",
-    "artist": "TRIO VJAČESLAVA GANELINA",
-    "album": "ANCORA DA CAPO",
-    "price": "19.00 €",
-    "price_value": 19.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=trio-vjaceslava-ganelina-ancora-da-capo",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-84.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=ganelin-chekasin-tarasov-semplice",
-    "artist": "GANELIN CHEKASIN TARASOV",
-    "album": "SEMPLICE",
-    "price": "17.00 €",
-    "price_value": 17.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=ganelin-chekasin-tarasov-semplice",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-85.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=vladimir-tarasov-atto-ii",
-    "artist": "VLADIMIR TARASOV",
-    "album": "ATTO II",
-    "price": "25.00 €",
-    "price_value": 25.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=vladimir-tarasov-atto-ii",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-86.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=v-ganelinas-v-cekasinas-v-tarasovas-con-anima",
-    "artist": "V.GANELINAS V.ČEKASINAS V.TARASOVAS",
-    "album": "CON ANIMA",
-    "price": "17.00 €",
-    "price_value": 17.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=v-ganelinas-v-cekasinas-v-tarasovas-con-anima",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-87.jpg",
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
@@ -390674,27 +390602,6 @@
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
-    "id": "Vinilo namai:https://vinilonamai.lt/?product=nerija-nerija",
-    "artist": "NERIJA",
-    "album": "NERIJA",
-    "price": "4.00 €",
-    "price_value": 4.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "release_country": "",
-    "catalog_number": "",
-    "stock": 1,
-    "source": "Vinilo namai",
-    "url": "https://vinilonamai.lt/?product=nerija-nerija",
-    "image": "https://vinilonamai.lt/wp-content/uploads/2026/01/LPPAV-11.jpg",
-    "first_seen": "2026-12-12T22:30:54.598223+00:00"
-  },
-  {
     "id": "Vinilo namai:https://vinilonamai.lt/?product=tangerine-dream-sorcerer",
     "artist": "TANGERINE DREAM",
     "album": "SORCERER",
@@ -391427,6 +391334,426 @@
     "source": "Vinilo namai",
     "url": "https://vinilonamai.lt/?product=abba-the-album",
     "image": "https://vinilonamai.lt/wp-content/uploads/2022/11/LPP2681.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=bronius-kutavicius-oratorios",
+    "artist": "BRONIUS KUTAVIČIUS",
+    "album": "ORATORIOS",
+    "price": "30.00 €",
+    "price_value": 30.0,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=bronius-kutavicius-oratorios",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/09/LPNMIC-03.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=leopoldas-digrys-vargonai-ir-orkestras-tradicinis-naujuju-metu-koncertas-paveikslu-galerijoje",
+    "artist": "LEOPOLDAS DIGRYS ( VARGONAI ) IR ORKESTRAS",
+    "album": "TRADICINIS NAUJŲJŲ METŲ KONCERTAS PAVEIKSLŲ GALERIJOJE",
+    "price": "10.00 €",
+    "price_value": 10.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=leopoldas-digrys-vargonai-ir-orkestras-tradicinis-naujuju-metu-koncertas-paveikslu-galerijoje",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2022/10/3236C9AA-36A2-451D-855E-ED1FAF98C237.jpeg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-gintarine-pora-75",
+    "artist": "VILNIAUS PLOKŠTELIŲ ĮRAŠŲ STUDIJOS PRAMOGINĖS MUZIKOS ORKESTRAS",
+    "album": "GINTARINĖ PORA 75",
+    "price": "8.00 €",
+    "price_value": 8.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=vilniaus-ploksteliu-irasu-studijos-pramogines-muzikos-orkestras-gintarine-pora-75",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2022/11/F976D028-D3D1-4A02-A93C-43998872CF89.jpeg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=vincas-kudirka-juozas-naujalis-tautiska-giesme-lietuva-brangi",
+    "artist": "VINCAS KUDIRKA & JUOZAS NAUJALIS",
+    "album": "TAUTIŠKA GIESMĖ & LIETUVA BRANGI",
+    "price": "5.00 €",
+    "price_value": 5.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=vincas-kudirka-juozas-naujalis-tautiska-giesme-lietuva-brangi",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2022/11/544BD244-3809-4FD9-B84A-713A2012580E.jpeg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=nele-paltiniene-ir-eugenijus-ivanauskas-nele-paltiniene-ir-eugenijus-ivanauskas-kopija",
+    "artist": "NELĖ PALTINIENĖ IR EUGENIJUS IVANAUSKAS",
+    "album": "DAINUOJA NELĖ PALTINIENĖ IR EUGENIJUS IVANAUSKAS",
+    "price": "5.00 €",
+    "price_value": 5.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=nele-paltiniene-ir-eugenijus-ivanauskas-nele-paltiniene-ir-eugenijus-ivanauskas-kopija",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2021/07/LPLT324.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=bronius-jonusas-leiskit-i-tevyne-dainosmarsai",
+    "artist": "BRONIUS JONUŠAS",
+    "album": "LEISKIT Į TĖVYNĘ ( DAINOS,MARŠAI )",
+    "price": "8.00 €",
+    "price_value": 8.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=bronius-jonusas-leiskit-i-tevyne-dainosmarsai",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2023/10/LPLTA-25.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=trimitas-vytis-zygis-i-vilniu",
+    "artist": "TRIMITAS , VYTIS",
+    "album": "ŽYGIS Į VILNIŲ",
+    "price": "7.00 €",
+    "price_value": 7.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=trimitas-vytis-zygis-i-vilniu",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2023/10/LPLTA-26.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=nerija-dainu-nupinsim-pyne-8",
+    "artist": "NERIJA",
+    "album": "DAINŲ NUPINSIM PYNĘ…",
+    "price": "9.00 €",
+    "price_value": 9.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=nerija-dainu-nupinsim-pyne-8",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2022/10/098F81EF-1D31-4719-A554-C7D69A5E6F0F.jpeg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=kvieciame-i-pajuri-ir-gargzdus-estradines-dainos-2",
+    "artist": "KVIEČIAME Į PAJŪRĮ IR GARGŽDUS",
+    "album": "ESTRADINĖS DAINOS",
+    "price": "9.00 €",
+    "price_value": 9.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=kvieciame-i-pajuri-ir-gargzdus-estradines-dainos-2",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2021/07/LPLT325.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=varpas-varpas",
+    "artist": "VARPAS",
+    "album": "VARPAS",
+    "price": "7.00 €",
+    "price_value": 7.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=varpas-varpas",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2021/03/LPLT204-1.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=various-kvieciame-i-pajuri-ir-gargzdus",
+    "artist": "VARIOUS",
+    "album": "KVIEČIAME Į PAJŪRĮ IR GARGŽDUS",
+    "price": "4.00 €",
+    "price_value": 4.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=various-kvieciame-i-pajuri-ir-gargzdus",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/03/LPEU-07.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=ganelin-tarasov-opus-a2",
+    "artist": "GANELIN / TARASOV",
+    "album": "OPUS A2",
+    "price": "17.00 €",
+    "price_value": 17.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=ganelin-tarasov-opus-a2",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPPA-219.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=vladimir-tarasov-atto",
+    "artist": "VLADIMIR TARASOV",
+    "album": "ATTO",
+    "price": "12.00 €",
+    "price_value": 12.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=vladimir-tarasov-atto",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-81.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=ganelin-cekasin-tarasov-pai-segue",
+    "artist": "GANELIN ČEKASIN TARASOV",
+    "album": "PAI SEGUE",
+    "price": "17.00 €",
+    "price_value": 17.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=ganelin-cekasin-tarasov-pai-segue",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-82.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=vladimir-tarasov-atto-iii",
+    "artist": "VLADIMIR TARASOV",
+    "album": "ATTO III ” DRUMTHEATRE”",
+    "price": "19.00 €",
+    "price_value": 19.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=vladimir-tarasov-atto-iii",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-83.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=trio-vjaceslava-ganelina-ancora-da-capo",
+    "artist": "TRIO VJAČESLAVA GANELINA",
+    "album": "ANCORA DA CAPO",
+    "price": "19.00 €",
+    "price_value": 19.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=trio-vjaceslava-ganelina-ancora-da-capo",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-84.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=ganelin-chekasin-tarasov-semplice",
+    "artist": "GANELIN CHEKASIN TARASOV",
+    "album": "SEMPLICE",
+    "price": "17.00 €",
+    "price_value": 17.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=ganelin-chekasin-tarasov-semplice",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-85.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=vladimir-tarasov-atto-ii",
+    "artist": "VLADIMIR TARASOV",
+    "album": "ATTO II",
+    "price": "25.00 €",
+    "price_value": 25.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=vladimir-tarasov-atto-ii",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-86.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=v-ganelinas-v-cekasinas-v-tarasovas-con-anima",
+    "artist": "V.GANELINAS V.ČEKASINAS V.TARASOVAS",
+    "album": "CON ANIMA",
+    "price": "17.00 €",
+    "price_value": 17.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=v-ganelinas-v-cekasinas-v-tarasovas-con-anima",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2025/08/LPJA-87.jpg",
+    "first_seen": "2026-12-12T22:30:54.598223+00:00"
+  },
+  {
+    "id": "Vinilo namai:https://vinilonamai.lt/?product=nerija-nerija",
+    "artist": "NERIJA",
+    "album": "NERIJA",
+    "price": "4.00 €",
+    "price_value": 4.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "release_country": "",
+    "catalog_number": "",
+    "stock": 1,
+    "source": "Vinilo namai",
+    "url": "https://vinilonamai.lt/?product=nerija-nerija",
+    "image": "https://vinilonamai.lt/wp-content/uploads/2026/01/LPPAV-11.jpg",
     "first_seen": "2026-12-12T22:30:54.598223+00:00"
   },
   {
@@ -436619,7 +436946,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/alina-orlova-laukinis-suo-dingo-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Alina-suo.png",
-    "stock": 285,
+    "stock": 284,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -438766,7 +439093,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/baltic-balkan-drumbacele-ep/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Baltic-Balkan-Drumbacele.jpg",
-    "stock": 3,
+    "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -439526,7 +439853,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/roko-opera-jurate-ir-kastytis-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Jurate-ir-Kastytis.jpg",
-    "stock": 107,
+    "stock": 106,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
@@ -440362,7 +440689,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
-    "stock": 24,
+    "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00"
   },
   {
