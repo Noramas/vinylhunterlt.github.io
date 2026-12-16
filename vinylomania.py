@@ -92,7 +92,7 @@ def check_vinylomania(source, page_limit=None):
                     raise RuntimeError("Invalid price")
                 product_url = urljoin(url, unescape(link.group(1)))
                 stock = read_stock(card)
-                if stock is None and "product_cat-lietuviu" in flags and urlsplit(product_url).hostname == "vinylomania.lt" and robots.can_fetch(AGENT, product_url):
+                if source.get("check_stock", True) and stock is None and "product_cat-lietuviu" in flags and urlsplit(product_url).hostname == "vinylomania.lt" and robots.can_fetch(AGENT, product_url):
                     time.sleep(delay)
                     try:
                         stock = read_stock(fetch(product_url))
