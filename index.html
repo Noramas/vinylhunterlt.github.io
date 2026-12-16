@@ -343,6 +343,7 @@ if(max!=="" && !(price(r)<=Number(max)))return false;
 return !q || (r.searchKey ??= normalizeSearch((r.artist||"")+" "+(r.album||""))).includes(q);
 });
 
+const offerTotal=items.length;
 if(!favoritesOnly){
 const eligible=new Map();
 for(const r of records){
@@ -365,7 +366,7 @@ return String(b.first_seen||"")
 });
 
 document.getElementById("count").textContent=
-t("Rasta plokštelių: ")+items.length;
+favoritesOnly?t("Rasta plokštelių: ")+items.length:(lang==="en"?"Albums found: ":"Rasta albumų: ")+items.length+" | "+(lang==="en"?"Offers: ":"Pasiūlymų: ")+offerTotal;
 
 filteredItems=items;
 shown=0;
