@@ -24,6 +24,8 @@ def fetch(url):
 def check_artists(source):
     records = {}
     for seller, artist, start in SHOPS:
+        if source.get("artist_shop") and start != source["artist_shop"]:
+            continue
         time.sleep(10)
         base = urlsplit(start)
         rules = fetch(base.scheme + "://" + base.netloc + "/robots.txt")
