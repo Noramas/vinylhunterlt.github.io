@@ -132,13 +132,14 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 @media(max-width:600px){.searchbar{grid-template-columns:1fr 1fr}.searchfield{grid-column:1/-1}.searchbar .filters{grid-template-columns:1fr 1fr}.searchbar .shops{min-width:0}.searchbar input,.searchbar select{font-size:12px}.album-offer{flex-wrap:wrap}.album-offer>.offer-description{flex-basis:calc(100% - 72px)}.album-offer .price{margin-left:72px}.album-offer .link{font-size:12px}}
 .offer-count{font-size:12px;color:#dfb875;margin:3px 0 6px;font-weight:600}
 .stock-count{font-size:12px;color:inherit;margin:3px 0;overflow-wrap:anywhere}
+.stock-panel{background:#191919eF;border:1px solid #665437;border-radius:14px;padding:16px;margin:12px 0}.stock-entry{border-top:1px solid #39342c;padding:14px 0;display:grid;grid-template-columns:85px 1fr minmax(150px,1fr);gap:14px;align-items:center}.stock-entry .cover{width:85px;height:85px}.stock-entry svg{width:100%;max-width:330px}.stock-entry button{margin-top:8px}.stock-entry small{display:block}.stock-entry .price{font-size:20px}@media(max-width:600px){.stock-entry{grid-template-columns:65px 1fr}.stock-entry .cover{width:65px;height:65px}.stock-entry .stock-chart{grid-column:1/-1}}[hidden]{display:none!important}
 </style>
 </head>
 <body>
 
 <header class="brand-header">
 <div class="brand"><svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="true"><circle cx="26" cy="26" r="21" stroke="#dfb875" stroke-width="3" fill="#222"/><circle cx="26" cy="26" r="15" stroke="#777" fill="none"/><circle cx="26" cy="26" r="7" fill="#dfb875"/><circle cx="26" cy="26" r="2" fill="#222"/><path d="M42 42L57 57" stroke="#dfb875" stroke-width="7" stroke-linecap="round"/></svg><div class="brand-text"><h1>VINYL <span>HUNTER</span></h1><div class="brand-country">LITHUANIA</div><p class="subtitle" data-i18n="Rask. Palygink. Klausyk.">Rask. Palygink. Klausyk.</p></div></div>
-<div class="language-buttons"><button id="favoritesButton" onclick="toggleFavorites()" aria-pressed="false">♡ <span data-i18n="Įsiminti">Įsiminti</span> <span id="favoritesCount">0</span></button><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div>
+<div class="language-buttons"><button id="favoritesButton" onclick="toggleFavorites()" aria-pressed="false">♡ <span data-i18n="Įsiminti">Įsiminti</span> <span id="favoritesCount">0</span></button><button id="stockButton" onclick="toggleStock()" data-i18n="Likučių stebėjimas">Likučių stebėjimas</button><button id="langLT" onclick="setLanguage('lt')">LT</button><button id="langEN" onclick="setLanguage('en')">EN</button></div>
 </header>
 
 <div class="catalog-nav"><nav>
@@ -174,7 +175,7 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 <div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
 <div id="shopOptions"></div></div></details></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
-<div id="results"></div>
+<section id="stockPanel" class="stock-panel" hidden></section><div id="results"></div>
 <button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button>
 
 </main>
@@ -198,8 +199,8 @@ function setView(value){view=value;try{localStorage.setItem("vhView",view);}catc
 let favorites=new Set();let favoritesOnly=false;
 try{const saved=JSON.parse(localStorage.getItem("vhFavorites")||"[]");if(Array.isArray(saved))favorites=new Set(saved);}catch{}
 function updateFavorites(){document.getElementById("favoritesCount").textContent=favorites.size;const b=document.getElementById("favoritesButton");b.classList.toggle("active",favoritesOnly);b.setAttribute("aria-pressed",String(favoritesOnly));}
-function toggleFavorites(){favoritesOnly=!favoritesOnly;updateFavorites();render();}
-function toggleFavorite(id){if(favorites.has(id))favorites.delete(id);else favorites.add(id);try{localStorage.setItem("vhFavorites",JSON.stringify([...favorites]));}catch{}updateFavorites();if(favoritesOnly)render();else for(const b of document.querySelectorAll(".favorite-toggle")){if(b.dataset.id===id){b.classList.toggle("saved",favorites.has(id));b.textContent=favorites.has(id)?"♥":"♡";b.setAttribute("aria-pressed",String(favorites.has(id)));b.setAttribute("aria-label",t(favorites.has(id)?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą"));}}}
+function toggleFavorites(){if(stockMode){stockMode=false;favoritesOnly=false;}favoritesOnly=!favoritesOnly;updateFavorites();render();}
+function toggleFavorite(id){if(favorites.has(id))favorites.delete(id);else favorites.add(id);try{localStorage.setItem("vhFavorites",JSON.stringify([...favorites]));}catch{}updateFavorites();rememberFavorites();if(favoritesOnly||stockMode)render();else for(const b of document.querySelectorAll(".favorite-toggle")){if(b.dataset.id===id){b.classList.toggle("saved",favorites.has(id));b.textContent=favorites.has(id)?"♥":"♡";b.setAttribute("aria-pressed",String(favorites.has(id)));b.setAttribute("aria-label",t(favorites.has(id)?"Pašalinti iš įsimintų":"Įsiminti pasiūlymą"));}}}
 document.getElementById("results").addEventListener("click",e=>{const b=e.target.closest(".favorite-toggle");if(b){toggleFavorite(b.dataset.id);return;}if(e.target.closest("a,button"))return;const card=e.target.closest(".record");if(card)openAlbum(card.dataset.recordId);});
 document.getElementById("results").addEventListener("keydown",e=>{if(e.target.matches(".record")&&(e.key==="Enter"||e.key===" ")){e.preventDefault();openAlbum(e.target.dataset.recordId);}});
 let records=[];
@@ -255,12 +256,14 @@ button.classList.add("active");
 }
 
 function setCountry(value,button){
+stockMode=false;
 country=value;
 activate(button);
 render();
 }
 
 function setType(value,button){
+stockMode=false;
 category=value;
 activate(button);
 render();
@@ -316,6 +319,8 @@ let filteredItems=[];
 let shown=0;
 const PAGE_SIZE=50;
 function render(){
+if(stockMode){renderStock();return;}
+document.getElementById("stockPanel").hidden=true;document.getElementById("results").hidden=false;document.getElementById("stockButton").classList.remove("active");
 const q=normalizeSearch(document.getElementById("search").value);
 
 const max=document.getElementById("maxprice").value;
@@ -434,6 +439,14 @@ const observer=new IntersectionObserver(entries=>{if(entries.some(e=>e.isInterse
 observer.observe(document.getElementById("more"));
 }
 
+Object.assign(translations,{"Likučių stebėjimas":"Stock watch","Mano stebimi":"My watchlist","Visi stebimi":"All tracked","Likutis nežinomas":"Stock unknown","Kataloge šiuo metu nėra":"Not currently in catalog","Paskutinis matavimas":"Last observation","Pašalinti":"Remove","Likučių istorija dar nekaupiama":"No stock history yet","Dar nepasirinkai stebimų vinilų.":"No saved records yet.","Nepavyko gauti likučių istorijos":"Stock history unavailable"});
+let stockMode=false, stockAll=false, stockHistory={}, stockError=false;
+let favoriteMeta={};try{favoriteMeta=JSON.parse(localStorage.getItem("vhFavoriteMeta")||"{}")||{};}catch{}
+function rememberFavorites(){for(const r of records)if(favorites.has(String(r.id)))favoriteMeta[r.id]={id:r.id,artist:r.artist,album:r.album,source:r.source,image:r.image,url:r.url};try{localStorage.setItem("vhFavoriteMeta",JSON.stringify(favoriteMeta));}catch{}}
+function toggleStock(){stockMode=!stockMode;favoritesOnly=false;updateFavorites();render();}
+function stockChart(points){const p=(points||[]).filter(x=>Number.isFinite(x.stock)&&Number.isFinite(Date.parse(x.at))).slice(-60);if(p.length<2)return "";const lo=Math.min(...p.map(x=>x.stock)),hi=Math.max(...p.map(x=>x.stock));const start=Date.parse(p[0].at),end=Date.parse(p[p.length-1].at);const coords=p.map((x,i)=>[12+276*(end>start?(Date.parse(x.at)-start)/(end-start):i/(p.length-1)),12+65*(hi-x.stock)/Math.max(1,hi-lo)]);return '<svg viewBox="0 0 300 100" role="img" aria-label="'+safe(t("Likučių stebėjimas"))+'"><polyline fill="none" stroke="#dfb875" stroke-width="2" points="'+coords.map(x=>x.join(",")).join(" ")+'"/><text x="12" y="95" fill="#aaa" font-size="10">'+lo+'–'+hi+' '+t(" vnt.")+'</text></svg>';}
+function renderStock(){rememberFavorites();const panel=document.getElementById("stockPanel");panel.hidden=false;document.getElementById("results").hidden=true;document.getElementById("more").hidden=true;document.getElementById("stockButton").classList.add("active");const map=new Map(records.map(r=>[String(r.id),r]));const q=normalizeSearch(document.getElementById("search").value);const ids=(stockAll?Object.keys(stockHistory):[...favorites]).filter(id=>{const r=map.get(id)||stockHistory[id]||favoriteMeta[id]||{};return !q||normalizeSearch((r.artist||"")+" "+(r.album||"")).includes(q);});document.getElementById("count").textContent=t("Rasta plokštelių: ")+ids.length;panel.innerHTML='<h2>'+t("Likučių stebėjimas")+'</h2><button class="'+(!stockAll?"active":"")+'" onclick="stockAll=false;renderStock()">'+t("Mano stebimi")+' ('+favorites.size+')</button> <button class="'+(stockAll?"active":"")+'" onclick="stockAll=true;renderStock()">'+t("Visi stebimi")+' ('+Object.keys(stockHistory).length+')</button>'+(stockError?'<p>'+t("Nepavyko gauti likučių istorijos")+'</p>':"")+(ids.length?"":'<p>'+t("Dar nepasirinkai stebimų vinilų.")+'</p>')+ids.map(id=>{const h=stockHistory[id]||{},live=map.get(id),r=live||favoriteMeta[id]||h;const points=h.observations||[];const stock=Number.isInteger(h.stock)?h.stock:Number.isInteger(live?.stock)?live.stock:null;return '<article class="stock-entry">'+albumCover(r)+'<div><small>'+safe(r.source||h.source||"")+'</small><h3>'+safe(r.artist||h.artist||id)+'</h3><p>'+safe(r.album||h.album||"")+'</p><div class="price">'+(stock===null?t("Likutis nežinomas"):stock+t(" vnt."))+'</div>'+(!live?'<small>'+t("Kataloge šiuo metu nėra")+'</small>':"")+(h.last_checked?'<small>'+t("Paskutinis matavimas")+': '+safe(new Date(h.last_checked).toLocaleString(lang==="en"?"en-GB":"lt-LT"))+'</small>':"")+(safeUrl(r.url||h.url)?'<a class="link" target="_blank" rel="noopener noreferrer" href="'+safeUrl(r.url||h.url)+'">'+t("Peržiūrėti pasiūlymą")+'</a> ':"")+'<button data-stock-id="'+safe(id)+'">'+(favorites.has(id)?"♥ "+t("Pašalinti"):"♡ "+t("Įsiminti"))+'</button></div><div class="stock-chart">'+(stockChart(points)||'<small>'+ (points.length?safe(new Date(points[0].at).toLocaleString())+": "+points[0].stock+t(" vnt."):t("Likučių istorija dar nekaupiama"))+'</small>')+'</div></article>';}).join("");}
+document.getElementById("stockPanel").addEventListener("click",e=>{const b=e.target.closest("[data-stock-id]");if(b){toggleFavorite(b.dataset.stockId);renderStock();}});
 let lastStatus=null;
 function showStatus(){
 if(!lastStatus)return;
@@ -499,6 +512,8 @@ merged.set(r.id,r);
 }
 
 records=Array.from(merged.values());
+try{const sh=await fetch(base+"stock_history.json",{cache:"no-store"});if(!sh.ok)throw Error("stock");stockHistory=await sh.json();stockError=false;}catch{stockError=true;}
+rememberFavorites();
 rebuildOfferCounts();
 
 updateShops();
