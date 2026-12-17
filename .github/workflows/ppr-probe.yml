@@ -45,8 +45,10 @@ jobs:
               from pathlib import Path
               Path('ppr-'+path[1:]+'.html').write_text(h)
               import re
-              for m in list(re.finditer(r'(?i)product|schema.org|pagination',h))[:45]:
-                  print(h[max(0,m.start()-80):m.start()+160].replace('\n',' '))
+              for card in re.findall(r'<article\b.*?</article>',h,re.S)[:5]:
+                  print('CARD',card[:9000])
+              for m in list(re.finditer(r'(?i)pagination|page=|rodoma',h))[-20:]:
+                  print('PAGING',h[max(0,m.start()-100):m.start()+200].replace('\n',' '))
           PY
       - uses: actions/upload-artifact@v4
         if: always()
