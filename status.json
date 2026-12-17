@@ -1,10 +1,10 @@
 {
-  "last_check": "2026-12-17T10:38:56.199896+00:00",
-  "total_records": 23709,
-  "new_records": 620,
-  "lithuanian_records": 1519,
+  "last_check": "2026-12-17T11:18:07.001873+00:00",
+  "total_records": 26057,
+  "new_records": 2348,
+  "lithuanian_records": 1599,
   "checked_sources": [
-    "Pasidaryk Pats Records"
+    "Muzika1.lt"
   ],
   "source_attempts": {
     "Vinilo namai": "2026-12-14T10:31:02.280939+00:00",
@@ -39,7 +39,8 @@
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/happyendless/": "2026-12-17T09:31:02.502876+00:00",
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/shwr/": "2026-12-17T09:31:02.502876+00:00",
     "Pasidaryk Pats Records:lt": "2026-12-17T10:31:02.144231+00:00",
-    "Pasidaryk Pats Records:full": "2026-12-17T10:38:56.199896+00:00"
+    "Pasidaryk Pats Records:full": "2026-12-17T10:38:56.199896+00:00",
+    "Muzika1.lt:full": "2026-12-17T11:18:07.001873+00:00"
   },
   "skipped_sources": [],
   "errors": [],
