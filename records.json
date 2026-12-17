@@ -342,26 +342,6 @@
     "first_seen": "2026-12-16T22:01:31.143108+00:00"
   },
   {
-    "id": "Vinyloteka:93518",
-    "artist": "Vairas ‎– Vairas",
-    "album": "",
-    "price": "19.00 €",
-    "price_value": 19.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1987",
-    "record_label": "Мелодия",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/pop-rock/vairas-vairas-kopija/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/02/R-2422553-1350205077-9165.jpg",
-    "first_seen": "2026-12-16T22:01:31.143108+00:00"
-  },
-  {
     "id": "Vinyloteka:92685",
     "artist": "Jungle",
     "album": "Volcano",
@@ -576,26 +556,6 @@
     "first_seen": "2026-12-16T13:01:18.616302+00:00"
   },
   {
-    "id": "Vinyloteka:91978",
-    "artist": "Various ‎– Lukošiukas / Pelenė",
-    "album": "",
-    "price": "22.00 €",
-    "price_value": 22.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1989",
-    "record_label": "Мелодия",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/lietuviu/pasakos/various-lukosiukas-pelene-kopija/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2020/10/R-2422585-1562870553-8767.jpeg.jpg",
-    "first_seen": "2026-12-16T12:31:00.659799+00:00"
-  },
-  {
     "id": "iMuzika:84341",
     "artist": "Lilas Ir Innomine",
     "album": "AKNB 1LP",
@@ -632,6 +592,26 @@
     "first_seen": "2026-12-16T12:31:00.659799+00:00",
     "previous_price": "35.00 €",
     "price_changed_at": "2026-12-16T15:01:13.479972+00:00"
+  },
+  {
+    "id": "Vinyloteka:91978",
+    "artist": "Various ‎– Lukošiukas / Pelenė",
+    "album": "",
+    "price": "22.00 €",
+    "price_value": 22.0,
+    "type": "naudoti",
+    "label": "Naudota plokštelė",
+    "country_group": "lt",
+    "condition": "Naudotos",
+    "sleeve_condition": "",
+    "year": "1989",
+    "record_label": "Мелодия",
+    "release_country": "USSR",
+    "stock": 1,
+    "source": "Vinyloteka",
+    "url": "https://vinyloteka.lt/parduotuve/lietuviu/pasakos/various-lukosiukas-pelene-kopija/",
+    "image": "https://vinyloteka.lt/wp-content/uploads/2020/10/R-2422585-1562870553-8767.jpeg.jpg",
+    "first_seen": "2026-12-16T12:31:00.659799+00:00"
   },
   {
     "id": "Vinyloteka:93994",
@@ -2318,7 +2298,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sel-Tarp-Taves-ir-Manes.jpeg",
     "stock": 136,
     "first_seen": "2026-12-15T16:31:01.163082+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "stock": 5,
@@ -96312,26 +96292,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:137841",
-    "artist": "De-Phazz",
-    "album": "Belooped",
-    "price": "43.00 €",
-    "price_value": 43.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2026",
-    "record_label": "MPS Records",
-    "release_country": "Europe",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/jazz/de-phazz-belooped-2lp/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/12/de-phazz-belooped-lp-square.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:137840",
     "artist": "Funkadelic",
     "album": "Maggot Brain – Coloured",
@@ -103849,26 +103809,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/funk-soul-disco/al-green-im-still-in-love-with-you/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2026/10/R-2221730-1391083706-5614.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:134992",
-    "artist": "De-Phazz",
-    "album": "In A Rudie Mod",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2026",
-    "record_label": "Phazz-A-Delic",
-    "release_country": "Europe",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/downtempo/de-phazz-in-a-rudie-mod/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/10/4260082362137-0600px-001.webp",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -118593,26 +118533,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:129485",
-    "artist": "Vladimir Tarasov",
-    "album": "Atto II",
-    "price": "49.00 €",
-    "price_value": 49.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1987",
-    "record_label": "",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/jazz/free-jazz/vladimir-tarasov-atto-ii/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/06/R-1614499-1386781707-7432.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:129468",
     "artist": "Grand Prix",
     "album": "Samurai",
@@ -120390,46 +120310,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/jazz/swing/billie-holiday-songs-for-distingue-lovers/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2026/06/billie-holiday-songs-for-distingue-lovers-orange-1.webp",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:128914",
-    "artist": "Vladimir Tarasov",
-    "album": "Atto",
-    "price": "39.00 €",
-    "price_value": 39.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1986",
-    "record_label": "",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/jazz/free-jazz/vladimir-tarasov-atto/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/05/R-6633011-1652694450-2652.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:128912",
-    "artist": "Vladimir Tarasov",
-    "album": "Atto III „Drumtheatre”",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1989",
-    "record_label": "",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/jazz/free-jazz/vladimir-tarasov-atto-iii-drumtheatre/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/05/R-555154-1417964117-1165.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -125573,26 +125453,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:126606",
-    "artist": "Free Finga",
-    "album": "Pick Up Line",
-    "price": "70.00 €",
-    "price_value": 70.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2026",
-    "record_label": "Žiauru",
-    "release_country": "Lietuva",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/funk-soul-disco/free-finga-pick-up-line-2/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/04/a2107160665_10.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:126592",
     "artist": "Danzig",
     "album": "Danzig",
@@ -128432,26 +128292,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/indie/djo-the-crux/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2026/04/2-djo-the-crux.webp",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:125543",
-    "artist": "Biplan",
-    "album": "Viskas Kaip Patinka Tau",
-    "price": "40.00 €",
-    "price_value": 40.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "M.P.3",
-    "release_country": "Lietuva",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/pop-rock/biplan-viskas-kaip-patinka-tau/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/04/R-35890327-1765379425-5800.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -131632,26 +131472,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/funk-soul-disco/philip-bailey-inside-out/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2026/03/R-5162711-1591861645-3168.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:123090",
-    "artist": "Rokfeleriai ‎– Puse Lūpų",
-    "album": "",
-    "price": "30.00 €",
-    "price_value": 30.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2026",
-    "record_label": "Vinyloteka",
-    "release_country": "Lietuva",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/blues-rock-lt/rokfeleriai-puse-lupu/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2026/03/v01_rokfeleriai_puse_lupu_lp-1.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -138717,26 +138537,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:117909",
-    "artist": "Baltic Balkan",
-    "album": "Bazaar – Coloured",
-    "price": "45.00 €",
-    "price_value": 45.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Muzikos herojai",
-    "release_country": "Lithuania",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/world-music/baltic-balkan-bazaar-coloured/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/12/R-30677395-1715697749-6884.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:117902",
     "artist": "Damiano David",
     "album": "Funny Little Fears (Dreams) 2LP",
@@ -138754,26 +138554,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/pop/damiano-david-funny-little-fears-dreams-2lp/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2025/12/1-damiano-david-funny-little-fears-dreams.webp",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:117901",
-    "artist": "Baltic Balkan",
-    "album": "Drumbacelė EP",
-    "price": "27.00 €",
-    "price_value": 27.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Muzikos herojai",
-    "release_country": "Lithuania",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/world-music/baltic-balkan-drumbacele-ep/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/12/baltic-balkan-drumbacele-ep-lp-1.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -143179,26 +142959,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:115361",
-    "artist": "De-Phazz",
-    "album": "De-Phazz Presents Octaves",
-    "price": "30.00 €",
-    "price_value": 30.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Phazz-A-Delic",
-    "release_country": "Europe",
-    "stock": 2,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/electronic/de-phazz-de-phazz-presents-octaves/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/11/1-v-a-de-phazz-presents-octaves.webp",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:115359",
     "artist": "The Teskey Brothers",
     "album": "The Circle Session",
@@ -143556,26 +143316,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/jazz/frank-sinatra-the-giants-of-jazz-sinatra-basie-ellington-2lp/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2025/10/1-frank-sinatra-the-giants-of-jazz-sinatra-und-basie-und-ellington.webp",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:115225",
-    "artist": "Gin’Gas",
-    "album": "Tirpsta",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Remigijaus Akcija",
-    "release_country": "Lietuva",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/funk-soul-disco/gingas-tirpsta/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/10/R-3057753-1527173274-6933.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -147316,26 +147056,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/chuck-berry-boxen-hits/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2025/09/R-6842933-1509102399-3280.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:113667",
-    "artist": "UZI",
-    "album": "Surišti Viena Virve",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Green Lakes Records",
-    "release_country": "Lietuva",
-    "stock": 2,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/hip-hop/uzi-suristi-viena-virve/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/09/R-34822430-1755259729-5649.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -151416,26 +151136,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/hip-hop/little-simz-lotus-2lp-coloured/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2025/07/R-34165747-1751817631-5999.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:112171",
-    "artist": "De-Phazz",
-    "album": "Luck You",
-    "price": "36.00 €",
-    "price_value": 36.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "Phazz-A-Delic",
-    "release_country": "Europe",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/electronic/de-phazz-luck-you/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/07/1-de-phazz-luck-you.webp",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -156776,26 +156476,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/hip-hop/childish-gambino-bando-stone-and-the-new-world-2lp/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2025/05/3F4D99E7-C963-488A-8E96-4BDB6FB6419C_1_201_a.jpeg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:110290",
-    "artist": "Skirmantas Sasnauskas, Ūtara",
-    "album": "Pasikleketavimai = Chitter-chatter – Coloured",
-    "price": "40.00 €",
-    "price_value": 40.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2025",
-    "record_label": "KiskiuKopustu Records",
-    "release_country": "",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/electronic/skirmantas-sasnauskas-utara-pasikleketavimai-chitter-chatter-coloured/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2025/05/R-32956986-1737890539-6750.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -182179,26 +181859,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:99719",
-    "artist": "TaRūta",
-    "album": "Saint Javelin 2LP – coloure",
-    "price": "50.00 €",
-    "price_value": 50.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2024",
-    "record_label": "Remigijaus Akcija",
-    "release_country": "Lietuva",
-    "stock": 2,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/folk-rock/taruta-saint-javelin-2lp/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/07/1713950370-74507.png",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:99712",
     "artist": "ZZ Top",
     "album": "El Loco",
@@ -182639,46 +182299,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:99545",
-    "artist": "Illume",
-    "album": "Bus Ride",
-    "price": "29.00 €",
-    "price_value": 29.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2022",
-    "record_label": "",
-    "release_country": "Lithuania",
-    "stock": 2,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/jazz-rock/illume-bus-ride/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/07/1712662517-26947.png",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:99542",
-    "artist": "Castor Stetson",
-    "album": "Moksha",
-    "price": "34.00 €",
-    "price_value": 34.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2020",
-    "record_label": "Not On Label",
-    "release_country": "Lithuania",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/jazz/fusion/castor-stetson-moksha/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/07/ECF9D247-7026-4104-A709-DDD7DD608497_1_201_a.jpeg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:99539",
     "artist": "The Grateful Dead",
     "album": "Shakedown Street – Coloured",
@@ -182996,26 +182616,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/alternative-rock/linkin-park-the-hunting-party-2lp/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2024/07/d54a392b-d0fd-441c-ba50-f70c47327d61-1.jpeg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:99373",
-    "artist": "Solo Ansamblis, Roe Deers",
-    "album": "SAoRD | SArmxRD 2LP",
-    "price": "70.00 €",
-    "price_value": 70.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2024",
-    "record_label": "Damn Good",
-    "release_country": "Lithuania",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/electronic/techno/solo-ansamblis-saord-sarmxrd-2lp/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/07/A068CDDB-7724-4C19-9D1A-97B1B750120A_1_201_a.jpeg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -189258,26 +188858,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/soft-rock/far-corporation-division-one-the-album/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2024/05/R-2585098-1342161458-3352.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:96920",
-    "artist": "Luctus",
-    "album": "Ad Arma! – Coloured",
-    "price": "54.00 €",
-    "price_value": 54.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2024",
-    "record_label": "Garsų Gelmės",
-    "release_country": "Lietuva",
-    "stock": 2,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/heavy-metal/luctus-ad-arma-coloured/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/05/R-30068848-1710676369-6801.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -196521,46 +196101,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:94469",
-    "artist": "Kim Carnes",
-    "album": "Café Racers",
-    "price": "19.00 €",
-    "price_value": 19.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1983",
-    "record_label": "",
-    "release_country": "Europe",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/pop-rock/kim-carnes-cafe-racers/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/03/R-1538369-1332107626.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:94464",
-    "artist": "Kim Carnes",
-    "album": "Mistaken Identity",
-    "price": "16.00 €",
-    "price_value": 16.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1981",
-    "record_label": "",
-    "release_country": "Europe",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/pop-rock/kim-carnes-mistaken-identity/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/03/R-2138890-1410523512-8511.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:94450",
     "artist": "Ekseption",
     "album": "Bingo",
@@ -201701,26 +201241,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:92910",
-    "artist": "Ona Valiukevičiūtė",
-    "album": "Mano Tėviškei",
-    "price": "12.00 €",
-    "price_value": 12.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1977",
-    "record_label": "",
-    "release_country": "USSR",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/pop/ona-valiukeviciute-mano-teviskei/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2024/01/R-5610496-1397927048-3015-1.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:92907",
     "artist": "Burt Bacharach",
     "album": "Burt Bacharach",
@@ -205018,26 +204538,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/jazz/free-jazz/arild-andersen-group-affirmation/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2023/12/R-29017420-1701762830-6493.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:91575",
-    "artist": "John’s Shower Band",
-    "album": "Last Moments Of",
-    "price": "45.00 €",
-    "price_value": 45.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2022",
-    "record_label": "Remigijaus Akcija",
-    "release_country": "Lietuva",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/rock/jazz-rock/johns-shower-band-last-moments-of/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2023/12/R-26518055-1679736269-6358.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -218459,26 +217959,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/jazz/contemporary-jazz/lynn-doc-skinner-take-my-love/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2023/08/skinner-album.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:87006",
-    "artist": "De-Phazz",
-    "album": "Live In Vilnius",
-    "price": "47.00 €",
-    "price_value": 47.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "Naujos",
-    "sleeve_condition": "",
-    "year": "2023",
-    "record_label": "M.P.3",
-    "release_country": "Lietuva",
-    "stock": null,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/electronic/de-phazz-live-in-vilnius/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2023/08/R-27617871-1689230410-3499.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -241799,26 +241279,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/psych/big-brother-the-holding-company-cheap-thrills-2/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2023/02/R-12678603-1663345099-3402.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:79638",
-    "artist": "Olivier Messiaen",
-    "album": "Aleksandra Juozapėnaitė-Eesmaa – Vingt Regards Sur L’Enfant-Jésus",
-    "price": "13.00 €",
-    "price_value": 13.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1990",
-    "record_label": "",
-    "release_country": "Lithuania",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/classical/20-century/olivier-messiaen-aleksandra-juozapenaite-eesmaa-vingt-regards-sur-lenfant-jesus/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2023/02/R-4116459-1355853959-2608.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -274164,26 +273624,6 @@
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
-    "id": "Vinyloteka:69471",
-    "artist": "Giacomo Puccini",
-    "album": "La Boheme",
-    "price": "14.00 €",
-    "price_value": 14.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1965",
-    "record_label": "",
-    "release_country": "UK",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/classical/giacomo-puccini-la-boheme/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2022/05/8029464F-5D9D-487A-AEFF-86EEA16FE6F3_1_201_a.jpeg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
     "id": "Vinyloteka:69404",
     "artist": "Carole King",
     "album": "Speeding Time",
@@ -285401,26 +284841,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/rock/prog-rock/atlantis-12-%e2%80%8e-atlantis/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2022/03/R-5759234-1565803672-8384-1.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:65799",
-    "artist": "Giacomo Puccini",
-    "album": "Boema (Operă În 4 Acte) 3LP Box",
-    "price": "33.00 €",
-    "price_value": 33.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1983",
-    "record_label": "",
-    "release_country": "Romania",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/classical/opera/giacomo-puccini-boema-opera-in-4-acte-3lp-box/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2022/03/R-6150301-1587314575-3163.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -319481,26 +318901,6 @@
     "source": "Vinyloteka",
     "url": "https://vinyloteka.lt/parduotuve/jazz/hard-bop/bob-rockwell-quartet-on-the-natch/",
     "image": "https://vinyloteka.lt/wp-content/uploads/2021/09/R-4276315-1509033757-7077.jpeg.jpg",
-    "first_seen": "2026-12-12T23:27:41.602020+00:00"
-  },
-  {
-    "id": "Vinyloteka:51158",
-    "artist": "Giacomo Puccini",
-    "album": "Anny Schlemm, Sándor Kónya ‎– Madame Butterfly",
-    "price": "24.00 €",
-    "price_value": 24.0,
-    "type": "naudoti",
-    "label": "Naudota plokštelė",
-    "country_group": "lt",
-    "condition": "Naudotos",
-    "sleeve_condition": "",
-    "year": "1961",
-    "record_label": "",
-    "release_country": "Germany",
-    "stock": 1,
-    "source": "Vinyloteka",
-    "url": "https://vinyloteka.lt/parduotuve/classical/opera/giacomo-puccini-anny-schlemm-sandor-konya-%e2%80%8e-madame-butterfly/",
-    "image": "https://vinyloteka.lt/wp-content/uploads/2021/09/R-14951476-1584629712-5670.jpeg.jpg",
     "first_seen": "2026-12-12T23:27:41.602020+00:00"
   },
   {
@@ -435171,7 +434571,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/AlinaOrlovaLauirgiai.jpg",
     "stock": 26,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:91",
@@ -435191,7 +434591,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/VaidasBaumilaApzavai.jpg",
     "stock": 86,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:95",
@@ -435211,7 +434611,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/Homechestra.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:97",
@@ -435231,7 +434631,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/MindaugasUrbaitisProcesas.jpg",
     "stock": 57,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:101",
@@ -435251,7 +434651,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/SiauresKryptisLedynai.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:103",
@@ -435271,7 +434671,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/Sharmans.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:107",
@@ -435291,7 +434691,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2023/11/MonikaLinkyteHealing.jpg",
     "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:487",
@@ -435311,7 +434711,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/01/Requem6-e1750758922808.jpg",
     "stock": 11,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:964",
@@ -435331,7 +434731,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/03/Snapsounds.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:968",
@@ -435351,7 +434751,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/02/DramBamBurtai.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:977",
@@ -435371,7 +434771,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/03/Symphony.jpg",
     "stock": 73,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1025",
@@ -435391,7 +434791,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Royce.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1042",
@@ -435411,7 +434811,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Alina-suo.png",
     "stock": 284,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1043",
@@ -435431,7 +434831,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Shower.png",
     "stock": 47,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1052",
@@ -435451,7 +434851,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Vaiginis.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1054",
@@ -435471,7 +434871,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Jazzu_Somov1-1.png",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1297",
@@ -435491,7 +434891,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Petunija.png",
     "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1397",
@@ -435511,7 +434911,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/05/Giedre-Dykumos.png",
     "stock": 4,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1422",
@@ -435531,7 +434931,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/05/Lees-and-Seas.png",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1427",
@@ -435551,7 +434951,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/05/Cinamono-Duo.png",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1551",
@@ -435571,7 +434971,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/06/Cinamono-Duo-Music-is-the-Ocean.jpg",
     "stock": 4,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1554",
@@ -435591,7 +434991,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/06/Cinamono-Duo-Cinamono.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1556",
@@ -435611,7 +435011,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/06/Ciulbanti-siela.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1590",
@@ -435631,7 +435031,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/07/Giedre_Nuolat.jpg",
     "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1598",
@@ -435651,7 +435051,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/07/Castor-Stetson-1.jpg",
     "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1601",
@@ -435671,7 +435071,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/07/iLLUME.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1620",
@@ -435691,7 +435091,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/08/Savaitgalis.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1674",
@@ -435711,7 +435111,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/08/Ten-Walls-Symphony-signed-rotated.jpg",
     "stock": 36,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1704",
@@ -435731,7 +435131,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/08/Sinickis.jpg",
     "stock": 25,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1705",
@@ -435751,7 +435151,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/08/S-Gytis.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1721",
@@ -435771,7 +435171,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/08/Dapkevicius.jpg",
     "stock": 43,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1870",
@@ -435791,7 +435191,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/09/Gaizauskas-e1752214205636.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1921",
@@ -435811,7 +435211,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/TarasovasLandsbergis-1.jpg",
     "stock": 39,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:1977",
@@ -435831,7 +435231,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/qorakhitobchi.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2012",
@@ -435851,7 +435251,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Adas.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2035",
@@ -435871,7 +435271,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/VaiginisMoonbridge-1.jpg",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2051",
@@ -435891,7 +435291,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Baras.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2053",
@@ -435911,7 +435311,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Klova.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2066",
@@ -435931,7 +435331,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/SheepGotWaxed.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2072",
@@ -435951,7 +435351,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Zubovas-Legendos-e1751960899734.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2131",
@@ -435971,7 +435371,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Mango.jpg",
     "stock": 32,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2133",
@@ -435991,7 +435391,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Weird-Ugly-Fish.jpg",
     "stock": 12,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2134",
@@ -436011,7 +435411,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Tureto-sindromas.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2161",
@@ -436031,7 +435431,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Domantas-Puras.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2169",
@@ -436051,7 +435451,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Orai-1.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2180",
@@ -436071,7 +435471,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Plie-Never-Took.jpg",
     "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2182",
@@ -436091,7 +435491,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/GON.jpg",
     "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2184",
@@ -436111,7 +435511,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Timid-Kooky-Volcano-e1752222905451.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2222",
@@ -436131,7 +435531,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/11/Aiste-Lasyte-Nemigos.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2234",
@@ -436151,7 +435551,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/11/Augustina.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2248",
@@ -436171,7 +435571,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Abudu-Gaisras.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2249",
@@ -436191,7 +435591,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Abudu-Vietos-Pasauly.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2254",
@@ -436211,7 +435611,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/11/Pilkauskas-Sodu-Dainos.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2283",
@@ -436231,7 +435631,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Punkto-QQ.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2294",
@@ -436251,7 +435651,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/10/Monika-Liu-Melodija.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2300",
@@ -436271,7 +435671,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Solo-Snsamblis-Olos.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2307",
@@ -436291,7 +435691,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Jurga.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2309",
@@ -436311,7 +435711,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Mexeny.png",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2737",
@@ -436331,7 +435731,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Saule-ir-jura-scaled-e1739772893149.jpg",
     "stock": 21,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2745",
@@ -436351,7 +435751,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Donis-Zemyna.png",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2847",
@@ -436371,7 +435771,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Plie-We-Know-Exactly-What-Were-Doing.png",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:2902",
@@ -436391,7 +435791,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2024/12/Gintas-Roze2.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:3930",
@@ -436411,7 +435811,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/02/Kreivas.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:3936",
@@ -436431,7 +435831,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/02/Liksa2.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4021",
@@ -436451,7 +435851,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/02/Artisans-scaled-e1739699891189.jpg",
     "stock": 16,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4044",
@@ -436471,7 +435871,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/02/Kernagis-baltas-paukstis-scaled-e1739538296527.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4047",
@@ -436548,7 +435948,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/02/Arina-scaled-e1740039547153.jpg",
     "stock": 24,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4084",
@@ -436587,7 +435987,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Leon-Somov-Cello-Duo-1.jpg",
     "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4585",
@@ -436607,7 +436007,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Gamtos-ateitis-e1749451252767.jpg",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4595",
@@ -436627,7 +436027,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Kamaniu-silelis-Arti-1.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4611",
@@ -436647,7 +436047,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Zubovas-1.jpg",
     "stock": 150,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4677",
@@ -436667,7 +436067,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Marta-Finkelstein-1.jpg",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4697",
@@ -436687,7 +436087,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Subtilus-1.jpg",
     "stock": 11,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4699",
@@ -436707,7 +436107,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Stavaris-1.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:4712",
@@ -436727,7 +436127,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/03/Nazcaman-1.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:5338",
@@ -436766,7 +436166,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Mario-Junes.jpg",
     "stock": 16,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:5559",
@@ -436786,7 +436186,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Kiaules-sakme-1.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:5561",
@@ -436806,7 +436206,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Sielos-stygos.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:5590",
@@ -436826,7 +436226,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Bartulis-Hommage-Ciurlionis.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:5592",
@@ -436846,7 +436246,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Vilkickyte.jpg",
     "stock": 18,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:5609",
@@ -436866,7 +436266,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/El-Chico-Fuendre-–-Ragas-for-City-Dwellers-.jpg",
     "stock": 12,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:6754",
@@ -436886,7 +436286,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/Solo-Scenos.jpg",
     "stock": 1,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:6785",
@@ -436906,7 +436306,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/Vilnius-Jjazz-ensemble.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7003",
@@ -436926,7 +436326,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/SH.jpg",
     "stock": 26,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7026",
@@ -436946,7 +436346,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/Mockunas-Jam-Factory.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7028",
@@ -436966,7 +436366,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/Agne-Pasaraviciene-Quartet.jpg",
     "stock": 16,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7030",
@@ -436986,7 +436386,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/05/Rokas-Pralgauskas-Quintet.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7130",
@@ -437006,7 +436406,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/06/Liuce.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7181",
@@ -437045,7 +436445,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/06/Jonas-Takarevicius-Lietus.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7317",
@@ -437065,7 +436465,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/06/Roe-Deers-and-Midsummer-Vilnius-Festival-Orchestra.jpg",
     "stock": 12,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7451",
@@ -437085,7 +436485,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/06/Ignas-Soliunas-Erase-for-Prosperity-1.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7486",
@@ -437105,7 +436505,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/06/The-Roop-Momentum.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7659",
@@ -437125,7 +436525,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/07/Geck-1.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:7987",
@@ -437145,7 +436545,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/07/PUSHAZ-3LOGIJA.png",
     "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8325",
@@ -437203,7 +436603,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Zilvinas-Zvagulis-Ramiai.jpg",
     "stock": 28,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8575",
@@ -437223,7 +436623,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Zilvinas-Zvagulis-Gimns-Zemaiteje.jpg",
     "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8578",
@@ -437243,7 +436643,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Zilvinas-Zvagulis-Kita-diena.jpg",
     "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8580",
@@ -437263,7 +436663,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Remis-Retro-Lekykla.jpg",
     "stock": 27,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8597",
@@ -437283,7 +436683,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/So1o-SLJ-Adata-per-Ugni.jpg",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8638",
@@ -437303,7 +436703,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Zilinskas-Kaminskaite-Balti-Marskineliai.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:8660",
@@ -437323,7 +436723,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Collaborative-Jazz-Septet.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9032",
@@ -437343,7 +436743,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/08/Eik-tu-baik-tu.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9069",
@@ -437382,7 +436782,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/09/Hansanova.jpg",
     "stock": 12,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9176",
@@ -437402,7 +436802,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/09/Twenty-Fingers-Duo-Orfejas-Euridike.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9187",
@@ -437422,7 +436822,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/09/Nivinskas.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9193",
@@ -437442,7 +436842,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/09/Dikvas.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9280",
@@ -437462,7 +436862,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/09/Andy-Abro.jpg",
     "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9314",
@@ -437501,7 +436901,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/09/Lapkricio-20-Orkestras.jpg",
     "stock": 18,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9733",
@@ -437540,7 +436940,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/10/Elnio-Rago-Miskas-Po-Oda.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9935",
@@ -437560,7 +436960,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/10/Egidijus-Sipavicius-Pedsakai.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:9937",
@@ -437580,7 +436980,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/10/Kutavicius-Vysniauskas-Neskaityti-Laiskai.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:10346",
@@ -437638,7 +437038,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Landsbergis-Horile-ir-Termonas.jpg",
     "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:10506",
@@ -437658,7 +437058,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Baltic-Balkan-Drumbacele.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:10746",
@@ -437678,7 +437078,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Requiem-Senos-Naujienos.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:10770",
@@ -437698,7 +437098,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Liudas-Mockunas-Petras-Geniusas-Jura-Miske.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:10874",
@@ -437718,7 +437118,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Jovani-Dazniai.jpg",
     "stock": 158,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:12587",
@@ -437738,7 +437138,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/12/Bovy-su-Marijonu.jpg",
     "stock": 165,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:12597",
@@ -437758,7 +437158,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/12/Marijonas-Mikutavicius-Saules-Vartai.jpg",
     "stock": 61,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:12728",
@@ -437778,7 +437178,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/12/Thundertale-Vakaras-Tylus.jpg",
     "stock": 11,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:13638",
@@ -437798,7 +437198,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2025/12/2-Donatai-juodas.png",
     "stock": 18,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14086",
@@ -437818,7 +437218,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Mykolaitis.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14305",
@@ -437838,7 +437238,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Agota-Zdanaviciute-Kristijonas-Lucinskas-Ukas.jpg",
     "stock": 19,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14324",
@@ -437858,7 +437258,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Dominykas-Digimas-Synaesthesis-Ciurlionis-Slowed-and-Reverb.jpg",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14395",
@@ -437878,7 +437278,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Black-Spikes-NIL.jpg",
     "stock": 31,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14406",
@@ -437898,7 +437298,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Marta-Finkelstein-Dear-Dear.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14463",
@@ -437918,7 +437318,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Arka.jpg",
     "stock": 112,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14525",
@@ -437938,7 +437338,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Requiem-Karas-ir-Taika.jpg",
     "stock": 4,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14528",
@@ -437958,7 +437358,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Requiem-Niekam-Nezinomi-Zmones.jpg",
     "stock": 4,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14563",
@@ -437978,7 +437378,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Despotin-Fam-Greicio.jpg",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14565",
@@ -437998,7 +437398,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/01/Pijus-Opera-Zuvo-Eteris.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14567",
@@ -438037,7 +437437,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Ieva-Dudaite-Sophie.jpg",
     "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14785",
@@ -438057,7 +437457,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Perfect-Nemesis-From-Trance-To-Dance.jpg",
     "stock": 22,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14803",
@@ -438077,7 +437477,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Romuald-Chaloin-Galiauskas-Algoritmija.jpg",
     "stock": 8,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14804",
@@ -438116,7 +437516,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Argo-Nezinomas-Argo-1.jpg",
     "stock": 28,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14910",
@@ -438136,7 +437536,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Argo-Post-Argo.jpg",
     "stock": 25,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14912",
@@ -438194,7 +437594,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Veronika-Povilioniene-Antologija-AB-Graziausios-Giesmes.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14919",
@@ -438214,7 +437614,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Veronika-Povilioniene-Antologija-CD-Su-Petru-VysniauskuDuetai.jpg",
     "stock": 19,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14920",
@@ -438234,7 +437634,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Veronika-Povilioniene-Antologija-EF-Akompanuoja-Orkestrai-Dainos-Uz-Lietuvos-Laisve.jpg",
     "stock": 19,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14921",
@@ -438254,7 +437654,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Veronika-Box.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:14922",
@@ -438274,7 +437674,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Skirmantas-Sasnauskas-Quartet-Saules-spalvu-nieks-nezino.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15014",
@@ -438294,7 +437694,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/GG-Gatves-Lyga.jpg",
     "stock": 25,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15024",
@@ -438314,7 +437714,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/Roe-Deers-Didysis-Ciurlys.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15061",
@@ -438334,7 +437734,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/02/LRT-Opus-Pilnatis-2.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15291",
@@ -438354,7 +437754,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Happyendless-Antologija.jpg",
     "stock": 2,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15315",
@@ -438374,7 +437774,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Lina-Stalyte-Vasaros-Naktys.jpg",
     "stock": 27,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15365",
@@ -438394,7 +437794,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Viktorija-ir-Vitrazas.jpg",
     "stock": 25,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15367",
@@ -438414,7 +437814,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Andrius-Kulikaustas-Bun-Tep.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15371",
@@ -438434,7 +437834,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Vytautas-Kernagis-Dainos-Teatras-BOX.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15417",
@@ -438454,7 +437854,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Jurate-ir-Kastytis.jpg",
     "stock": 104,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15517",
@@ -438474,7 +437874,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/RokasYan-Melodramos.jpg",
     "stock": 40,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15633",
@@ -438494,7 +437894,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/03/Liudni-Slibinai-Viskas-Netrukus-Baigsis.jpg",
     "stock": 17,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:15900",
@@ -438533,7 +437933,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/04/Leonidas-Niauronis-Svytejimas.jpg",
     "stock": 7,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:16178",
@@ -438553,7 +437953,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/04/Alina-Orlova-Live-At-Vilnius-Picture-Gallery.jpg",
     "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:16181",
@@ -438611,7 +438011,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/04/Sharmans-In-Person.jpg",
     "stock": 9,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:16575",
@@ -438631,7 +438031,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/04/Pijus-Inspired-Life.jpg",
     "stock": 290,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:16712",
@@ -438651,7 +438051,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/05/Galera.jpg",
     "stock": 61,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:16932",
@@ -438671,7 +438071,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/05/Atlanta.jpg",
     "stock": 4,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:16944",
@@ -438691,7 +438091,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/05/El-Mist-Identity.jpg",
     "stock": 3,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17127",
@@ -438711,7 +438111,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/05/G.K.G.-Bliuzo-Katinai.jpg",
     "stock": 14,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17176",
@@ -438731,7 +438131,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/Lazy-Diamond-Lingua.jpg",
     "stock": 16,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17255",
@@ -438751,7 +438151,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/Adas-Gecevicius-Aiste-Ciurlionyte-Ritmo-Piesinys.jpg",
     "stock": 48,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17274",
@@ -438771,7 +438171,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/GG-Sindikatas-Pikti-Ir-Nuozmus.jpg",
     "stock": 153,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17400",
@@ -438791,7 +438191,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/PETRAS-VYSNIAUSKAS-IR-TOMAS-KUTAVICIUS-Cia-Ir-Dabar-TEN-TOLI-I-NIEKUR.jpg",
     "stock": 16,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17402",
@@ -438811,7 +438211,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/PETRAS-GENIUSAS-IR-EGIDIJUS-BUOZIS-Cia-Ir-Dabar-ILGAI-LAUKTAS.jpg",
     "stock": 17,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17484",
@@ -438831,7 +438231,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/Karolis-Sarkus-XIDEA.jpg",
     "stock": 11,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17492",
@@ -438851,7 +438251,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/06/Thundertale-I-Kara-Jojo.jpg",
     "stock": 20,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17525",
@@ -438871,7 +438271,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/07/Dans-Turbulans-Sokiu-Turbulencija.jpg",
     "stock": 10,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17534",
@@ -438891,7 +438291,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/07/Liepa-Pradzia.jpg",
     "stock": 21,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17555",
@@ -438911,7 +438311,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/07/Kastetas-Bueno-Kasteto-Social-Club-Nouvelles.jpg",
     "stock": 25,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17556",
@@ -438931,7 +438331,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/07/Kastetas-Zerucio-Gatves-Byla.jpg",
     "stock": 20,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17860",
@@ -438951,7 +438351,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/08/A-Girdz.jpg",
     "stock": 23,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17914",
@@ -438971,7 +438371,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Siela-Tamsos-Pauksciai.png",
     "stock": 6,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17940",
@@ -438991,7 +438391,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Dmitrij-Golovanov-ir-Paula-Bagotyriute-Preparuotas-Dziazas.-Cia-Ir-Dabar.jpg",
     "stock": 20,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17991",
@@ -439011,7 +438411,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Kutavicius-Vysniauskas-Neskaityti-Laiskai-2.jpg",
     "stock": 20,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17992",
@@ -439031,7 +438431,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Giedrius-Gelgotas-Strazdiskasis.jpg",
     "stock": 19,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17995",
@@ -439051,7 +438451,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Diarchija-Pamatai.jpg",
     "stock": 17,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17996",
@@ -439071,7 +438471,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Data-Diem-Viskas-Pasikeis.jpg",
     "stock": 20,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:17997",
@@ -439091,7 +438491,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Amphibian-Songs-II-A-Soundscape-for-Futurity-Island.jpg",
     "stock": 24,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18041",
@@ -439111,7 +438511,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/RyRalio-DJs-The-Best-of-RyRalio-DJs-25-Years-of-House-Music.jpg",
     "stock": 154,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18099",
@@ -439131,7 +438531,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Akli-Teatras.jpg",
     "stock": 13,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18104",
@@ -439151,7 +438551,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/09/Lora-Kmieliauskaite-Dominykas-Digimas-Balta-Tamsa.jpg",
     "stock": 5,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18110",
@@ -439171,7 +438571,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/10/Natalija-Bunke-Norai.jpg",
     "stock": 30,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18232",
@@ -439191,7 +438591,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/10/Pikaso-Nebyliu-Namai.jpg",
     "stock": 272,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18242",
@@ -439211,7 +438611,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/10/Gytis-Ambrazevicius-ir-Grupe-Kantri-Sunus.jpg",
     "stock": 18,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18259",
@@ -439250,7 +438650,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Garbanotas-Vieta-ir-Laikas-Nesvarbu-ir-Uzsimerke-Susitiksim.jpg",
     "stock": 62,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18335",
@@ -439270,7 +438670,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Ledi-Ais-Mes-Siekiam-Zvaigzdziu.jpg",
     "stock": 36,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18338",
@@ -439290,7 +438690,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Rokas-Yan-Alkis.jpg",
     "stock": 31,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18476",
@@ -439310,7 +438710,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
     "stock": 11,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18641",
@@ -439330,7 +438730,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Fume-Matter.jpg",
     "stock": 18,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18670",
@@ -439350,7 +438750,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Jovani-Noriu-Sokt.jpg",
     "stock": 191,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18681",
@@ -439368,9 +438768,9 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/ten-walls-game-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Ten-Walls-Game.jpg",
-    "stock": 74,
+    "stock": 73,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "GreenLP:18824",
@@ -439390,7 +438790,7 @@
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sraiges-Efektas-Lobomatas.jpg",
     "stock": 28,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "stock_checked_at": "2026-12-17T07:31:10.598764+00:00"
+    "stock_checked_at": "2026-12-17T08:01:43.463999+00:00"
   },
   {
     "id": "LPManija:287",
@@ -443251,24 +442651,6 @@
     "source": "iMuzika",
     "url": "https://www.imuzika.lt/lp/55322-butkute-dzordana-labirintas-lp.html",
     "image": "https://www.imuzika.lt/11212-home_default/butkute-dzordana-labirintas-lp.webp",
-    "first_seen": "2026-12-11T11:55:06.842614+00:00"
-  },
-  {
-    "id": "iMuzika:55131",
-    "artist": "MANTAS JANKAVIČIUS",
-    "album": "VEIDAI 1LP",
-    "price": "35.00 €",
-    "price_value": 35.0,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "iMuzika",
-    "url": "https://www.imuzika.lt/lp/55131-jankavicius-mantas-veidai-1lp.html",
-    "image": "https://www.imuzika.lt/10848-home_default/jankavicius-mantas-veidai-1lp.webp",
     "first_seen": "2026-12-11T11:55:06.842614+00:00"
   },
   {
