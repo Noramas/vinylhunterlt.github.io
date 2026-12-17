@@ -74,5 +74,12 @@
     "name": "Muzika1.lt",
     "url": "https://muzika1.lt/collection/lithuanian-vinyl",
     "enabled": true
+  },
+  {
+    "name": "Suru Records",
+    "url": "https://www.suru.lt/suru-records/",
+    "enabled": true,
+    "country_group": "lt",
+    "type": "nauji"
   }
 ]
