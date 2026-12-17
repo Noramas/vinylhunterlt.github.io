@@ -203,6 +203,9 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "Suru Records":
+        from suru import check_suru
+        return check_suru(source)
     if source["name"] == "Muzika1.lt":
         from muzika1 import check_muzika1
         return check_muzika1(source)
