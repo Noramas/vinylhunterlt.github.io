@@ -456,14 +456,15 @@ def main():
     mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas", "Pasidaryk Pats Records", "Muzika1.lt"}
 
     import os
-    ppr_once = os.environ.get("PPR_FULL_ONCE") == "1"
+    once_shop = os.environ.get("FULL_IMPORT_SHOP") or ("Pasidaryk Pats Records" if os.environ.get("PPR_FULL_ONCE") == "1" else "")
+    ppr_once = bool(once_shop)
     tasks = []
     for source in load("sources.json", []):
         if not source.get("enabled"):
             continue
 
         name = source["name"]
-        if ppr_once and name != "Pasidaryk Pats Records":
+        if ppr_once and name != once_shop:
             continue
         if name == "Atlikėjų parduotuvės":
             from artists import SHOPS
