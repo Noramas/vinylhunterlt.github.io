@@ -1,0 +1,55 @@
+name: Suru Records catalogue test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/suru-probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: |
+          python - <<'PY'
+          import re,time
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urljoin,urlsplit
+          base='https://www.suru.lt'
+          agent='VinylHunterLT/0.5'
+          def fetch(url):
+              with urlopen(Request(url,headers={'User-Agent':agent}),timeout=30) as r:
+                  return r.read().decode('utf-8','replace')
+          rp=RobotFileParser()
+          try:
+              rules=fetch(base+'/robots.txt')
+              print('ROBOTS',rules)
+              rp.parse(rules.splitlines())
+          except HTTPError as e:
+              if e.code not in (404,410): raise
+              rp.parse([])
+          rate=rp.request_rate(agent)
+          delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          def page(url):
+              if not rp.can_fetch(agent,url): raise RuntimeError('Robots restriction')
+              time.sleep(delay)
+              return fetch(url)
+          url=base+'/suru-records/'
+          h=page(url)
+          print('PAGE',url,len(h))
+          links=[]
+          for href,label in re.findall(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',h,re.S|re.I):
+              label=re.sub('<[^>]+>',' ',label).strip()
+              u=urljoin(url,href)
+              if re.search(r'vinil|vinyl|record|plokštel|lietuvi|shop|produkt|\bLP\b|page/',href+' '+label,re.I):
+                  print('LINK',u,label[:160])
+                  if u not in links and urlsplit(u).hostname in ('suru.lt','www.suru.lt') and u!=url: links.append(u)
+          for u in [url]+links[:3]:
+              if u!=url: h=page(u)
+              print('DETAIL',u,len(h))
+              for m in list(re.finditer(r'(?i)<(?:li|article|div)[^>]*class=["\'][^"\']*(?:product-card|product-item|product-type|type-product|product-grid|product-thumb)|pagination|application/ld\+json|add_to_cart|out-of-stock',h))[:15]:
+                  print(h[max(0,m.start()-80):m.start()+4500].replace('\n',' '))
+          PY
