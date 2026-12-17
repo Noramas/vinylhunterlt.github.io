@@ -1,0 +1,40 @@
+name: Analytics connection test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/analytics-probe.yml'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: google-github-actions/auth@v3
+        id: auth
+        with:
+          workload_identity_provider: projects/1063814342393/locations/global/workloadIdentityPools/github-actions/providers/github
+          service_account: vinil-analytics@vinil-lt-analytics.iam.gserviceaccount.com
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/analytics.readonly
+          create_credentials_file: false
+      - name: Test Analytics read access
+        env:
+          TOKEN: ${{ steps.auth.outputs.access_token }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, urllib.error
+          url = 'https://analyticsdata.googleapis.com/v1beta/properties/570365311:runReport'
+          body = {'dateRanges':[{'startDate':'7daysAgo','endDate':'today'}],'metrics':[{'name':'eventCount'}],'limit':1}
+          req = urllib.request.Request(url, data=json.dumps(body).encode(), headers={'Authorization':'Bearer '+os.environ['TOKEN'],'Content-Type':'application/json'})
+          try:
+              with urllib.request.urlopen(req, timeout=30) as r:
+                  print('Analytics API HTTP', r.status)
+                  print('Read access confirmed')
+          except urllib.error.HTTPError as e:
+              print('Analytics API HTTP', e.code)
+              print(e.read().decode())
+              raise SystemExit(1)
+          PY
