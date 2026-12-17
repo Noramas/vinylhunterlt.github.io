@@ -64,5 +64,10 @@
     "name": "CDholikas",
     "url": "https://cdholikas.lt/",
     "enabled": true
+  },
+  {
+    "name": "Pasidaryk Pats Records",
+    "url": "https://pasidarykpatsrecords.lt/vietiniai",
+    "enabled": true
   }
 ]
