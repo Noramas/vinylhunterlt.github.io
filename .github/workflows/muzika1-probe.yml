@@ -50,6 +50,12 @@ jobs:
           for url in [base+'/collection/lithuanian-vinyl',base+'/shop']:
               h=page(url)
               print('PAGE',url,len(h))
-              for m in list(re.finditer(r'(?i)<form[^>]*oe_product|<form[^>]*o_wsale|pagination|/shop/category/|/shop/page/|/collection/|rel="next"',h))[:45]:
-                  print(h[max(0,m.start()-80):m.start()+1800].replace('\n',' '))
+              cards=re.findall(r'<form\b[^>]*class="[^"]*oe_product_cart[^"]*"[^>]*>.*?</form>',h,re.S)
+              print('COUNT',len(cards))
+              for card in cards[:3]:
+                  print('CARD',re.sub(r'<input[^>]*csrf_token[^>]*>','',card).replace('\n',' ')[:18000])
+              for href,label in re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>',h,re.S):
+                  if re.search(r'/page/|[?&]page=',href): print('PAGER',href,re.sub('<[^>]+>',' ',label).strip())
+              for m in list(re.finditer(r'(?i)pagination|load.more|infinite|produktų|prekių',h))[-15:]:
+                  print('META',h[max(0,m.start()-80):m.start()+350].replace('\n',' '))
           PY
