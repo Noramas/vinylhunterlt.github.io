@@ -146,6 +146,15 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 .stock-count{font-size:12px;color:inherit;margin:3px 0;overflow-wrap:anywhere}
 .stock-panel{background:#191919eF;border:1px solid #665437;border-radius:14px;padding:16px;margin:12px 0}.stock-entry{border-top:1px solid #39342c;padding:14px 0;display:grid;grid-template-columns:85px 1fr minmax(150px,1fr);gap:14px;align-items:center}.stock-entry .cover{width:85px;height:85px}.stock-entry svg{width:100%;max-width:330px}.stock-entry button{margin-top:8px}.stock-entry small{display:block}.stock-entry .price{font-size:20px}@media(max-width:600px){.stock-entry{grid-template-columns:65px 1fr}.stock-entry .cover{width:65px;height:65px}.stock-entry .stock-chart{grid-column:1/-1}}[hidden]{display:none!important}
 .footer-contact{max-width:760px;margin:0 auto 18px;padding:18px;border:1px solid #554632;border-radius:12px;background:#1c1c1c;color:#ccc;font-size:14px;line-height:1.6}.footer-contact a,.footer-contact summary{color:#dfb875}.footer-contact summary{cursor:pointer;font-weight:bold}.footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:12px}.footer-contact details p{text-align:left}.footer-contact details{margin:8px 0}
+
+.catalog-layout{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:12px;align-items:start}.catalog-content{min-width:0}
+.weekly-top{position:sticky;top:66px;background:#191919ed;border:1px solid #665437;border-radius:12px;padding:8px;min-width:0}
+.weekly-top h2{font-size:13px;color:#dfb875;text-align:center;margin:4px 0 8px}.weekly-top-note{font-size:10px;color:#aaa;text-align:center;margin:0 0 8px}
+.top-card{display:flex;flex-direction:column;align-items:center;width:100%;white-space:normal;text-align:center;padding:7px;margin:0 0 6px;border:1px solid #39342c;border-radius:8px;background:#242424;gap:3px;overflow-wrap:anywhere}.top-card:hover{border-color:#dfb875}.top-card .cover{width:90px;height:90px;object-fit:contain}.top-card strong{font-size:12px}.top-card small{font-size:11px}.top-card .top-price{color:#dfb875;font-size:12px;font-weight:bold}
+#results.grid-view{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.grid-view .record{padding:7px;gap:5px;border-radius:10px}.grid-view .info h3{font-size:14px;margin:4px 0}.grid-view .info p{font-size:12px;margin:3px 0}.grid-view .price{font-size:18px;margin:4px 0}.grid-view .tag{font-size:10px;padding:3px 4px}.grid-view .link{font-size:11px;padding:7px 4px;margin-top:6px}.grid-view .record-action{display:block;width:100%}
+@media(min-width:850px){#results:not(.grid-view) .cover{width:105px;height:105px}#results:not(.grid-view) .record{gap:10px;padding:10px}#results:not(.grid-view) .info{grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,.9fr);gap:8px}#results:not(.grid-view) .record-action .link{font-size:12px;padding:8px 5px;overflow-wrap:anywhere}}
+@media(max-width:850px){.catalog-layout{display:flex;flex-direction:column;gap:8px}.catalog-content{width:100%;order:2}.weekly-top{position:static;width:100%;order:1}.top-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.top-card{margin:0}.top-card .cover{width:65px;height:65px}}
+@media(max-width:600px){#results.grid-view{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}
 </style>
 <script>
 (function(){
@@ -207,8 +216,8 @@ document.addEventListener("DOMContentLoaded",init);
 <div class="shop-popup"><label><input id="allShops" type="checkbox" checked onchange="toggleAllShops(this.checked)"> <span data-i18n="Visos parduotuvės">Visos parduotuvės</span></label>
 <div id="shopOptions"></div></div></details></div>
 <div class="viewbar"><p id="count"></p><p id="status" data-i18n="Kraunami duomenys...">Kraunami duomenys...</p></div>
-<section id="stockPanel" class="stock-panel" hidden></section><div id="results"></div>
-<button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button>
+<section id="stockPanel" class="stock-panel" hidden></section><div class="catalog-layout" id="catalogLayout"><div class="catalog-content"><div id="results"></div>
+<button id="more" style="width:100%;margin:12px 0" hidden data-i18n="Rodyti daugiau">Rodyti daugiau</button></div><aside class="weekly-top" id="weeklyTop" hidden><h2 data-i18n="Savaitės TOP 3">Savaitės TOP 3</h2><p class="weekly-top-note" data-i18n="Redakcijos atranka">Redakcijos atranka</p><div class="top-items" id="topItems"></div></aside></div>
 
 </main>
 
@@ -361,7 +370,19 @@ function offerCount(r){return offerCounts.get(JSON.stringify([artistKey(r),album
 let filteredItems=[];
 let shown=0;
 const PAGE_SIZE=50;
+Object.assign(translations,{"Savaitės TOP 3":"Weekly TOP 3","Redakcijos atranka":"Editor's picks"});
+const weeklyPicks=[["SEL","tarp tavęs ir manęs"],["Lemon Joy","beprotiška ir keista"],["Lilas ir Innomine","2009"]];
+function renderWeeklyTop(){
+const panel=document.getElementById("weeklyTop"),layout=document.getElementById("catalogLayout");
+layout.hidden=stockMode;
+const picks=weeklyPicks.map(([artist,album])=>records.filter(r=>r.type==="nauji"&&normalizeSearch(r.artist)===normalizeSearch(artist)&&normalizeSearch(r.album).includes(normalizeSearch(album))&&safeUrl(r.url)&&Number.isFinite(price(r))&&price(r)>0).sort((a,b)=>price(a)-price(b))[0]).filter(Boolean);
+panel.hidden=stockMode||favoritesOnly||!picks.length;
+layout.style.gridTemplateColumns=panel.hidden?"minmax(0,1fr)":"";
+document.getElementById("topItems").innerHTML=picks.map(r=>'<button type="button" class="top-card" data-top-id="'+safe(r.id)+'">'+albumCover(r)+'<strong>'+safe(r.artist)+'</strong><small>'+safe(r.album)+'</small><span class="top-price">'+safe(r.price)+'</span></button>').join("");
+}
+document.getElementById("topItems").addEventListener("click",e=>{const b=e.target.closest("[data-top-id]");if(!b)return;const r=records.find(x=>String(x.id)===b.dataset.topId);if(r){vhAlbumEvent("weekly_top_click",r);openAlbum(String(r.id));}});
 function render(){
+renderWeeklyTop();
 if(stockMode){renderStock();return;}
 document.getElementById("stockPanel").hidden=true;document.getElementById("results").hidden=false;document.getElementById("stockButton").classList.remove("active");
 const q=normalizeSearch(document.getElementById("search").value);
