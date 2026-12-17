@@ -452,12 +452,16 @@ def main():
     night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
     mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas", "Pasidaryk Pats Records"}
 
+    import os
+    ppr_once = os.environ.get("PPR_FULL_ONCE") == "1"
     tasks = []
     for source in load("sources.json", []):
         if not source.get("enabled"):
             continue
 
         name = source["name"]
+        if ppr_once and name != "Pasidaryk Pats Records":
+            continue
         if name == "Atlikėjų parduotuvės":
             from artists import SHOPS
             for seller, artist, start in SHOPS:
@@ -469,7 +473,7 @@ def main():
                 source_attempts[key] = now
                 tasks.append(({**source, "artist_shop": start, "artist_filter": artist, "seller_filter": seller}, False, 900))
             continue
-        full = night and name in mixed | {"Vinilai.eu"}
+        full = (night or ppr_once) and name in mixed | {"Vinilai.eu"}
         lt_only = (name in mixed and not full) or name == "Vinylomania"
         if name == "Vinilai.eu" and not night:
             skipped.append(name)
@@ -562,6 +566,8 @@ def main():
                 "error": str(error)
             })
 
+    if ppr_once and errors:
+        raise RuntimeError(str(errors))
     print("Corrected Lithuanian classifications:", classify_lithuanian(records, previous, history))
     final_records = sorted(
         records.values(),
