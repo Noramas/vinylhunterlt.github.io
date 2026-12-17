@@ -155,6 +155,7 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 @media(min-width:850px){#results:not(.grid-view) .cover{width:105px;height:105px}#results:not(.grid-view) .record{gap:10px;padding:10px}#results:not(.grid-view) .info{grid-template-columns:minmax(0,1.4fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,.9fr);gap:8px}#results:not(.grid-view) .record-action .link{font-size:12px;padding:8px 5px;overflow-wrap:anywhere}}
 @media(max-width:850px){.catalog-layout{display:flex;flex-direction:column;gap:8px}.catalog-content{width:100%;order:2}.weekly-top{position:static;width:100%;order:1}.top-items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.top-card{margin:0}.top-card .cover{width:65px;height:65px}}
 @media(max-width:600px){#results.grid-view{grid-template-columns:repeat(auto-fill,minmax(125px,1fr))}}
+.fresh-tag{color:#a7e7b6;background:#203b2a;font-weight:700;letter-spacing:.3px}
 </style>
 <script>
 (function(){
@@ -325,6 +326,7 @@ return Number(r.price_value ??
 parseFloat(String(r.price).replace(",",".")));
 }
 
+Object.assign(translations,{"NAUJA":"NEW","Aptikta per paskutines 24 valandas":"Found in the last 24 hours"});
 function isRecent(r){
 const age=Date.now()-Date.parse(r.first_seen);
 return age>=0 && age<86400000;
@@ -357,7 +359,7 @@ offers.sort((a,b)=>price(a)-price(b));
 const groups=new Map();for(const x of sameArtist){const k=albumKey(x);if(!k||k===key)continue;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x);}
 const money=x=>price(x).toLocaleString(lang==="en"?"en-GB":"lt-LT",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
 document.getElementById("closeAlbum").setAttribute("aria-label",t("Uždaryti"));
-document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p></div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
+document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p>${Number.isFinite(Date.parse(x.first_seen))?`<p><small>${t("Aptikta: ")}${safe(new Date(x.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))}</small></p>`:""}</div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
 if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
 }
 Object.assign(translations,{"Likutis: ":"Stock: ","Pigiausio pasiūlymo likutis: ":"Lowest-price offer stock: "," vnt.":" units"});
@@ -479,10 +481,7 @@ ${r.sleeve_condition?`
 ${r.record_label?`
 <p><small>${safe(r.record_label)}</small></p>`:""}
 
-${r.first_seen?`
-<p><small>${t("Aptikta: ")}${
-safe(new Date(r.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))
-}</small></p>`:""}
+${isRecent(r)?`<span class="tag fresh-tag" title="${t("Aptikta per paskutines 24 valandas")}">${t("NAUJA")}</span>`:""}
 
 </div><div class="record-action">${safeUrl(r.url)?`
 <a class="link" href="${safeUrl(r.url)}"
