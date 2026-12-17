@@ -69,5 +69,10 @@
     "name": "Pasidaryk Pats Records",
     "url": "https://pasidarykpatsrecords.lt/vietiniai",
     "enabled": true
+  },
+  {
+    "name": "Muzika1.lt",
+    "url": "https://muzika1.lt/collection/lithuanian-vinyl",
+    "enabled": true
   }
 ]
