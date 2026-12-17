@@ -47,9 +47,12 @@ jobs:
               if re.search(r'vinil|vinyl|record|plokštel|lietuvi|shop|produkt|\bLP\b|page/',href+' '+label,re.I):
                   print('LINK',u,label[:160])
                   if u not in links and urlsplit(u).hostname in ('suru.lt','www.suru.lt') and u!=url: links.append(u)
-          for u in [url]+links[:3]:
-              if u!=url: h=page(u)
-              print('DETAIL',u,len(h))
-              for m in list(re.finditer(r'(?i)<(?:li|article|div)[^>]*class=["\'][^"\']*(?:product-card|product-item|product-type|type-product|product-grid|product-thumb)|pagination|application/ld\+json|add_to_cart|out-of-stock',h))[:15]:
-                  print(h[max(0,m.start()-80):m.start()+4500].replace('\n',' '))
+          products=list(dict.fromkeys(u for u in links if '/product/' in u and not urlsplit(u).query))
+          print('PRODUCTS',products)
+          for m in re.finditer(r'<a\b[^>]*href=["\'][^"\']*/product/[^"\']+["\']',h,re.I):
+              print('CARD',h[max(0,m.start()-350):m.start()+2500].replace('\n',' '))
+          for u in products[:2]:
+              h=page(u)
+              for m in re.finditer(r'<script[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',h,re.S):
+                  print('JSONLD',m.group(1)[:15000])
           PY
