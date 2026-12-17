@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-17T10:13:24.817826+00:00",
+  "last_check": "2026-12-17T10:31:02.144231+00:00",
   "total_records": 23089,
-  "new_records": 36,
+  "new_records": 0,
   "lithuanian_records": 1517,
   "checked_sources": [
     "Vinilo namai",
@@ -25,15 +25,15 @@
     "Muzikumas": "2026-12-14T09:31:04.646142+00:00",
     "Atlikėjų parduotuvės": "2026-12-14T11:30:55.373866+00:00",
     "Atlikėjų parduotuvės:lt": "2026-12-16T06:25:24.552998+00:00",
-    "Vinilo namai:lt": "2026-12-17T10:13:24.817826+00:00",
-    "Vinilo zona:lt": "2026-12-17T10:13:24.817826+00:00",
-    "iMuzika:lt": "2026-12-17T10:13:24.817826+00:00",
-    "LPManija:lt": "2026-12-17T10:13:24.817826+00:00",
-    "GreenLP:lt": "2026-12-17T10:13:24.817826+00:00",
-    "Vinyloteka:lt": "2026-12-17T10:13:24.817826+00:00",
-    "Muzikumas:lt": "2026-12-17T10:13:24.817826+00:00",
-    "Vinylomania:lt": "2026-12-17T10:13:24.817826+00:00",
-    "CDholikas:lt": "2026-12-17T10:13:24.817826+00:00",
+    "Vinilo namai:lt": "2026-12-17T10:31:02.144231+00:00",
+    "Vinilo zona:lt": "2026-12-17T10:31:02.144231+00:00",
+    "iMuzika:lt": "2026-12-17T10:31:02.144231+00:00",
+    "LPManija:lt": "2026-12-17T10:31:02.144231+00:00",
+    "GreenLP:lt": "2026-12-17T10:31:02.144231+00:00",
+    "Vinyloteka:lt": "2026-12-17T10:31:02.144231+00:00",
+    "Muzikumas:lt": "2026-12-17T10:31:02.144231+00:00",
+    "Vinylomania:lt": "2026-12-17T10:31:02.144231+00:00",
+    "CDholikas:lt": "2026-12-17T10:31:02.144231+00:00",
     "Vinilo namai:full": "2026-12-16T22:01:31.143108+00:00",
     "Vinilo zona:full": "2026-12-16T22:01:31.143108+00:00",
     "iMuzika:full": "2026-12-16T22:01:31.143108+00:00",
@@ -47,7 +47,7 @@
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/baltic-balkan/": "2026-12-17T09:31:02.502876+00:00",
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/happyendless/": "2026-12-17T09:31:02.502876+00:00",
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/shwr/": "2026-12-17T09:31:02.502876+00:00",
-    "Pasidaryk Pats Records:lt": "2026-12-17T10:13:24.817826+00:00"
+    "Pasidaryk Pats Records:lt": "2026-12-17T10:31:02.144231+00:00"
   },
   "skipped_sources": [
     "Atlikėjų parduotuvės – G&G Sindikatas",
