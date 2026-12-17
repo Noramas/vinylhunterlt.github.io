@@ -2299,139 +2299,173 @@
   },
   "GreenLP:38": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:91": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:95": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:97": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:101": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:103": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:107": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:487": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "150.00 €"
+    "price": "150.00 €",
+    "country_group": "lt"
   },
   "GreenLP:964": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "60.00 €"
+    "price": "60.00 €",
+    "country_group": "lt"
   },
   "GreenLP:968": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "45.00 €"
+    "price": "45.00 €",
+    "country_group": "lt"
   },
   "GreenLP:977": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "50.00 €"
+    "price": "50.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1025": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1042": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1043": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1052": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1054": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1297": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1397": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1422": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1427": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1551": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1554": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1556": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1590": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1598": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1601": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1620": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1674": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "70.00 €"
+    "price": "70.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1704": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1705": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1721": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1870": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1921": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1977": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:1998": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
@@ -2439,395 +2473,493 @@
   },
   "GreenLP:2012": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2035": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2051": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2053": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "20.00 €"
+    "price": "20.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2066": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2072": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2131": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2133": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2134": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2161": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "50.00 €"
+    "price": "50.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2169": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2180": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "15.00 €"
+    "price": "15.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2182": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2184": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2222": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2234": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2248": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2249": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "55.00 €"
+    "price": "55.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2254": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "32.00 €"
+    "price": "32.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2283": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2294": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2300": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2307": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2309": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2737": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2745": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2847": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:2902": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "20.00 €"
+    "price": "20.00 €",
+    "country_group": "lt"
   },
   "GreenLP:3930": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:3936": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4021": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4044": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "60.00 €"
+    "price": "60.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4047": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4049": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4050": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00–40.00 €"
+    "price": "26.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4053": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4084": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00–40.00 €"
+    "price": "26.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4562": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4585": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4595": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "45.00 €"
+    "price": "45.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4611": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4677": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4697": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4699": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "39.00 €"
+    "price": "39.00 €",
+    "country_group": "lt"
   },
   "GreenLP:4712": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5338": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5527": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5559": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "100.00 €"
+    "price": "100.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5561": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5590": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5592": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:5609": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:6754": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "55.00 €"
+    "price": "55.00 €",
+    "country_group": "lt"
   },
   "GreenLP:6785": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7003": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "20.00 €"
+    "price": "20.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7026": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7028": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7030": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7130": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7181": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7313": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "45.00 €"
+    "price": "45.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7317": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "39.00 €"
+    "price": "39.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7451": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7486": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7659": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:7987": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8325": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8542": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8573": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8575": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8578": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8580": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "33.00 €"
+    "price": "33.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8597": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8638": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:8660": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9032": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9069": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9174": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9176": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9187": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9193": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9280": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9314": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "10.00–40.00 €"
+    "price": "10.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9333": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9733": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "15.00–35.00 €"
+    "price": "15.00–35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9890": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9935": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:9937": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10346": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00–40.00 €"
+    "price": "30.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10372": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00–40.00 €"
+    "price": "30.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10404": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10506": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "22.00 €"
+    "price": "22.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10746": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10770": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:10874": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:12587": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:12597": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:12728": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:13047": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
@@ -2835,39 +2967,48 @@
   },
   "GreenLP:13638": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14086": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14305": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14324": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14395": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "45.00 €"
+    "price": "45.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14406": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14463": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14525": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14528": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14560": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
@@ -2875,31 +3016,38 @@
   },
   "GreenLP:14563": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14565": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14567": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14715": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14785": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14803": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14804": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14807": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
@@ -2907,107 +3055,133 @@
   },
   "GreenLP:14909": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14910": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14912": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14915": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14918": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14919": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14920": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14921": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "80.00 €"
+    "price": "80.00 €",
+    "country_group": "lt"
   },
   "GreenLP:14922": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15014": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15024": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "39.00 €"
+    "price": "39.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15061": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15291": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "50.00 €"
+    "price": "50.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15315": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15365": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15367": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "100.00 €"
+    "price": "100.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15371": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "150.00 €"
+    "price": "150.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15417": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "60.00 €"
+    "price": "60.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15517": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15633": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15900": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00–40.00 €"
+    "price": "30.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:15953": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16178": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16181": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00 €"
+    "price": "26.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16464": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "45.00 €"
+    "price": "45.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16527": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16533": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
@@ -3015,115 +3189,143 @@
   },
   "GreenLP:16575": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16712": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16932": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:16944": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17127": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17176": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17255": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17274": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17400": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17402": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17484": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17492": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17525": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17534": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17555": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17556": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17860": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17914": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17940": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17991": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17992": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17995": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17996": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:17997": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18041": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18099": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "50.00 €"
+    "price": "50.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18104": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18110": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18124": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
@@ -3131,47 +3333,58 @@
   },
   "GreenLP:18232": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "35.00 €"
+    "price": "35.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18242": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "25.00 €"
+    "price": "25.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18259": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "26.00–40.00 €"
+    "price": "26.00–40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18321": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18335": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18338": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18476": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18641": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "80.00 €"
+    "price": "80.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18670": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18681": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "40.00 €"
+    "price": "40.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18824": {
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
-    "price": "30.00 €"
+    "price": "30.00 €",
+    "country_group": "lt"
   },
   "Vinilo zona:982": {
     "first_seen": "2026-12-12T14:14:07.780430+00:00",
@@ -91631,11 +91844,13 @@
   },
   "GreenLP:18875": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "35.00–60.00 €"
+    "price": "35.00–60.00 €",
+    "country_group": "lt"
   },
   "GreenLP:18880": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
-    "price": "50.00–75.00 €"
+    "price": "50.00–75.00 €",
+    "country_group": "lt"
   },
   "Vinyloteka:138062": {
     "first_seen": "2026-12-14T22:01:06.269047+00:00",
@@ -94571,7 +94786,8 @@
   },
   "GreenLP:18958": {
     "first_seen": "2026-12-15T16:31:01.163082+00:00",
-    "price": "90.00 €"
+    "price": "90.00 €",
+    "country_group": "lt"
   },
   "Vinilo namai:https://vinilonamai.lt/?product=solo-ansamblis-olos": {
     "first_seen": "2026-12-15T20:23:33.285972+00:00",
@@ -110118,5 +110334,50 @@
     "first_seen": "2026-12-17T11:18:07.001873+00:00",
     "price": "49.49 €",
     "country_group": "foreign"
+  },
+  "Suru Records:101731": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "30.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:104420": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "100.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:103917": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "30.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:103556": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "30.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:102855": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "25.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:102485": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "25.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:101845": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "22.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:102226": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "25.00 €",
+    "country_group": "lt"
+  },
+  "Suru Records:104573": {
+    "first_seen": "2026-12-17T14:31:09.580077+00:00",
+    "price": "40.00 €",
+    "country_group": "lt"
   }
 }
