@@ -1,18 +1,9 @@
 {
-  "last_check": "2026-12-17T10:31:02.144231+00:00",
-  "total_records": 23089,
-  "new_records": 0,
-  "lithuanian_records": 1517,
+  "last_check": "2026-12-17T10:38:56.199896+00:00",
+  "total_records": 23709,
+  "new_records": 620,
+  "lithuanian_records": 1519,
   "checked_sources": [
-    "Vinilo namai",
-    "Vinilo zona",
-    "iMuzika",
-    "LPManija",
-    "GreenLP",
-    "Vinyloteka",
-    "Muzikumas",
-    "Vinylomania",
-    "CDholikas",
     "Pasidaryk Pats Records"
   ],
   "source_attempts": {
@@ -47,17 +38,10 @@
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/baltic-balkan/": "2026-12-17T09:31:02.502876+00:00",
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/happyendless/": "2026-12-17T09:31:02.502876+00:00",
     "Atlikėjų parduotuvės:https://www.muzikosherojai.lt/shwr/": "2026-12-17T09:31:02.502876+00:00",
-    "Pasidaryk Pats Records:lt": "2026-12-17T10:31:02.144231+00:00"
+    "Pasidaryk Pats Records:lt": "2026-12-17T10:31:02.144231+00:00",
+    "Pasidaryk Pats Records:full": "2026-12-17T10:38:56.199896+00:00"
   },
-  "skipped_sources": [
-    "Atlikėjų parduotuvės – G&G Sindikatas",
-    "Atlikėjų parduotuvės – Kastetas",
-    "Atlikėjų parduotuvės – Giedrė",
-    "Atlikėjų parduotuvės – Baltic Balkan",
-    "Atlikėjų parduotuvės – Happyendless",
-    "Atlikėjų parduotuvės – SHWR",
-    "Vinilai.eu"
-  ],
+  "skipped_sources": [],
   "errors": [],
   "mode": "live"
 }
