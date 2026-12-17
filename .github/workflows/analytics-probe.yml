@@ -12,6 +12,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Inspect OIDC identity claims (no token output)
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request, base64
+          req = urllib.request.Request(os.environ['ACTIONS_ID_TOKEN_REQUEST_URL'], headers={'Authorization':'Bearer '+os.environ['ACTIONS_ID_TOKEN_REQUEST_TOKEN']})
+          with urllib.request.urlopen(req, timeout=20) as r:
+              token = json.load(r)['value']
+          part = token.split('.')[1]
+          claims = json.loads(base64.urlsafe_b64decode(part + '=' * (-len(part) % 4)))
+          for key in ('sub','repository','repository_id','repository_owner_id','ref','iss'):
+              print(key, '=', json.dumps(claims.get(key)))
+          PY
       - uses: google-github-actions/auth@v3
         id: auth
         with:
