@@ -407,6 +407,33 @@ def run_isolated(source, lt_only, limit):
             raise RuntimeError(data["error"])
         return data["records"]
 
+def artist_key(value):
+    import unicodedata
+    value = unicodedata.normalize("NFKD", str(value or "").casefold())
+    return "".join(c for c in value if c.isalnum() and not unicodedata.combining(c))
+
+# Explicitly verified Lithuanian artists; exact normalized names only.
+LT_ARTISTS = {"sel", "natalijabunke", "akli", "lilasirinnomine"}
+
+def classify_lithuanian(records, previous, history):
+    known = LT_ARTISTS | {
+        artist_key(r.get("artist")) for r in list(previous.values()) + list(records.values())
+        if r.get("country_group") == "lt"
+    }
+    known -= {"", "various", "variousartists", "va", "unknown", "nezinomas", "ivairusatlikejai", "soundtrack"}
+    changed = 0
+    for key, r in records.items():
+        if r.get("country_group") == "foreign" and (
+            artist_key(r.get("artist")) in known
+            or previous.get(key, {}).get("country_group") == "lt"
+            or history.get(key, {}).get("country_group") == "lt"
+        ):
+            r["country_group"] = "lt"
+            changed += 1
+        if r.get("country_group") == "lt":
+            history.setdefault(key, {})["country_group"] = "lt"
+    return changed
+
 def main():
     now = datetime.now(timezone.utc).isoformat()
     old = load("records.json", [])
@@ -516,7 +543,8 @@ def main():
 
                 history[key] = {
                     "first_seen": record["first_seen"],
-                    "price": record["price"]
+                    "price": record["price"],
+                    "country_group": "lt" if known.get("country_group") == "lt" or prior.get("country_group") == "lt" or record.get("country_group") == "lt" else record.get("country_group")
                 }
 
                 if record.get("source") == "GreenLP" and type(record.get("stock")) is int and not record.get("stock_stale"):
@@ -531,6 +559,7 @@ def main():
                 "error": str(error)
             })
 
+    print("Corrected Lithuanian classifications:", classify_lithuanian(records, previous, history))
     final_records = sorted(
         records.values(),
         key=lambda r: r.get("first_seen", ""),
