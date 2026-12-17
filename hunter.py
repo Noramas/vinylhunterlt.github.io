@@ -203,6 +203,9 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "Pasidaryk Pats Records":
+        from pasidarykpats import check_ppr
+        return check_ppr(source)
     if source["name"] == "CDholikas":
         from cdholikas import check_cdholikas
         return check_cdholikas(source)
@@ -447,7 +450,7 @@ def main():
     source_attempts = load("status.json", {}).get("source_attempts", {})
     skipped = []
     night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
-    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas"}
+    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas", "Pasidaryk Pats Records"}
 
     tasks = []
     for source in load("sources.json", []):
