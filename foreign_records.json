@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-15T01:03:10.501368+00:00",
+  "last_check": "2026-12-17T01:03:16.603462+00:00",
   "total_records": 2143,
-  "new_records": 3,
+  "new_records": 5,
   "discounted_records": 0,
   "records": [
     {
@@ -191,25 +191,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/tony-bennett-snowfall-the-tony-bennett-christmas-album-xmas-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/tony-bennett-snowfall-christmas-album-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:382",
-      "artist": "Andrea Bocelli",
-      "album": "My Christmas [Xmas] (2LP) vinilinės plokštelės – vinilai",
-      "price": "30.60 €",
-      "price_value": 30.6,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2015",
-      "record_label": "Sugar / Universal Music Group International / Almud – 0602547193636",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/andrea-bocelli-my-christmas-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/andrea-bocelli-my-christmas-1-viniline-plokstele.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
     },
@@ -3593,6 +3574,25 @@
       "url": "https://www.lpmanija.lt/produktas/magnum-magnum-ii-2022-reissue-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/10/magnum-magnum-ii-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:2566",
+      "artist": "Sade",
+      "album": "The Best Of (Reissue) (2LP)",
+      "price": "37.40 €",
+      "price_value": 37.4,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2016",
+      "record_label": "Sony Music / Epic – 88875180591",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/sade-the-best-of-reissue-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/12/sade-the-best-of-1.webp",
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
       "previous_price": null
     },
     {
@@ -8441,25 +8441,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:13734",
-      "artist": "The Prodigy",
-      "album": "Music For The Jilted Generation (Reissue Repress) (2LP) vinilinės plokštelės – vinilai",
-      "price": "36.55 €",
-      "price_value": 36.55,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2008",
-      "record_label": "XL Recordings – XLLP 114",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/the-prodigy-music-for-the-jilted-generation-reissue-repress-2lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2023/07/the-prodigy-music-for-the-jilted-generation-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:13812",
       "artist": "Tool",
       "album": "Undertow (Reissue) (2LP)",
@@ -8481,7 +8462,7 @@
     {
       "id": "LPManija:13831",
       "artist": "De-Phazz",
-      "album": "Live In Vilnius (Limited Edition) (LP) vinilinės plokštelės – vinilai",
+      "album": "Live In Vilnius (Limited Edition) (LP)",
       "price": "42.50 €",
       "price_value": 42.5,
       "type": "nauji",
@@ -13966,25 +13947,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/shocking-blue-shocking-blue-limited-edition-numbered-remastered-blue-vinyl-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2024/06/shocking-blue-shocking-blue-blue-1-viniline-plokstele.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:23408",
-      "artist": "Avril Lavigne",
-      "album": "Greatest Hits (Neon Green Vinyl) (2LP)",
-      "price": "37.40 €",
-      "price_value": 37.4,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Legacy / Sony Music – 19802803281",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/avril-lavigne-greatest-hits-neon-green-vinyl-2lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2024/06/avril-lavigne-greatest-hits-neon-green-1-viniline-plokstele.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
     },
@@ -26488,6 +26450,25 @@
       "url": "https://www.lpmanija.lt/produktas/depeche-mode-memento-mori-limited-edition-red-opaque-vinyl-2lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2025/09/depeche-mode-memento-mori-red-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:34030",
+      "artist": "Vangelis",
+      "album": "1492: Conquest Of Paradise (OST) (Limited Edition Yellow Flame Vinyl) (2LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2025",
+      "record_label": "EastWest – 5021732529404",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/vangelis-1492-conquest-of-paradise-ost-limited-edition-yellow-flame-vinyl-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/09/vangelis-1492-conquest-of-paradise-ost-yellow-flame-1.webp",
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
       "previous_price": null
     },
     {
@@ -39943,25 +39924,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:42558",
-      "artist": "Roxette",
-      "album": "Look Sharp! (Reissue 40th Anniversary Limited Edition Gold Vinyl) (LP)",
-      "price": "31.45 €",
-      "price_value": 31.45,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Parlophone / Warner Music Sweden – 0827568019134",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/roxette-look-sharp-reissue-40th-anniversary-limited-edition-gold-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/roxette-look-sharp-gold-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:42566",
       "artist": "Secret Service",
       "album": "Oh Susie (Reissue Collector’s Edition Yellow Vinyl) (LP)",
@@ -40015,25 +39977,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/dust-hard-attack-reissue-limited-edition-blue-vinyl-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/dust-hard-attack-blue-1.webp",
-      "first_seen": "2026-12-14T01:03:05.120883+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:42600",
-      "artist": "Eagles",
-      "album": "One Of Those Nights: Volume II (Light-Blue Marble Vinyl) (LP)",
-      "price": "20.40 €",
-      "price_value": 20.4,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "Second Records – SRFM0064ME",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/eagles-one-of-those-nights-volume-ii-light-blue-marble-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/eagles-one-of-those-nights-vol-ii-blue-marble-1.webp",
       "first_seen": "2026-12-14T01:03:05.120883+00:00",
       "previous_price": null
     },
@@ -40092,6 +40035,63 @@
       "url": "https://www.lpmanija.lt/produktas/whitesnake-slide-it-in-reissue-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/whitesnake-slide-it-in-1.webp",
       "first_seen": "2026-12-15T01:03:10.501368+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42647",
+      "artist": "Black Sabbath",
+      "album": "Black Sabbath (Reissue) (LP)",
+      "price": "28.90 €",
+      "price_value": 28.9,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2015",
+      "record_label": "Sanctuary / BMG – BMGRM053LP",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/black-sabbath-black-sabbath-reissue-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/black-sabbath-black-sabbath-1.webp",
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42666",
+      "artist": "Cher",
+      "album": "Christmas: DJ Party Edition (Limited Edition RSD EcoMix Red Vinyl) [Xmas] (LP)",
+      "price": "29.75 €",
+      "price_value": 29.75,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Warner Records – 093624817628",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/cher-christmas-dj-party-edition-limited-edition-rsd-ecomix-red-vinyl-xmas-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/cher-christmas-dj-party-edition-red-1.webp",
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:42672",
+      "artist": "Cinderella",
+      "album": "Night Songs (Reissue Audiophile) (LP)",
+      "price": "31.45 €",
+      "price_value": 31.45,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2016",
+      "record_label": "Mercury / Music On Vinyl – MOVLP1579",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/cinderella-night-songs-reissue-audiophile-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/cinderella-night-songs-1.webp",
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
       "previous_price": null
     },
     {
@@ -53710,6 +53710,36 @@
     "LPManija:42625": {
       "first_seen": "2026-12-15T01:03:10.501368+00:00",
       "price": "34.85 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:2566": {
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "price": "37.40 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:34030": {
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "price": "39.10 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42647": {
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "price": "28.90 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42666": {
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "price": "29.75 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42672": {
+      "first_seen": "2026-12-17T01:03:16.603462+00:00",
+      "price": "31.45 €",
       "previous_price": null,
       "price_changes": []
     }
