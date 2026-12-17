@@ -375,12 +375,15 @@ function offerCount(r){return offerCounts.get(JSON.stringify([artistKey(r),album
 let filteredItems=[];
 let shown=0;
 const PAGE_SIZE=50;
-Object.assign(translations,{"Savaitės TOP 3":"Weekly TOP 3","Redakcijos atranka":"Editor's picks"});
+Object.assign(translations,{"Savaitės TOP 3":"Weekly TOP 3","Redakcijos atranka":"Editor's picks","Pagal 7 dienų peržiūras":"By views over 7 days"});
+let weeklyRanking=null;
 const weeklyPicks=[["SEL","tarp tavęs ir manęs"],["Lemon Joy","beprotiška ir keista"],["Lilas ir Innomine","2009"]];
 function renderWeeklyTop(){
 const panel=document.getElementById("weeklyTop"),layout=document.getElementById("catalogLayout");
 layout.hidden=stockMode;
-const picks=weeklyPicks.map(([artist,album])=>records.filter(r=>r.type==="nauji"&&normalizeSearch(r.artist)===normalizeSearch(artist)&&normalizeSearch(r.album).includes(normalizeSearch(album))&&safeUrl(r.url)&&Number.isFinite(price(r))&&price(r)>0).sort((a,b)=>price(a)-price(b))[0]).filter(Boolean);
+const live=weeklyRanking!==null;
+const picks=(live?weeklyRanking:weeklyPicks).map(([artist,album])=>records.filter(r=>(!live?r.type==="nauji":true)&&normalizeSearch(r.artist)===normalizeSearch(artist)&&(live?normalizeSearch(r.album)===normalizeSearch(album):normalizeSearch(r.album).includes(normalizeSearch(album)))&&safeUrl(r.url)&&Number.isFinite(price(r))&&price(r)>0).sort((a,b)=>price(a)-price(b))[0]).filter(Boolean).slice(0,3);
+const note=panel.querySelector(".weekly-top-note");note.dataset.i18n=live?"Pagal 7 dienų peržiūras":"Redakcijos atranka";note.textContent=t(note.dataset.i18n);
 panel.hidden=stockMode||favoritesOnly||!picks.length;
 layout.style.gridTemplateColumns=panel.hidden?"minmax(0,1fr)":"";
 document.getElementById("topItems").innerHTML=picks.map(r=>'<button type="button" class="top-card" data-top-id="'+safe(r.id)+'">'+albumCover(r)+'<strong>'+safe(r.artist)+'</strong><small>'+safe(r.album)+'</small><span class="top-price">'+safe(r.price)+'</span></button>').join("");
@@ -585,6 +588,7 @@ for(const k of ["","various","variousartists","va","unknown","nezinomas","ivairu
 for(const r of records)if(r.country_group==="foreign"&&ltArtists.has(artistCountryKey(r.artist)))r.country_group="lt";
 
 try{const sh=await fetch(base+"stock_history.json",{cache:"no-store"});if(!sh.ok)throw Error("stock");stockHistory=await sh.json();stockError=false;}catch{stockError=true;}
+try{const wt=await fetch(base+"weekly_top.json",{cache:"no-store"});if(wt.ok){const w=await wt.json();if(Array.isArray(w.albums)&&w.albums.every(a=>Array.isArray(a)&&a.length===2&&a.every(v=>typeof v==="string"))&&Date.now()-Date.parse(w.updated_at)<48*3600000)weeklyRanking=w.albums.length?w.albums:null;else weeklyRanking=null;}}catch{}
 rememberFavorites();
 rebuildOfferCounts();
 
