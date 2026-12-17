@@ -1,0 +1,56 @@
+name: PPR catalogue test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ppr-probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Inspect public catalogue
+        run: |
+          python - <<'PY'
+          import time
+          from urllib.request import Request, urlopen
+          from urllib.robotparser import RobotFileParser
+          from urllib.error import HTTPError
+          base = 'https://pasidarykpatsrecords.lt'
+          agent = 'VinylHunterLT/0.5'
+          def fetch(url):
+              with urlopen(Request(url, headers={'User-Agent':agent}), timeout=30) as r:
+                  return r.read().decode('utf-8','replace')
+          rp = RobotFileParser()
+          try:
+              rules = fetch(base+'/robots.txt')
+              print('ROBOTS:',rules[:12000])
+              rp.parse(rules.splitlines())
+          except HTTPError as e:
+              if e.code not in (404,410): raise
+              rp.parse([])
+          delay = max(15,rp.crawl_delay(agent) or 0)
+          rate = rp.request_rate(agent)
+          if rate and rate.requests: delay=max(delay,rate.seconds/rate.requests)
+          for path in ['/vietiniai','/lp-877']:
+              url=base+path
+              if not rp.can_fetch(agent,url):
+                  print('Restricted:',url)
+                  continue
+              time.sleep(delay)
+              h=fetch(url)
+              print('PAGE',url,'LENGTH',len(h))
+              from pathlib import Path
+              Path('ppr-'+path[1:]+'.html').write_text(h)
+              import re
+              for m in list(re.finditer(r'(?i)product|schema.org|pagination',h))[:45]:
+                  print(h[max(0,m.start()-80):m.start()+160].replace('\n',' '))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ppr-catalogue-html
+          path: ppr-*.html
+          if-no-files-found: warn
