@@ -47,9 +47,9 @@ jobs:
               if re.search(r'vinil|vinyl|plokštel|lietuvi|\bLP\b',href+' '+label,re.I):
                   print('LINK',url,label.strip()[:160])
                   if url not in links: links.append(url)
-          for url in links[:3]:
+          for url in [base+'/collection/lithuanian-vinyl',base+'/shop']:
               h=page(url)
               print('PAGE',url,len(h))
-              for m in list(re.finditer(r'(?i)product-card|product-item|product-grid|product-thumb|woocommerce-loop-product|pagination|price|schema.org/Product',h))[:25]:
-                  print(h[max(0,m.start()-80):m.start()+350].replace('\n',' '))
+              for m in list(re.finditer(r'(?i)<form[^>]*oe_product|<form[^>]*o_wsale|pagination|/shop/category/|/shop/page/|/collection/|rel="next"',h))[:45]:
+                  print(h[max(0,m.start()-80):m.start()+1800].replace('\n',' '))
           PY
