@@ -41022,24 +41022,6 @@
     "first_seen": "2026-12-17T11:18:07.001873+00:00"
   },
   {
-    "id": "Muzika1.lt:3621",
-    "artist": "Jazzu",
-    "album": "Alisa 144",
-    "price": "29.99 €",
-    "price_value": 29.99,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "Muzika1.lt",
-    "url": "https://muzika1.lt/shop/jazzu-alisa-144-3621",
-    "image": "https://pull-22ea5.kxcdn.com/web/image/product.ai.primary.image/871/image_512/Jazzu%20-%20Alisa%20144?unique=b13b49d&webp=92",
-    "first_seen": "2026-12-17T11:18:07.001873+00:00"
-  },
-  {
     "id": "Muzika1.lt:4493",
     "artist": "ARGO",
     "album": "Post Argo",
@@ -41055,6 +41037,24 @@
     "source": "Muzika1.lt",
     "url": "https://muzika1.lt/shop/argo-post-argo-4493",
     "image": "https://pull-22ea5.kxcdn.com/web/image/product.ai.primary.image/2820/image_512/ARGO%20%E2%80%93%20Post%20Argo?unique=c599fa1&webp=92",
+    "first_seen": "2026-12-17T11:18:07.001873+00:00"
+  },
+  {
+    "id": "Muzika1.lt:3621",
+    "artist": "Jazzu",
+    "album": "Alisa 144",
+    "price": "29.99 €",
+    "price_value": 29.99,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "Muzika1.lt",
+    "url": "https://muzika1.lt/shop/jazzu-alisa-144-3621",
+    "image": "https://pull-22ea5.kxcdn.com/web/image/product.ai.primary.image/871/image_512/Jazzu%20-%20Alisa%20144?unique=b13b49d&webp=92",
     "first_seen": "2026-12-17T11:18:07.001873+00:00"
   },
   {
@@ -41706,24 +41706,6 @@
     "first_seen": "2026-12-17T11:18:07.001873+00:00"
   },
   {
-    "id": "Muzika1.lt:4504",
-    "artist": "Jurijus Veklenko",
-    "album": "Pabaigos Pradžia",
-    "price": "29.99 €",
-    "price_value": 29.99,
-    "type": "nauji",
-    "label": "Nauja plokštelė",
-    "country_group": "lt",
-    "condition": "",
-    "sleeve_condition": "",
-    "year": "",
-    "record_label": "",
-    "source": "Muzika1.lt",
-    "url": "https://muzika1.lt/shop/jurijus-veklenko-pabaigos-pradzia-4504",
-    "image": "https://pull-22ea5.kxcdn.com/web/image/product.ai.primary.image/2417/image_512/Jurijus%20Veklenko%20-%20Pabaigos%20Prad%C5%BEia?unique=a9c8e95&webp=92",
-    "first_seen": "2026-12-17T11:18:07.001873+00:00"
-  },
-  {
     "id": "Muzika1.lt:4497",
     "artist": "Alina Orlova",
     "album": "Nakties Atvirukai",
@@ -41739,6 +41721,24 @@
     "source": "Muzika1.lt",
     "url": "https://muzika1.lt/shop/alina-orlova-nakties-atvirukai-4497",
     "image": "https://pull-22ea5.kxcdn.com/web/image/product.ai.primary.image/2422/image_512/Alina%20Orlova%20-%20Nakties%20Atvirukai?unique=eb13042&webp=92",
+    "first_seen": "2026-12-17T11:18:07.001873+00:00"
+  },
+  {
+    "id": "Muzika1.lt:4504",
+    "artist": "Jurijus Veklenko",
+    "album": "Pabaigos Pradžia",
+    "price": "29.99 €",
+    "price_value": 29.99,
+    "type": "nauji",
+    "label": "Nauja plokštelė",
+    "country_group": "lt",
+    "condition": "",
+    "sleeve_condition": "",
+    "year": "",
+    "record_label": "",
+    "source": "Muzika1.lt",
+    "url": "https://muzika1.lt/shop/jurijus-veklenko-pabaigos-pradzia-4504",
+    "image": "https://pull-22ea5.kxcdn.com/web/image/product.ai.primary.image/2417/image_512/Jurijus%20Veklenko%20-%20Pabaigos%20Prad%C5%BEia?unique=a9c8e95&webp=92",
     "first_seen": "2026-12-17T11:18:07.001873+00:00"
   },
   {
