@@ -1,0 +1,55 @@
+name: Muzika1 catalogue test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/muzika1-probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Inspect catalogue
+        run: |
+          python - <<'PY'
+          import re,time
+          from urllib.request import Request,urlopen
+          from urllib.error import HTTPError
+          from urllib.robotparser import RobotFileParser
+          from urllib.parse import urljoin,urlsplit
+          base='https://muzika1.lt'
+          agent='VinylHunterLT/0.5'
+          def fetch(url):
+              with urlopen(Request(url,headers={'User-Agent':agent}),timeout=30) as r:
+                  return r.read().decode('utf-8','replace')
+          rp=RobotFileParser()
+          try:
+              rules=fetch(base+'/robots.txt')
+              print('ROBOTS',rules[:12000])
+              rp.parse(rules.splitlines())
+          except HTTPError as e:
+              if e.code not in (404,410): raise
+              rp.parse([])
+          rate=rp.request_rate(agent)
+          delay=max(15,rp.crawl_delay(agent) or 0,rate.seconds/rate.requests if rate and rate.requests else 0)
+          def page(url):
+              if not rp.can_fetch(agent,url): raise RuntimeError('Robots restriction')
+              time.sleep(delay)
+              return fetch(url)
+          h=page(base+'/')
+          links=[]
+          for href,label in re.findall(r'<a\b[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>',h,re.S|re.I):
+              label=re.sub('<[^>]+>',' ',label)
+              url=urljoin(base,href)
+              if urlsplit(url).hostname not in ('muzika1.lt','www.muzika1.lt'): continue
+              if re.search(r'vinil|vinyl|plokštel|lietuvi|\bLP\b',href+' '+label,re.I):
+                  print('LINK',url,label.strip()[:160])
+                  if url not in links: links.append(url)
+          for url in links[:3]:
+              h=page(url)
+              print('PAGE',url,len(h))
+              for m in list(re.finditer(r'(?i)product-card|product-item|product-grid|product-thumb|woocommerce-loop-product|pagination|price|schema.org/Product',h))[:25]:
+                  print(h[max(0,m.start()-80):m.start()+350].replace('\n',' '))
+          PY
