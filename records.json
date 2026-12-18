@@ -65442,7 +65442,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sel-tarp-taves-ir-manes-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Sel-Tarp-Taves-ir-Manes.jpeg",
-    "stock": 71,
+    "stock": 70,
     "first_seen": "2026-12-15T16:31:01.163082+00:00",
     "stock_checked_at": "2026-12-18T06:01:14.428739+00:00"
   },
@@ -74872,7 +74872,7 @@
     "id": "GreenLP:18875",
     "artist": "Lilas ir Innomine",
     "album": "AKNB  LP",
-    "price": "35.00–60.00 €",
+    "price": "35.00 €",
     "price_value": 35.0,
     "type": "nauji",
     "label": "Nauja",
@@ -74885,13 +74885,15 @@
     "url": "https://greenlp.lt/lilas-ir-innomine-aknb-lp-kopija/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/11/Lilas-ir-Innomine-AKNB.jpg",
     "stock": null,
-    "first_seen": "2026-12-14T22:01:06.269047+00:00"
+    "first_seen": "2026-12-14T22:01:06.269047+00:00",
+    "previous_price": "35.00–60.00 €",
+    "price_changed_at": "2026-12-18T17:59:27.731712+00:00"
   },
   {
     "id": "GreenLP:18880",
     "artist": "Lilas ir Innomine",
     "album": "2009 – 2020  2LP",
-    "price": "50.00–75.00 €",
+    "price": "50.00 €",
     "price_value": 50.0,
     "type": "nauji",
     "label": "Nauja",
@@ -74904,7 +74906,9 @@
     "url": "https://greenlp.lt/lilas-ir-innomine-2009-2020-2lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/12/Lilas-Ir-Innomine-2009-–-2020.jpg",
     "stock": null,
-    "first_seen": "2026-12-14T22:01:06.269047+00:00"
+    "first_seen": "2026-12-14T22:01:06.269047+00:00",
+    "previous_price": "50.00–75.00 €",
+    "price_changed_at": "2026-12-18T17:59:27.731712+00:00"
   },
   {
     "id": "Vinyloteka:138062",
@@ -496609,7 +496613,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/alina-orlova-laukinis-suo-dingo-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2024/04/Alina-suo.png",
-    "stock": 283,
+    "stock": 282,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
     "stock_checked_at": "2026-12-18T06:01:14.428739+00:00"
   },
@@ -498024,7 +498028,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/gabriele-vilkickyte-vilko-svelnumas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2025/04/Vilkickyte.jpg",
-    "stock": 16,
+    "stock": 15,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
     "stock_checked_at": "2026-12-18T06:01:14.428739+00:00"
   },
@@ -500428,7 +500432,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/garbanotas-vieta-ir-laikas-nesvarbu-ir-uzsimerke-susitiksim-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Garbanotas-Vieta-ir-Laikas-Nesvarbu-ir-Uzsimerke-Susitiksim.jpg",
-    "stock": 62,
+    "stock": 61,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
     "stock_checked_at": "2026-12-18T06:01:14.428739+00:00"
   },
@@ -500488,7 +500492,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "image": "https://greenlp.lt/wp-content/uploads/2026/11/Sventinis-Bankuchenas-Paprastas-Zmogaus-Gyvenimas.jpg",
-    "stock": 83,
+    "stock": 82,
     "first_seen": "2026-12-12T13:13:10.759004+00:00",
     "stock_checked_at": "2026-12-18T06:01:14.428739+00:00"
   },
