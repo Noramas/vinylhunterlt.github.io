@@ -81,5 +81,10 @@
     "enabled": true,
     "country_group": "lt",
     "type": "nauji"
+  },
+  {
+    "name": "Vinilo paštas",
+    "url": "https://vinilopastas.lt/",
+    "enabled": true
   }
 ]

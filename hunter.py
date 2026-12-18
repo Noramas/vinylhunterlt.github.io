@@ -203,6 +203,9 @@ def check_html_source(source):
 
     return results
 def check_source(source):
+    if source["name"] == "Vinilo paštas":
+        from vinilopastas import check_vinilopastas
+        return check_vinilopastas(source)
     if source["name"] == "Suru Records":
         from suru import check_suru
         return check_suru(source)
@@ -460,7 +463,7 @@ def main():
     source_attempts = load("status.json", {}).get("source_attempts", {})
     skipped = []
     night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
-    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas", "Pasidaryk Pats Records", "Muzika1.lt"}
+    mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas", "Pasidaryk Pats Records", "Muzika1.lt", "Vinilo paštas"}
 
     import os
     once_shop = os.environ.get("FULL_IMPORT_SHOP") or ("Pasidaryk Pats Records" if os.environ.get("PPR_FULL_ONCE") == "1" else "")
