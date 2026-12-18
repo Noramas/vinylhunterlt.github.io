@@ -422,7 +422,7 @@ def artist_key(value):
     return "".join(c for c in value if c.isalnum() and not unicodedata.combining(c))
 
 # Explicitly verified Lithuanian artists; exact normalized names only.
-LT_ARTISTS = {"sel", "natalijabunke", "akli", "lilasirinnomine"}
+LT_ARTISTS = {"sel", "natalijabunke", "akli", "lilasirinnomine", "cikipikikaledos", "raganiukesteatras"}
 
 def classify_lithuanian(records, previous, history):
     known = LT_ARTISTS | {
@@ -437,6 +437,9 @@ def classify_lithuanian(records, previous, history):
             or previous.get(key, {}).get("country_group") == "lt"
             or history.get(key, {}).get("country_group") == "lt"
         ):
+            # Keep the shop classification to avoid expiring inferred LT offers
+            # during a scan limited to the shop’s Lithuanian category.
+            r.setdefault("source_country_group", r["country_group"])
             r["country_group"] = "lt"
             changed += 1
         if r.get("country_group") == "lt":
@@ -523,7 +526,7 @@ def main():
                     raise RuntimeError("No Lithuanian records; preserving previous catalog")
 
             for key in list(records):
-                if records[key].get("source") == source["name"] and (not lt_only or records[key].get("country_group") == "lt") and (not source.get("artist_shop") or (records[key].get("artist") == source["artist_filter"] and records[key].get("seller") == source["seller_filter"])):
+                if records[key].get("source") == source["name"] and (not lt_only or records[key].get("source_country_group", records[key].get("country_group")) == "lt") and (not source.get("artist_shop") or (records[key].get("artist") == source["artist_filter"] and records[key].get("seller") == source["seller_filter"])):
                     del records[key]
 
             for record in found:

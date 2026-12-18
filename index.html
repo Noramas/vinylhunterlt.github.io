@@ -583,7 +583,7 @@ merged.set(r.id,r);
 
 records=Array.from(merged.values());
 const artistCountryKey=v=>String(v||"").toLowerCase().normalize("NFKD").replace(/\p{M}/gu,"").replace(/[^\p{L}\p{N}]/gu,"");
-const ltArtists=new Set(["sel","natalijabunke","akli","lilasirinnomine",...records.filter(r=>r.country_group==="lt").map(r=>artistCountryKey(r.artist))]);
+const ltArtists=new Set(["sel","natalijabunke","akli","lilasirinnomine","cikipikikaledos","raganiukesteatras",...records.filter(r=>r.country_group==="lt").map(r=>artistCountryKey(r.artist))]);
 for(const k of ["","various","variousartists","va","unknown","nezinomas","ivairusatlikejai","soundtrack"])ltArtists.delete(k);
 for(const r of records)if(r.country_group==="foreign"&&ltArtists.has(artistCountryKey(r.artist)))r.country_group="lt";
 

@@ -91,7 +91,7 @@ def check_vinilonamai(source):
     results = {}
     seen_products = set()
 
-    for category in ((58, 84) if source.get("lt_only") else (49, 77, 105)):
+    for category in ((58, 84) if source.get("lt_only") else (58, 84, 49, 77, 105)):
         seen_pages = set()
 
         for page in range(1, 31):
@@ -188,7 +188,7 @@ def check_vinilonamai(source):
 
                 country = (
                     "lt"
-                    if categories.intersection(LT_CATEGORIES)
+                    if category in LT_CATEGORIES or categories.intersection(LT_CATEGORIES)
                     else "foreign"
                 )
 
