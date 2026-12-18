@@ -159,6 +159,10 @@ body{background:#101010;isolation:isolate}body:before{content:"";position:fixed;
 @media(min-width:851px) and (max-height:850px){.weekly-top{padding:5px}.weekly-top h2{margin:2px 0 4px}.weekly-top-note{margin:0 0 4px}.top-card{padding:4px;gap:2px;margin-bottom:4px}.top-card .cover{width:72px;height:72px}}
 @media(min-width:851px) and (max-height:650px){.top-card .cover{width:clamp(35px,10dvh,60px);height:clamp(35px,10dvh,60px)}.top-card{padding:3px;gap:1px}.top-card small{font-size:10px}}
 @media(min-width:851px){.weekly-top{position:sticky;top:66px;max-height:calc(100dvh - 78px);overflow-y:auto;scrollbar-width:thin}}
+.discogs-search{display:inline-flex;align-items:center;justify-content:center;gap:8px;max-width:100%;margin:16px 0 0;padding:11px 14px;min-height:44px;background:#211c13;color:#dfb875;border:1px solid #977946;border-radius:10px;font-family:inherit;font-weight:600;font-size:13px;line-height:1.45;white-space:normal;text-align:center;text-decoration:none;cursor:pointer}
+.discogs-search:hover,.discogs-search:focus-visible{background:#dfb875;color:#141414}
+.catalog-empty{grid-column:1/-1;text-align:center;padding:26px 8px;color:#ddd}
+@media(max-width:600px){.discogs-search{width:100%}}
 </style>
 <script>
 (function(){
@@ -351,6 +355,20 @@ const albumDialog=document.getElementById("albumDialog");
 document.getElementById("closeAlbum").onclick=()=>albumDialog.close();
 albumDialog.addEventListener("click",e=>{if(e.target===albumDialog){const b=albumDialog.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)albumDialog.close();}});
 document.getElementById("albumDetails").addEventListener("click",e=>{const b=e.target.closest("[data-related]");if(b)openAlbum(b.dataset.related);});
+function discogsUrl(term){
+const url=new URL("https://www.discogs.com/shop/list");
+url.searchParams.set("q",term.trim());
+url.searchParams.set("formatName","Vinyl");
+url.searchParams.set("shipsFrom","Lithuania");
+return url.href;
+}
+function discogsLabel(){
+return lang==="en"?"Search Discogs · Vinyl shipped from Lithuania":"Ieškoti „Discogs“ · Vinilai iš Lietuvos";
+}
+function discogsAlbumLink(r){
+const term=[r.artist,r.album].filter(Boolean).join(" ").replace(/[„“”"]/g,"").replace(/\s+/g," ").trim();
+return term?'<a class="discogs-search" target="_blank" rel="noopener noreferrer" href="'+safe(discogsUrl(term))+'">'+discogsLabel()+' <span aria-hidden="true">↗</span></a>':"";
+}
 function openAlbum(id){
 const r=records.find(x=>String(x.id)===id);if(!r)return;
 vhAlbumEvent("view_item",r);
@@ -362,7 +380,7 @@ offers.sort((a,b)=>price(a)-price(b));
 const groups=new Map();for(const x of sameArtist){const k=albumKey(x);if(!k||k===key)continue;if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x);}
 const money=x=>price(x).toLocaleString(lang==="en"?"en-GB":"lt-LT",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
 document.getElementById("closeAlbum").setAttribute("aria-label",t("Uždaryti"));
-document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p>${Number.isFinite(Date.parse(x.first_seen))?`<p><small>${t("Aptikta: ")}${safe(new Date(x.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))}</small></p>`:""}</div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
+document.getElementById("albumDetails").innerHTML=`<div class="album-head">${albumCover(r)}<div><small>${safe(r.artist)}</small><h2 id="albumDialogTitle">${safe(r.album)}</h2>${offers.length?'<div class="price">'+t("Nuo ")+money(offers[0])+'</div>':""}<small>${t("Pasiūlymai: ")}${offers.length}</small></div></div><div class="album-content"><h3>${t("Visi šio albumo pasiūlymai")}</h3><p class="album-note">${t("Skirtingi leidimai gali skirtis. Patikrink pardavėjo informaciją.")}</p>${offers.map(x=>`<div class="album-offer">${albumCover(x)}<div class="offer-description"><strong>${safe(t(x.seller||x.source))}</strong><p><small>${safe(t(x.type==="naudoti"?"Naudota plokštelė":"Nauja plokštelė"))} · ${safe(x.album)} ${safe(x.year||"")} ${safe(x.condition||"")} ${safe(x.sleeve_condition||"")}</small></p>${Number.isFinite(Date.parse(x.first_seen))?`<p><small>${t("Aptikta: ")}${safe(new Date(x.first_seen).toLocaleString(lang==="en"?"en-GB":"lt-LT"))}</small></p>`:""}</div><div><span class="price">${money(x)}</span><div class="stock-count">${t("Likutis: ")}${stockText(x)}</div></div><a class="link" href="${safeUrl(x.url)}" target="_blank" rel="noopener noreferrer">${t("Peržiūrėti pasiūlymą")}</a></div>`).join("")}${discogsAlbumLink(r)}<h3 style="margin-top:24px">${t("Kiti atlikėjo albumai")}</h3>${[...groups.values()].map(g=>`<button class="related-album" data-related="${safe(g[0].id)}">${albumCover(g[0])}<span><strong>${safe(g[0].album)}</strong><br><small>${t("Pasiūlymai: ")}${g.length}</small></span><strong style="color:#dfb875">${t("Nuo ")}${money(g[0])}</strong> ›</button>`).join("")||'<p>'+t("Kitų albumų nerasta.")+'</p>'}</div>`;
 if(!albumDialog.open)albumDialog.showModal();albumDialog.scrollTop=0;
 }
 Object.assign(translations,{"Likutis: ":"Stock: ","Pigiausio pasiūlymo likutis: ":"Lowest-price offer stock: "," vnt.":" units"});
@@ -498,7 +516,21 @@ ${t("Peržiūrėti pasiūlymą")}</a>`:""}</div>
 </div>
 `).join(""));
 shown+=items.length;
-if(!filteredItems.length)results.textContent=t("Plokštelių nerasta.");
+if(!filteredItems.length){
+const empty=document.createElement("div");
+empty.className="catalog-empty";
+empty.textContent=t("Plokštelių nerasta.");
+const term=document.getElementById("search").value.trim();
+if(term && records.length && !favoritesOnly){
+const button=document.createElement("button");
+button.type="button";
+button.className="discogs-search";
+button.textContent=discogsLabel()+" ↗";
+button.onclick=()=>window.open(discogsUrl(term),"_blank","noopener,noreferrer");
+empty.append(document.createElement("br"),button);
+}
+results.replaceChildren(empty);
+}
 const more=document.getElementById("more");
 more.hidden=shown>=filteredItems.length;
 more.textContent=t("Rodyti daugiau (")+shown+t(" iš ")+filteredItems.length+")";
