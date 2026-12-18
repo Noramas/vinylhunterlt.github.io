@@ -26,6 +26,28 @@ USED_CATEGORIES = {
 LT_CATEGORIES = {58, 84}
 
 
+# Vinilo namai also puts CDs into shared genre categories (e.g. Christmas).
+CD_CODE = re.compile(r"^CD(?:N)?[-_]?\d", re.I)
+CD_CATEGORY = re.compile(r"(?:^|[-_\s])cd(?:s|new|old)?(?:$|[-_\s])", re.I)
+
+def cd_image(url):
+    from urllib.parse import urlsplit, unquote
+    filename = unquote(urlsplit(str(url or "")).path.rsplit("/", 1)[-1])
+    return bool(CD_CODE.match(filename))
+
+def is_cd_product(product):
+    if CD_CODE.match(str(product.get("sku") or "").strip()):
+        return True
+    for category in product.get("categories", []):
+        slug = str(category.get("slug") or "")
+        name = str(category.get("name") or "")
+        if CD_CATEGORY.search(slug) or CD_CATEGORY.search(name) or "compact disc" in name.lower():
+            return True
+    return any(cd_image(image.get("src")) for image in product.get("images", []))
+
+def is_cd_record(record):
+    return record.get("source") == "Vinilo namai" and cd_image(record.get("image"))
+
 def clean(text):
     text = html.unescape(str(text or ""))
     text = re.sub(r"<[^>]+>", "", text)
@@ -146,6 +168,9 @@ def check_vinilonamai(source):
                     continue
 
                 if p.get("is_on_backorder"):
+                    continue
+
+                if is_cd_product(p):
                     continue
 
                 categories = {

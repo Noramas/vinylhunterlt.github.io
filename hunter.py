@@ -422,7 +422,7 @@ def artist_key(value):
     return "".join(c for c in value if c.isalnum() and not unicodedata.combining(c))
 
 # Explicitly verified Lithuanian artists; exact normalized names only.
-LT_ARTISTS = {"sel", "natalijabunke", "akli", "lilasirinnomine", "cikipikikaledos", "raganiukesteatras"}
+LT_ARTISTS = {"sel", "natalijabunke", "akli", "lilasirinnomine"}
 
 def classify_lithuanian(records, previous, history):
     known = LT_ARTISTS | {
@@ -448,7 +448,8 @@ def classify_lithuanian(records, previous, history):
 
 def main():
     now = datetime.now(timezone.utc).isoformat()
-    old = load("records.json", [])
+    from vinilonamai import is_cd_record
+    old = [r for r in load("records.json", []) if not is_cd_record(r)]
     previous = {r["id"]: r for r in old}
     history = load("history.json", {})
     records = previous.copy()
@@ -580,7 +581,7 @@ def main():
         raise RuntimeError(str(errors))
     print("Corrected Lithuanian classifications:", classify_lithuanian(records, previous, history))
     final_records = sorted(
-        records.values(),
+        (r for r in records.values() if not is_cd_record(r)),
         key=lambda r: r.get("first_seen", ""),
         reverse=True
     )
