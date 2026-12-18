@@ -35,7 +35,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sel-tarp-taves-ir-manes-2lp/",
     "last_checked": "2026-12-17T22:01:17.517575+00:00",
-    "stock": 80
+    "stock": 78
   },
   "GreenLP:38": {
     "observations": [
@@ -9437,6 +9437,306 @@
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/marina-granovskaja-abarius-trio-%e2%80%8e-midnight-song/",
     "last_checked": "2026-12-17T22:50:44.704661+00:00",
+    "stock": 1
+  },
+  "Vinylomania:19140": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Various",
+    "album": "Birštonas 86. Džiazo Muzikos Festivalis (1)",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-birstonas-86-dziazo-muzikos-festivalis-1-2/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:20690": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Kopų Balsai",
+    "album": "Dainuokit, Vyturiai…",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/kopu-balsai-%e2%80%8e-dainuokit-vyturiai-2/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:20783": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Armonika",
+    "album": "Oi Tai Dyvas!",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/armonika-%e2%80%8e-oi-tai-dyvas/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:20805": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "B. Gorbulskis",
+    "album": "Tau, Gimtine, Mūsų Daina!",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/b-gorbulskis-%e2%80%8e-tau-gimtine-musu-daina/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:20870": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Armonika",
+    "album": "Tai Gražiai Augino",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/armonika-%e2%80%8e-tai-graziai-augino/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:20897": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Vytautas Babravičius",
+    "album": "Vyturėliai, Jūs Mano…",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/rock/folk-rock/%d0%bc%d0%b5%d0%bb%d0%be%d0%b4%d0%b8%d1%8f-%e2%80%8e-c60-28505-009/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:24247": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Владимир Чекасин",
+    "album": "Воспоминания",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/%d0%b2%d0%bb%d0%b0%d0%b4%d0%b8%d0%bc%d0%b8%d1%80-%d1%87%d0%b5%d0%ba%d0%b0%d1%81%d0%b8%d0%bd-%e2%80%8e-%d0%b2%d0%be%d1%81%d0%bf%d0%be%d0%bc%d0%b8%d0%bd%d0%b0%d0%bd%d0%b8%d1%8f/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:24254": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Ganelin, Čekasin, Tarasov",
+    "album": "Poi Segue…",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/ganelin-cekasin-tarasov-%e2%80%8e-poi-segue/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:24269": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Ganelin-Tarasov",
+    "album": "Opus A2",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/ganelin-tarasov-%e2%80%8e-opus-a2-2/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:24272": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Various",
+    "album": "Birštonas 86. Džiazo Muzikos Festivalis (2)",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-birstonas-86-dziazo-muzikos-festivalis-2/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:24279": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Marina Granovskaja, Kęstutis Lušas",
+    "album": "Džiazo Kompozicijos = Jazz Compositions = Джазовые Композиции",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/marina-granovskaja-kestutis-lusas-%e2%80%8e-dziazo-kompozicijos-jazz-compositions-%d0%b4%d0%b6%d0%b0%d0%b7%d0%be%d0%b2%d1%8b%d0%b5-%d0%ba%d0%be%d0%bc%d0%bf%d0%be%d0%b7%d0%b8%d1%86%d0%b8/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:26320": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Gintauto Abariaus Džiazo Kvartetas* = Gintautas Abarius Jazz Quartet = Джаз-квартет Гинтаутаса Абарюса",
+    "album": "Prisiminimų Bliuzas = Reminiscence Blues",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/gintauto-abariaus-dziazo-kvartetas-gintautas-abarius-jazz-quartet-%d0%b4%d0%b6%d0%b0%d0%b7-%d0%ba%d0%b2%d0%b0%d1%80%d1%82%d0%b5%d1%82-%d0%b3%d0%b8%d0%bd%d1%82%d0%b0%d1%83%d1%82%d0%b0%d1%81%d0%b0/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:30939": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Antanas Šabaniauskas",
+    "album": "Dainuoja Antanas Šabaniauskas",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/antanas-sabaniauskas-%e2%80%8e-dainuoja-antanas-sabaniauskas/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:30941": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Antanas Dvarionas",
+    "album": "Antanas Dvarionas",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/antanas-dvarionas-%e2%80%8e-antanas-dvarionas/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:30982": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Kipras Petrauskas",
+    "album": "Kipras Petrauskas",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/kipras-petrauskas-%e2%80%8e-kipras-petrauskas/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:30984": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Kipras Petrauskas",
+    "album": "Кипрас Петраускас, Тенор",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/kipras-petrauskas-%e2%80%8e-%d0%ba%d0%b8%d0%bf%d1%80%d0%b0%d1%81-%d0%bf%d0%b5%d1%82%d1%80%d0%b0%d1%83%d1%81%d0%ba%d0%b0%d1%81-%d1%82%d0%b5%d0%bd%d0%be%d1%80/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:31008": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Teisutis Makačinas",
+    "album": "Vargonų Ir Simfoninė Muzika",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/teisutis-makacinas-%e2%80%8e-vargonu-ir-simfonine-muzika/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:31010": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Valstybinis M. K. Čiurlionio Kvartetas",
+    "album": "Béla Bartók, Giedrius Kuprevičius – Квартет № 6 / Шесть Пьес На Темы Литовских Народных Песен",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/valstybinis-m-k-ciurlionio-kvartetas-bela-bartok-giedrius-kuprevicius-%e2%80%8e-%d0%ba%d0%b2%d0%b0%d1%80%d1%82%d0%b5%d1%82-%e2%84%96-6-%d1%88%d0%b5%d1%81%d1%82%d1%8c-%d0%bf%d1%8c%d0%b5/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:31400": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Balys Dvarionas",
+    "album": "Beatričė Grincevičiūtė – Lietuvių Liaudies Dainos Vaikams",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/balys-dvarionas-beatrice-grinceviciute-%e2%80%8e-lietuviu-liaudies-dainos-vaikams/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
+    "stock": 1
+  },
+  "Vinylomania:33025": {
+    "observations": [
+      {
+        "at": "2026-12-18T02:24:19.397209+00:00",
+        "stock": 1
+      }
+    ],
+    "last_attempt": "2026-12-18T02:24:19.397209+00:00",
+    "artist": "Jonas Švedas",
+    "album": "Kūriniai Kanklėms",
+    "source": "Vinylomania",
+    "url": "https://vinylomania.lt/prekes/lietuviu/jonas-svedas-%e2%80%8e-kuriniai-kanklems/",
+    "last_checked": "2026-12-18T02:24:19.397209+00:00",
     "stock": 1
   }
 }
