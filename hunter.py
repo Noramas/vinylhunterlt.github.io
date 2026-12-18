@@ -460,7 +460,11 @@ def main():
     errors = []
     checked = []
     new_count = 0
-    source_attempts = load("status.json", {}).get("source_attempts", {})
+    prior_status = load("status.json", {})
+    source_attempts = prior_status.get("source_attempts", {})
+    full_retries = prior_status.get("full_retries", {})
+    full_success = prior_status.get("full_success", {})
+    forced = set()
     skipped = []
     night = datetime.now(ZoneInfo("Europe/Vilnius")).hour < 5
     mixed = {"Vinilo namai", "Vinyloteka", "iMuzika", "Vinilo zona", "Muzikumas", "CDholikas", "Pasidaryk Pats Records", "Muzika1.lt", "Vinilo paštas"}
@@ -468,13 +472,16 @@ def main():
     import os
     once_shop = os.environ.get("FULL_IMPORT_SHOP") or ("Pasidaryk Pats Records" if os.environ.get("PPR_FULL_ONCE") == "1" else "")
     ppr_once = bool(once_shop)
+    forced = set(filter(None, os.environ.get("RETRY_FULL_SHOPS", "").split("|")))
+    retry_only = bool(forced)
     tasks = []
+    full_tasks = set()
     for source in load("sources.json", []):
         if not source.get("enabled"):
             continue
 
         name = source["name"]
-        if ppr_once and name != once_shop:
+        if (ppr_once and name != once_shop) or (retry_only and name not in forced):
             continue
         if name == "Atlikėjų parduotuvės":
             from artists import SHOPS
@@ -487,20 +494,25 @@ def main():
                 source_attempts[key] = now
                 tasks.append(({**source, "artist_shop": start, "artist_filter": artist, "seller_filter": seller}, False, 900))
             continue
-        full = (night or ppr_once) and name in mixed | {"Vinilai.eu"}
+        pending = full_retries.get(name)
+        due = bool(pending and pending.get("count", 0) < 3 and
+                   (datetime.fromisoformat(now) - datetime.fromisoformat(pending["at"])).total_seconds() >= 7200)
+        full = (night or ppr_once or name in forced or due) and name in mixed | {"Vinilai.eu"}
         lt_only = (name in mixed and not full) or name == "Vinylomania"
-        if name == "Vinilai.eu" and not night:
+        if name == "Vinilai.eu" and not full:
             skipped.append(name)
             continue
         attempt_key = name + (":full" if full else ":lt")
         interval = 86400 if full else 3600 if name == "Atlikėjų parduotuvės" else 0
         # Allow a daily scan even if yesterday started slightly later.
         last = source_attempts.get(attempt_key)
-        if last and ((full and datetime.fromisoformat(last).astimezone(ZoneInfo("Europe/Vilnius")).date() == datetime.now(ZoneInfo("Europe/Vilnius")).date()) or (not full and (datetime.fromisoformat(now)-datetime.fromisoformat(last)).total_seconds() < interval)):
+        if name not in forced and not due and not ppr_once and last and ((full and datetime.fromisoformat(last).astimezone(ZoneInfo("Europe/Vilnius")).date() == datetime.now(ZoneInfo("Europe/Vilnius")).date()) or (not full and (datetime.fromisoformat(now)-datetime.fromisoformat(last)).total_seconds() < interval)):
             skipped.append(name)
             continue
         source_attempts[attempt_key] = now
         tasks.append((source, lt_only, 7200 if full else 900))
+        if full:
+            full_tasks.add(name)
 
     from concurrent.futures import ThreadPoolExecutor
     from threading import Lock
@@ -572,9 +584,17 @@ def main():
                     record["stock_checked_at"] = now
                 records[key] = record
 
+            if source["name"] in full_tasks:
+                full_retries.pop(source["name"], None)
+                full_success[source["name"]] = datetime.now(timezone.utc).isoformat()
             checked.append(source["name"] + (" – " + source["artist_filter"] if source.get("artist_shop") else ""))
 
         except Exception as error:
+            if source["name"] in full_tasks:
+                old_retry = full_retries.get(source["name"], {})
+                today = datetime.now(ZoneInfo("Europe/Vilnius")).date().isoformat()
+                count = old_retry.get("count", 0) if old_retry.get("day") == today else 0
+                full_retries[source["name"]] = {"at": datetime.now(timezone.utc).isoformat(), "day": today, "count": count + 1, "error": str(error)}
             errors.append({
                 "source": source["name"] + (" – " + source["artist_filter"] if source.get("artist_shop") else ""),
                 "error": str(error)
@@ -602,6 +622,8 @@ def main():
         ),
         "checked_sources": checked,
         "source_attempts": source_attempts,
+        "full_retries": full_retries,
+        "full_success": full_success,
         "skipped_sources": skipped,
         "errors": errors,
         "mode": "live"
