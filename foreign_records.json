@@ -1,7 +1,7 @@
 {
-  "last_check": "2026-12-17T01:03:16.603462+00:00",
-  "total_records": 2143,
-  "new_records": 5,
+  "last_check": "2026-12-18T01:03:10.295233+00:00",
+  "total_records": 2140,
+  "new_records": 3,
   "discounted_records": 0,
   "records": [
     {
@@ -5439,6 +5439,25 @@
       "previous_price": null
     },
     {
+      "id": "LPManija:5267",
+      "artist": "Arctic Monkeys",
+      "album": "AM (Repress) (LP)",
+      "price": "32.30 €",
+      "price_value": 32.3,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "",
+      "record_label": "Domino – WIGLP317",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/arctic-monkeys-am-repress-lp-vinilines-ploksteles-vinilai/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/10/arctic-monkeys-am-1.webp",
+      "first_seen": "2026-12-18T01:03:10.295233+00:00",
+      "previous_price": null
+    },
+    {
       "id": "LPManija:5277",
       "artist": "Koto",
       "album": "Return Of The Dragon (LP)",
@@ -5701,25 +5720,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/ozzy-osbourne-diary-of-a-madman-reissue-remastered-lp-vinilines-ploksteles-vinilai/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/ozzy-osbourne-diary-of-a-madman-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:5758",
-      "artist": "Andrea Bocelli",
-      "album": "My Christmas (Reissue White & Gold Vinyl) [Xmas] (2LP) vinilinės plokštelės – vinilai",
-      "price": "39.95 €",
-      "price_value": 39.95,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2022",
-      "record_label": "Sugar / Decca / Almud Edizioni Musicali S.r.l. – 00602445609628",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/andrea-bocelli-my-christmas-reissue-white-gold-vinyl-xmas-2lp-vinilines-ploksteles-vinilai/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2022/11/andrea-bocelli-my-christmas-white-gold-1.jpg",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
     },
@@ -15701,9 +15701,9 @@
     {
       "id": "LPManija:25504",
       "artist": "Mike Mareen",
-      "album": "LP Dance Control (Limited Edition Remastered Reissue) (LP)",
-      "price": "34.85 €",
-      "price_value": 34.85,
+      "album": "LP Dance Control (Reissue Remastered Limited Edition) (LP)",
+      "price": "39.10 €",
+      "price_value": 39.1,
       "type": "nauji",
       "label": "Nauja",
       "country_group": "foreign",
@@ -15715,7 +15715,7 @@
       "url": "https://www.lpmanija.lt/produktas/mike-mareen-lp-dance-control-limited-edition-remastered-reissue-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2024/09/mike-mareen-lp-dance-control-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
+      "previous_price": "34.85 €"
     },
     {
       "id": "LPManija:25516",
@@ -22858,25 +22858,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/va-hits-ill-always-remember-volume-2-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2025/06/va-hits-ill-always-remember-vol-2-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:31786",
-      "artist": "Bad Boys Blue",
-      "album": "Follow The Light (Reissue Remastered) (LP)",
-      "price": "39.10 €",
-      "price_value": 39.1,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2020",
-      "record_label": "Maschina Records – MASHLP-048",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/bad-boys-blue-follow-the-light-reissue-remastered-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2025/06/bad-boys-blue-follow-the-light-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
     },
@@ -35478,25 +35459,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:39657",
-      "artist": "Ye (Kanye West)",
-      "album": "Bully (LP)",
-      "price": "34.00 €",
-      "price_value": 34.0,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2026",
-      "record_label": "YZY / Gamma. – none",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/ye-kanye-west-bully-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/07/ye-bully-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:39666",
       "artist": "VA",
       "album": "Cello Classical Music (LP)",
@@ -35722,6 +35684,25 @@
       "url": "https://www.lpmanija.lt/produktas/judas-priest-live-in-los-angeles-90-rsd-limited-edition-purple-vinyl-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/07/judas-priest-live-in-los-angeles-90-purple-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
+      "previous_price": null
+    },
+    {
+      "id": "LPManija:39758",
+      "artist": "Jimmy Page & The Black Crowes",
+      "album": "Live At The Greek (Reissue Remastered 25th Anniversary) (2LP)",
+      "price": "38.25 €",
+      "price_value": 38.25,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2025",
+      "record_label": "The Orchard – TV21471",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/jimmy-page-the-black-crowes-live-at-the-greek-reissue-remastered-25th-anniversary-2lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/07/jimmy-page-the-black-crowes-live-at-the-greek-25th-1.webp",
+      "first_seen": "2026-12-18T01:03:10.295233+00:00",
       "previous_price": null
     },
     {
@@ -36557,25 +36538,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/art-blakey-and-the-jazz-messengers-a-night-in-tunisia-reissue-jazz-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/08/art-blakey-the-jazz-messengers-a-night-in-tunisia-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:40326",
-      "artist": "Hero",
-      "album": "Hero (Reissue) (LP)",
-      "price": "32.30 €",
-      "price_value": 32.3,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2013",
-      "record_label": "AMS Records – AMS LP 57",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/hero-hero-reissue-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/08/hero-hero-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
     },
@@ -39012,25 +38974,6 @@
       "previous_price": null
     },
     {
-      "id": "LPManija:41972",
-      "artist": "Gazebo",
-      "album": "Masterpiece: The Best Of (Collector’s Edition Turquoiuse Vinyl) (LP)",
-      "price": "40.80 €",
-      "price_value": 40.8,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Maschina – LPMSCN435T",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/gazebo-masterpiece-the-best-of-collectors-edition-turquoiuse-vinyl-lp/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/11/gazebo-masterpiece-the-best-of-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
       "id": "LPManija:41979",
       "artist": "Goblin",
       "album": "Contamination (Colonna Sonora Originale Del Film) (OST) (Reissue) (LP)",
@@ -40095,6 +40038,25 @@
       "previous_price": null
     },
     {
+      "id": "LPManija:42685",
+      "artist": "The Rolling Stones",
+      "album": "Back To Front: The Complete British Radio Broadcast Collection 1963-1965 (Gold Marble Vinyl) (LP)",
+      "price": "20.40 €",
+      "price_value": 20.4,
+      "type": "nauji",
+      "label": "Nauja",
+      "country_group": "foreign",
+      "condition": "",
+      "sleeve_condition": "",
+      "year": "2026",
+      "record_label": "Second Records – SRFM0058ME",
+      "source": "LPManija",
+      "url": "https://www.lpmanija.lt/produktas/the-rolling-stones-back-to-front-the-complete-british-radio-broadcast-collection-1963-1965-gold-marble-vinyl-lp/",
+      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/12/the-rolling-stones-back-to-front-gold-marble-1.webp",
+      "first_seen": "2026-12-18T01:03:10.295233+00:00",
+      "previous_price": null
+    },
+    {
       "id": "LPManija:15126",
       "artist": "Кино",
       "album": "Кинохроники 2021/1982 (Remastered Limited Edition) (2LP)",
@@ -40661,25 +40623,6 @@
       "source": "LPManija",
       "url": "https://www.lpmanija.lt/produktas/kino-46-reissue-remastered-limited-edition-lp/",
       "image": "https://www.lpmanija.lt/wp-content/uploads/2026/05/kino-46-1.webp",
-      "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "previous_price": null
-    },
-    {
-      "id": "LPManija:40046",
-      "artist": "Юрий Шатунов",
-      "album": "Здесь был Юра!!! Лучшие песни (Remastered Audiophile Limited Edition) (2LP)",
-      "price": "51.00 €",
-      "price_value": 51.0,
-      "type": "nauji",
-      "label": "Nauja",
-      "country_group": "foreign",
-      "condition": "",
-      "sleeve_condition": "",
-      "year": "2024",
-      "record_label": "Maschina Records – MASHLP264",
-      "source": "LPManija",
-      "url": "https://www.lpmanija.lt/produktas/jurij-shatunov-zdes-byl-jura/",
-      "image": "https://www.lpmanija.lt/wp-content/uploads/2026/08/jurij-shatunov-zdes-byl-jura-1.webp",
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
       "previous_price": null
     },
@@ -45729,9 +45672,15 @@
     },
     "LPManija:25504": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
-      "price": "34.85 €",
-      "previous_price": null,
-      "price_changes": []
+      "price": "39.10 €",
+      "previous_price": "34.85 €",
+      "price_changes": [
+        {
+          "date": "2026-12-18T01:03:10.295233+00:00",
+          "old_price": "34.85 €",
+          "new_price": "39.10 €"
+        }
+      ]
     },
     "LPManija:25516": {
       "first_seen": "2026-12-12T12:59:50.579085+00:00",
@@ -53740,6 +53689,24 @@
     "LPManija:42672": {
       "first_seen": "2026-12-17T01:03:16.603462+00:00",
       "price": "31.45 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:5267": {
+      "first_seen": "2026-12-18T01:03:10.295233+00:00",
+      "price": "32.30 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:39758": {
+      "first_seen": "2026-12-18T01:03:10.295233+00:00",
+      "price": "38.25 €",
+      "previous_price": null,
+      "price_changes": []
+    },
+    "LPManija:42685": {
+      "first_seen": "2026-12-18T01:03:10.295233+00:00",
+      "price": "20.40 €",
       "previous_price": null,
       "price_changes": []
     }
