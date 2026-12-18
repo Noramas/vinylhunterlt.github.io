@@ -1,11 +1,10 @@
 {
-  "last_check": "2026-12-18T06:18:36.055984+00:00",
+  "last_check": "2026-12-18T07:03:10.850829+00:00",
   "total_records": 26453,
-  "new_records": 9,
+  "new_records": 0,
   "lithuanian_records": 1657,
   "checked_sources": [
-    "Vinyloteka",
-    "Vinilai.eu"
+    "Vinilo paštas"
   ],
   "source_attempts": {
     "Vinilo namai": "2026-12-14T10:31:02.280939+00:00",
@@ -44,13 +43,14 @@
     "Muzika1.lt:full": "2026-12-17T22:01:17.517575+00:00",
     "Muzika1.lt:lt": "2026-12-18T06:01:14.428739+00:00",
     "Suru Records:lt": "2026-12-18T06:01:14.428739+00:00",
-    "Vinilo paštas:full": "2026-12-18T04:38:57.424469+00:00",
+    "Vinilo paštas:full": "2026-12-18T07:03:10.850829+00:00",
     "Vinilo paštas:lt": "2026-12-18T06:01:14.428739+00:00"
   },
   "full_retries": {},
   "full_success": {
     "Vinyloteka": "2026-12-18T07:02:50.574977+00:00",
-    "Vinilai.eu": "2026-12-18T07:02:50.579764+00:00"
+    "Vinilai.eu": "2026-12-18T07:02:50.579764+00:00",
+    "Vinilo paštas": "2026-12-18T07:04:13.242321+00:00"
   },
   "skipped_sources": [],
   "errors": [],
