@@ -1,21 +1,10 @@
 {
-  "last_check": "2026-12-18T04:31:02.200447+00:00",
-  "total_records": 26026,
-  "new_records": 0,
-  "lithuanian_records": 1607,
+  "last_check": "2026-12-18T04:38:57.424469+00:00",
+  "total_records": 26450,
+  "new_records": 427,
+  "lithuanian_records": 1628,
   "checked_sources": [
-    "Vinilo namai",
-    "Vinilo zona",
-    "iMuzika",
-    "LPManija",
-    "GreenLP",
-    "Vinyloteka",
-    "Muzikumas",
-    "Vinylomania",
-    "CDholikas",
-    "Pasidaryk Pats Records",
-    "Muzika1.lt",
-    "Suru Records"
+    "Vinilo paštas"
   ],
   "source_attempts": {
     "Vinilo namai": "2026-12-14T10:31:02.280939+00:00",
@@ -53,17 +42,10 @@
     "Pasidaryk Pats Records:full": "2026-12-17T22:01:17.517575+00:00",
     "Muzika1.lt:full": "2026-12-17T22:01:17.517575+00:00",
     "Muzika1.lt:lt": "2026-12-18T04:31:02.200447+00:00",
-    "Suru Records:lt": "2026-12-18T04:31:02.200447+00:00"
+    "Suru Records:lt": "2026-12-18T04:31:02.200447+00:00",
+    "Vinilo paštas:full": "2026-12-18T04:38:57.424469+00:00"
   },
-  "skipped_sources": [
-    "Atlikėjų parduotuvės – G&G Sindikatas",
-    "Atlikėjų parduotuvės – Kastetas",
-    "Atlikėjų parduotuvės – Giedrė",
-    "Atlikėjų parduotuvės – Baltic Balkan",
-    "Atlikėjų parduotuvės – Happyendless",
-    "Atlikėjų parduotuvės – SHWR",
-    "Vinilai.eu"
-  ],
+  "skipped_sources": [],
   "errors": [],
   "mode": "live"
 }
