@@ -2517,7 +2517,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/saule-ir-jura-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 20
+    "stock": 18
   },
   "GreenLP:2745": {
     "observations": [
@@ -2967,7 +2967,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/kamaniu-silelis-arti-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 3
+    "stock": 2
   },
   "GreenLP:4611": {
     "observations": [
@@ -7895,7 +7895,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/rokas-yan-alkis-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 29
+    "stock": 28
   },
   "GreenLP:18476": {
     "observations": [
@@ -7937,7 +7937,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 79
+    "stock": 78
   },
   "GreenLP:18641": {
     "observations": [
@@ -9506,14 +9506,18 @@
       {
         "at": "2026-12-17T05:58:15.345949+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-17T05:58:15.345949+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Gin’Gas",
     "album": "Tirpsta",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gingas-tirpsta/",
-    "last_checked": "2026-12-17T05:58:15.345949+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 2
   },
   "Vinylomania:97391": {
@@ -9521,14 +9525,18 @@
       {
         "at": "2026-12-17T05:58:15.345949+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-17T05:58:15.345949+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Jonas Mašanauskas",
     "album": "Senieji Vilniaus Stogai. Geriausios Dainos (1960-1969)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-masanauskas-%e2%80%8e-senieji-vilniaus-stogai-geriausios-dainos-1960-1969/",
-    "last_checked": "2026-12-17T05:58:15.345949+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 2
   },
   "Vinylomania:97446": {
@@ -9536,14 +9544,18 @@
       {
         "at": "2026-12-17T05:58:15.345949+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-17T05:58:15.345949+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Pelenai",
     "album": "Pelenai II",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/pelenai-pelenai-ii/",
-    "last_checked": "2026-12-17T05:58:15.345949+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 3
   },
   "Vinylomania:97639": {
@@ -9551,14 +9563,18 @@
       {
         "at": "2026-12-17T05:58:15.345949+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-17T05:58:15.345949+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Konstantinas Lilas",
     "album": "Niekas Nėra Tikra",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/konstantinas-lilas-niekas-nera-tikra/",
-    "last_checked": "2026-12-17T05:58:15.345949+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 2
   },
   "Vinylomania:97892": {
@@ -9566,14 +9582,18 @@
       {
         "at": "2026-12-17T05:58:15.345949+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T05:58:15.345949+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Arina & Veto Bank",
     "album": "How Are You A.M.E.R.I.K.A.",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/blues-rock-lt/arina-veto-bank-how-are-you-a-m-e-r-i-k-a/",
-    "last_checked": "2026-12-17T05:58:15.345949+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:97976": {
@@ -9581,14 +9601,18 @@
       {
         "at": "2026-12-17T05:58:15.345949+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T05:58:15.345949+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Modus",
     "album": "Modus 1994-1998",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/modus-%e2%80%8e-modus-1994-1998/",
-    "last_checked": "2026-12-17T05:58:15.345949+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:98050": {
@@ -9596,14 +9620,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Kamanių Šilelis",
     "album": "Arti",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/kamaniu-silelis-arti/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 3
   },
   "Vinylomania:98598": {
@@ -9611,14 +9639,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Andrius Mamontovas",
     "album": "Mono Arba Stereo",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/andrius-mamontovas-mono-arba-stereo/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:98874": {
@@ -9626,14 +9658,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "KAnDIs",
     "album": "Už Poliarinio Rato",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/pop/pop-synth-pop/kandis-%e2%80%8e-uz-poliarinio-rato/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:99469": {
@@ -9641,14 +9677,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "ŽAS",
     "album": "Dozė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/zas-doze/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:101065": {
@@ -9656,14 +9696,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Domas Žeromskas",
     "album": "Infinite Itinerant",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/domas-zeromskas-infinite-itinerant/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:101290": {
@@ -9671,14 +9715,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Solo Ansamblis",
     "album": "Scenos 2LP",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/solo-ansamblis-scenos-2lp/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 3
   },
   "Vinylomania:101800": {
@@ -9686,14 +9734,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Lilas Ir Innomine",
     "album": "2009 – 2020 LIVE (2LP)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lilas-ir-innomine-%e2%80%8e-2009-2020-live-2lp/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:103182": {
@@ -9701,29 +9753,37 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Gabrielė Vilkickytė",
     "album": "Vilko Švelnumas",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gabriele-vilkickyte-%e2%80%8e-vilko-svelnumas/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
-    "stock": 3
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
+    "stock": 2
   },
   "Vinylomania:103184": {
     "observations": [
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Vaidas Baumila",
     "album": "Vienodai Žydi Sodai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vaidas-baumila-vienodai-zydi-sodai/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:103674": {
@@ -9731,14 +9791,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "D.I.K.V.A.Š. Ir Martyna Gedvilaitė",
     "album": "Daugiau Niekada",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/d-i-k-v-a-s-ir-martyna-gedvilaite-daugiau-niekada/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:103821": {
@@ -9746,14 +9810,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Agnė Buškevičiūtė",
     "album": "The Journey",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/agne-buskeviciute-new-start/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:103823": {
@@ -9761,14 +9829,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "Agnė Buškevičiūtė",
     "album": "New Start",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/agne-buskeviciute-new-start-2/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:103972": {
@@ -9776,14 +9848,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "jautì",
     "album": "Too Fat To Run",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/alternative-rock/jauti-too-fat-to-run/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:104906": {
@@ -9791,14 +9867,18 @@
       {
         "at": "2026-12-17T13:15:12.434995+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-21T01:15:09.262338+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-17T13:15:12.434995+00:00",
+    "last_attempt": "2026-12-21T01:15:09.262338+00:00",
     "artist": "",
     "album": "Čiurlionis M.K.: Rokas Zubovas- Keturios Meditacijos 2LP",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ciurlionis-m-k-rokas-zubovas-keturios-meditacijos-2lp/",
-    "last_checked": "2026-12-17T13:15:12.434995+00:00",
+    "last_checked": "2026-12-21T01:15:09.262338+00:00",
     "stock": 1
   },
   "Vinylomania:105775": {
