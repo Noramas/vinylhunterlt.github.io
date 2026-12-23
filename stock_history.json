@@ -39,7 +39,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sel-tarp-taves-ir-manes-2lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 84
+    "stock": 82
   },
   "GreenLP:38": {
     "observations": [
@@ -2265,7 +2265,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/lukas-pilkauskas-sodu-dainos-ep/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 2
+    "stock": 1
   },
   "GreenLP:2283": {
     "observations": [
@@ -7811,7 +7811,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/garbanotas-vieta-ir-laikas-nesvarbu-ir-uzsimerke-susitiksim-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 61
+    "stock": 59
   },
   "GreenLP:18335": {
     "observations": [
@@ -12902,14 +12902,18 @@
       {
         "at": "2026-12-19T07:51:56.546857+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T07:51:56.546857+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Nelė Paltinienė Ir Eugenijus Ivanauskas",
     "album": "Dainuoja Nelė Paltinienė Ir Eugenijus Ivanauskas",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nele-paltiniene-ir-eugenijus-ivanauskas-dainuoja-nele-paltiniene-ir-eugenijus-ivanauskas/",
-    "last_checked": "2026-12-19T07:51:56.546857+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:99410": {
@@ -12917,14 +12921,18 @@
       {
         "at": "2026-12-19T07:51:56.546857+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T07:51:56.546857+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Algimantas Raudonikis, Nijolė Ščiukaitė",
     "album": "Skinsiu Raudoną Rožę…",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algimantas-raudonikis-nijole-sciukaite-skinsiu-raudona-roze/",
-    "last_checked": "2026-12-19T07:51:56.546857+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:99416": {
@@ -12932,14 +12940,18 @@
       {
         "at": "2026-12-19T07:51:56.546857+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T07:51:56.546857+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Vilniaus Aidai",
     "album": "Vilniaus Aidai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vilniaus-aidai-vilniaus-aidai/",
-    "last_checked": "2026-12-19T07:51:56.546857+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:99427": {
@@ -12947,14 +12959,18 @@
       {
         "at": "2026-12-19T07:51:56.546857+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T07:51:56.546857+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Jurgis Gaižauskas",
     "album": "Šokiai Ir Dainos",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jurgis-gaizauskas-sokiai-ir-dainos/",
-    "last_checked": "2026-12-19T07:51:56.546857+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:99429": {
@@ -12962,14 +12978,18 @@
       {
         "at": "2026-12-19T07:51:56.546857+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T07:51:56.546857+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Juozas Baltušis",
     "album": "Kūrybinis Vakaras",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/juozas-baltusis-%e2%80%8e-kurybinis-vakaras/",
-    "last_checked": "2026-12-19T07:51:56.546857+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:99436": {
@@ -12977,14 +12997,18 @@
       {
         "at": "2026-12-19T07:51:56.546857+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T07:51:56.546857+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Armonika",
     "album": "Lietuvos Televizijos Ir Radijo Ansamblis „Armonika“",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/armonika-lietuvos-televizijos-ir-radijo-ansamblis-armonika/",
-    "last_checked": "2026-12-19T07:51:56.546857+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:99966": {
@@ -12992,14 +13016,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Plackartas",
     "album": "Nueitas Kelias",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/hardrock/plackartas-nueitas-kelias/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:100355": {
@@ -13007,14 +13035,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Various",
     "album": "Vilniaus Bokštai-76",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-vilniaus-bokstai-76/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:100357": {
@@ -13022,14 +13054,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Various",
     "album": "Festivalis «Vilniaus Bokštai-71»",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-festivalis-vilniaus-bokstai-71/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:101011": {
@@ -13037,14 +13073,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "CD: Golden Parazyth",
     "album": "All The Truth About Blue Monkeys",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/cd-golden-parazyth-%e2%80%8e-all-the-truth-about-blue-monkeys/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:101138": {
@@ -13052,14 +13092,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Viktoras Kuprevičius Ir Giedrius Kuprevičius",
     "album": "Kauno Varpų Muzika",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/viktoras-kuprevicius-ir-giedrius-kuprevicius-kauno-varpu-muzika/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:103478": {
@@ -13067,14 +13111,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Estradinės Melodijos",
     "album": "Estradinės Melodijos 10″",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/estradines-melodijos-estradines-melodijos-10/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:103558": {
@@ -13082,14 +13130,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Ansamblis Armonika",
     "album": "Kas Tėvynei Nusilenks",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ansamblis-armonika-kas-tevynei-nusilenks/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:103638": {
@@ -13097,14 +13149,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Vilija Grigonytė / Egidijus Sipavičius",
     "album": "Vilija Grigonytė / Egidijus Sipavičius",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vilija-grigonyte-egidijus-sipavicius-vilija-grigonyte-egidijus-sipavicius/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:105053": {
@@ -13114,7 +13170,7 @@
         "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "",
     "album": "Vytautas Kernagis Ir Kabaretas „Tarp Girnų“",
     "source": "Vinylomania",
@@ -13127,14 +13183,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Nerija",
     "album": "Dainų Nupinsim Pynę…",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nerija-%e2%80%8e-dainu-nupinsim-pyne-2/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:105077": {
@@ -13142,14 +13202,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Nerija",
     "album": "Ir Mažiems, Ir Dideliems",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nerija-ir-maziems-ir-dideliems-2/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:105204": {
@@ -13157,14 +13221,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "M. K. Čiurlionis",
     "album": "Kūriniai Fortepijonui 1907-1909",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-kuriniai-fortepijonui-1907-1909/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:105212": {
@@ -13172,14 +13240,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "M. K. Čiurlionis",
     "album": "Kūriniai Fortepijonui 1904-1906",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/m-k-ciurlionis-kuriniai-fortepijonui-1904-1906/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:105214": {
@@ -13187,14 +13259,18 @@
       {
         "at": "2026-12-19T14:07:54.957033+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-23T17:15:09.795214+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-19T14:07:54.957033+00:00",
+    "last_attempt": "2026-12-23T17:15:09.795214+00:00",
     "artist": "Beatričė Grincevičiūtė, Romualdas Gudas, Irena Leonavičiūtė, A. Rekašius",
     "album": "ABC (Dainelės Ir Eilėraščiai Vaikams)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/beatrice-grinceviciute-romualdas-gudas-irena-leonaviciute-a-rekasius-%e2%80%8e-abc-daineles-ir-eilerasciai-vaikams/",
-    "last_checked": "2026-12-19T14:07:54.957033+00:00",
+    "last_checked": "2026-12-23T17:15:09.795214+00:00",
     "stock": 1
   },
   "Vinylomania:105217": {
