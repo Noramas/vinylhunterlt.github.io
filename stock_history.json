@@ -2967,7 +2967,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/kamaniu-silelis-arti-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 2
+    "stock": 1
   },
   "GreenLP:4611": {
     "observations": [
@@ -7937,7 +7937,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 75
+    "stock": 74
   },
   "GreenLP:18641": {
     "observations": [
@@ -8748,14 +8748,18 @@
       {
         "at": "2026-12-20T12:26:44.303082+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T12:26:44.303082+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Homechestra",
     "album": "Habits",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/indie/homechestra-habits/",
-    "last_checked": "2026-12-20T12:26:44.303082+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:75839": {
@@ -8767,14 +8771,18 @@
       {
         "at": "2026-12-20T12:26:44.303082+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T12:26:44.303082+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Monika Linkytė",
     "album": "Healing 12“",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/monika-linkyte-healing-12/",
-    "last_checked": "2026-12-20T12:26:44.303082+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:75843": {
@@ -8788,7 +8796,7 @@
         "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T12:26:44.303082+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Alina Orlova",
     "album": "Laumžirgiai (Spalvotas)",
     "source": "Vinylomania",
@@ -8805,14 +8813,18 @@
       {
         "at": "2026-12-20T12:26:44.303082+00:00",
         "stock": 9
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 9
       }
     ],
-    "last_attempt": "2026-12-20T12:26:44.303082+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Ministry Of Echology",
     "album": "Horizon",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ministry-of-echology-horizon/",
-    "last_checked": "2026-12-20T12:26:44.303082+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 9
   },
   "Vinylomania:76418": {
@@ -8824,14 +8836,18 @@
       {
         "at": "2026-12-20T12:26:44.303082+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T12:26:44.303082+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Siela",
     "album": "Juodo Opiumo Žemė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/siela-juodo-opiumo-zeme/",
-    "last_checked": "2026-12-20T12:26:44.303082+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:76822": {
@@ -8843,14 +8859,18 @@
       {
         "at": "2026-12-20T12:26:44.303082+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-20T12:26:44.303082+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Alina Orlova",
     "album": "Mutabor",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/alina-orlova-mutabor/",
-    "last_checked": "2026-12-20T12:26:44.303082+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 2
   },
   "Vinylomania:78638": {
@@ -8862,14 +8882,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Algis Fediajevas",
     "album": "Po Trejų Metų",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/algis-fediajevas-%e2%80%8e-po-treju-metu/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 3
   },
   "Vinylomania:78913": {
@@ -8881,14 +8905,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "POMPA",
     "album": "MALLONU DELUXE",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pompa-mallonu-deluxe-pre-order/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 2
   },
   "Vinylomania:79520": {
@@ -8900,14 +8928,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Saulius Petreikis",
     "album": "Jūrėse",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/saulius-petreikis-jurese-2/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:80268": {
@@ -8919,15 +8951,19 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 7
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Aleksandras Makejevas",
     "album": "Tėvelis",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/aleksandras-makejevas-tevelis/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
-    "stock": 7
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
+    "stock": 3
   },
   "Vinylomania:82473": {
     "observations": [
@@ -8938,14 +8974,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Donis",
     "album": "Švilpiai (Spalvotas!)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/donis-svilpiai-spalvotas/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:82480": {
@@ -8957,14 +8997,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Andaja",
     "album": "Pavidalai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/andaja-pavidalai/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 3
   },
   "Vinylomania:82500": {
@@ -8976,14 +9020,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Romowe Rikoito",
     "album": "Nawamār",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/romowe-rikoito-nawamar/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:82606": {
@@ -8995,15 +9043,19 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Abudu",
     "album": "Gaisras",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/abudu-gaisras/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
-    "stock": 2
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
+    "stock": 1
   },
   "Vinylomania:82801": {
     "observations": [
@@ -9014,14 +9066,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Kipras Mašanauskas, Romas Lileikis",
     "album": "Requiem 2LP",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kipras-masanauskas-romas-lileikis-requiem-2lp/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:82803": {
@@ -9033,14 +9089,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Lainius su Saule",
     "album": "Patrimpas",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lainius-su-saule-patrimpas/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:82806": {
@@ -9052,14 +9112,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Lainius",
     "album": "Perkūnas",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lainius-perkunas/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:82808": {
@@ -9071,14 +9135,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Lainius",
     "album": "Pykuolis",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/lainius-pykuolis/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:82822": {
@@ -9090,14 +9158,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 6
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 6
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Saulės Kliošas",
     "album": "Paskambink Man",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/saules-kliosas-paskambink-man/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 6
   },
   "Vinylomania:83000": {
@@ -9109,14 +9181,18 @@
       {
         "at": "2026-12-20T17:44:32.764947+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-25T03:03:46.669392+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-20T17:44:32.764947+00:00",
+    "last_attempt": "2026-12-25T03:03:46.669392+00:00",
     "artist": "Sisters On Wire",
     "album": "Horizontai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/indie/sisters-on-wire-horizontai/",
-    "last_checked": "2026-12-20T17:44:32.764947+00:00",
+    "last_checked": "2026-12-25T03:03:46.669392+00:00",
     "stock": 1
   },
   "Vinylomania:83017": {
