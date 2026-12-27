@@ -123,7 +123,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/vaidas-baumila-apzavai-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 84
+    "stock": 83
   },
   "GreenLP:95": {
     "observations": [
@@ -7937,7 +7937,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/sventinis-bankuchenas-paprastas-zmogaus-gyvenimas-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 72
+    "stock": 71
   },
   "GreenLP:18641": {
     "observations": [
@@ -13288,14 +13288,18 @@
       {
         "at": "2026-12-23T02:17:28.803478+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T02:17:28.803478+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Various",
     "album": "Lietuvių Liaudies Pasakos",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lietuviu-liaudies-pasakos/",
-    "last_checked": "2026-12-23T02:17:28.803478+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90286": {
@@ -13307,14 +13311,18 @@
       {
         "at": "2026-12-23T02:17:28.803478+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T02:17:28.803478+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Eugenijus Švarcas",
     "album": "Raudonkepuraitė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/eugenijus-svarcas-raudonkepuraite/",
-    "last_checked": "2026-12-23T02:17:28.803478+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90289": {
@@ -13326,14 +13334,18 @@
       {
         "at": "2026-12-23T02:17:28.803478+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T02:17:28.803478+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Various",
     "album": "Lietuvių Liaudies Pasakos",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/various-lietuviu-liaudies-pasakos-2/",
-    "last_checked": "2026-12-23T02:17:28.803478+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90538": {
@@ -13345,14 +13357,18 @@
       {
         "at": "2026-12-23T02:17:28.803478+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T02:17:28.803478+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Kopų Balsai",
     "album": "Kopų Balsai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/kopu-balsai-kopu-balsai/",
-    "last_checked": "2026-12-23T02:17:28.803478+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90595": {
@@ -13364,14 +13380,18 @@
       {
         "at": "2026-12-23T02:17:28.803478+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T02:17:28.803478+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "LTSR Valstybinis Pučiamųjų Instrumentų Orkestras „Trimitas“",
     "album": "Estradinis Koncertas",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/ltsr-valstybinis-puciamuju-instrumentu-orkestras-trimitas-estradinis-koncertas/",
-    "last_checked": "2026-12-23T02:17:28.803478+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90788": {
@@ -13383,14 +13403,18 @@
       {
         "at": "2026-12-23T02:17:28.803478+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T02:17:28.803478+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Giedrė Kaukaitė, Lithuanian Chamber Orchestra , Conducted By S. Sondeckis, Musica Humana",
     "album": "Giedrė Kaukaitė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/giedre-kaukaite-lithuanian-chamber-orchestra-conducted-by-s-sondeckis-musica-humana-%e2%80%8e-giedre-kaukaite/",
-    "last_checked": "2026-12-23T02:17:28.803478+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90791": {
@@ -13402,14 +13426,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Birutė Almonaitytė",
     "album": "Dainuoja Birutė Almonaitytė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/birute-almonaityte-%e2%80%8e-dainuoja-birute-almonaityte/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:90800": {
@@ -13421,14 +13449,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "A. Raudonikis",
     "album": "Lietuvos Televizijos Ir Radijo Moterų Vokalinis Oktetas – A. Raudonikio Estradinės Dainos",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/a-raudonikis-lietuvos-televizijos-ir-radijo-moteru-vokalinis-oktetas-a-raudonikio-estradines-dainos/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:93767": {
@@ -13440,14 +13472,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Berniukų Ir Jaunuolių Choras „Ąžuoliukas“",
     "album": "Kalėdų Giesmės",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/berniuku-ir-jaunuoliu-choras-azuoliukas-kaledu-giesmes/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:95098": {
@@ -13459,14 +13495,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Nerija",
     "album": "Nerija",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/nerija-nerija/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:95282": {
@@ -13478,14 +13518,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Estradinės Melodijos",
     "album": "Vokalinis-Instrumentinis Ansamblis „Estradinės Melodijos“",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/estradines-melodijos-vokalinis-instrumentinis-ansamblis-estradines-melodijos-2/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:95286": {
@@ -13497,14 +13541,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Vygandas Telksnys",
     "album": "Vygando Telksnio Estradinės Dainos",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vygandas-telksnys-vygando-telksnio-estradines-dainos-2/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:95527": {
@@ -13516,14 +13564,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Estradinės Melodijos",
     "album": "Estradinės Melodijos",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/estradines-melodijos-estradines-melodijos/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:97044": {
@@ -13533,7 +13585,7 @@
         "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Virgis Stakėnas",
     "album": "Vakaras (Baladės)",
     "source": "Vinylomania",
@@ -13550,14 +13602,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Mikalojus Novikas",
     "album": "Dainuokim – Po Du!",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/mikalojus-novikas-dainuokim-po-du/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:98261": {
@@ -13569,14 +13625,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "A. Lindgren",
     "album": "Mažylis Ir Karlsonas, Kuris Gyvena Ant Stogo",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/pasakos/a-lindgren-mazylis-ir-karlsonas-kuris-gyvena-ant-stogo/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:98913": {
@@ -13588,14 +13648,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Nijolė Tallat-Kelpšaitė",
     "album": "Nijolė Tallat-Kelpšaitė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/nijole-tallat-kelpsaite-%e2%80%8e-nijole-tallat-kelpsaite/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:98943": {
@@ -13607,14 +13671,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Трио Современной Джазовой Музыки=Siuolaikines Dziazo Muzikos Trio",
     "album": "Concerto Grosso",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/%d1%82%d1%80%d0%b8%d0%be-%d1%81%d0%be%d0%b2%d1%80%d0%b5%d0%bc%d0%b5%d0%bd%d0%bd%d0%be%d0%b9-%d0%b4%d0%b6%d0%b0%d0%b7%d0%be%d0%b2%d0%be%d0%b9-%d0%bc%d1%83%d0%b7%d1%8b%d0%ba%d0%b8siuolaikines-dziazo-mu/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:99312": {
@@ -13626,14 +13694,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Various",
     "album": "Aukštaitija. Valsai, Polkos, Maršai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/various-%e2%80%8e-aukstaitija-valsai-polkos-marsai/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:99322": {
@@ -13645,14 +13717,18 @@
       {
         "at": "2026-12-23T09:55:37.032484+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-27T14:31:29.333027+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-23T09:55:37.032484+00:00",
+    "last_attempt": "2026-12-27T14:31:29.333027+00:00",
     "artist": "Konradas Kaveckas",
     "album": "Susitikt Tave Norėčiau Vėlei (Konrado Kavecko Kūriniai)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/konradas-kaveckas-susitikt-tave-noreciau-velei-konrado-kavecko-kuriniai/",
-    "last_checked": "2026-12-23T09:55:37.032484+00:00",
+    "last_checked": "2026-12-27T14:31:29.333027+00:00",
     "stock": 1
   },
   "Vinylomania:99354": {
