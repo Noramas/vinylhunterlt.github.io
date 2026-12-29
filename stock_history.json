@@ -837,7 +837,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/leon-somov-jazzu-lees-and-seas-2lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 23
+    "stock": 22
   },
   "GreenLP:1427": {
     "observations": [
@@ -4983,7 +4983,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/marijonas-mikutavicius-saules-vartai-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 51
+    "stock": 50
   },
   "GreenLP:12728": {
     "observations": [
@@ -5067,7 +5067,7 @@
     "source": "GreenLP",
     "url": "https://greenlp.lt/2-donatai-lp/",
     "last_checked": "2026-12-18T06:01:14.428739+00:00",
-    "stock": 18
+    "stock": 17
   },
   "GreenLP:14086": {
     "observations": [
@@ -9750,14 +9750,18 @@
       {
         "at": "2026-12-25T10:26:36.904881+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T10:26:36.904881+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Mr. Jumbo",
     "album": "Necropolis",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/hardrock/mr-jumbo-necropolis/",
-    "last_checked": "2026-12-25T10:26:36.904881+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:90320": {
@@ -9773,14 +9777,18 @@
       {
         "at": "2026-12-25T10:26:36.904881+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T10:26:36.904881+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "",
     "album": "Gediminas Dapkevičius : Vizijų Simfonija Žaltys",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gediminas-dapkevicius-viziju-simfonija-zaltys/",
-    "last_checked": "2026-12-25T10:26:36.904881+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:91096": {
@@ -9796,14 +9804,18 @@
       {
         "at": "2026-12-25T10:26:36.904881+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T10:26:36.904881+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Dr. Green",
     "album": "The Sounds Of Black & White Radio (Spalvotas)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/punk/dr-green-the-sounds-of-black-white-radio-spalvotas/",
-    "last_checked": "2026-12-25T10:26:36.904881+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:91099": {
@@ -9819,15 +9831,19 @@
       {
         "at": "2026-12-25T10:26:36.904881+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T10:26:36.904881+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Bora",
     "album": "Battery Cage / The Split Program",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/punk/bora-battery-cage-the-split-program/",
-    "last_checked": "2026-12-25T10:26:36.904881+00:00",
-    "stock": 2
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
+    "stock": 1
   },
   "Vinylomania:92807": {
     "observations": [
@@ -9842,14 +9858,18 @@
       {
         "at": "2026-12-25T10:26:36.904881+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-25T10:26:36.904881+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "FC Baseball",
     "album": "Lùna",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/fc-baseball-%e2%80%8e-luna/",
-    "last_checked": "2026-12-25T10:26:36.904881+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 2
   },
   "Vinylomania:92811": {
@@ -9865,14 +9885,18 @@
       {
         "at": "2026-12-25T10:26:36.904881+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T10:26:36.904881+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "FC Baseball",
     "album": "Žvėrynė",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/fc-baseball-zveryne/",
-    "last_checked": "2026-12-25T10:26:36.904881+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:92813": {
@@ -9888,14 +9912,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "FC Baseball",
     "album": "Aš Sakydamas Kursiu",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/pop-rock/fc-baseball-as-sakydamas-kursiu/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 2
   },
   "Vinylomania:93940": {
@@ -9911,14 +9939,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "",
     "album": "Monika Liu ir LNOBT simfoninis orkestras (live)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/monika-liu-ir-lnobt-simfoninis-orkestras-live/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:94193": {
@@ -9934,15 +9966,19 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 4
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Delfinai",
     "album": "Svajonės",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/delfinai-svajones/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
-    "stock": 4
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
+    "stock": 3
   },
   "Vinylomania:95109": {
     "observations": [
@@ -9957,14 +9993,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Trio Claviola, Vytautas Giedraitis, Jurgis Juozapaitis, Ugnė Antanavičiūtė",
     "album": "Trio Claviola",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/trio-claviola-vytautas-giedraitis-jurgis-juozapaitis-ugne-antanaviciute-trio-claviola/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:95642": {
@@ -9980,14 +10020,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Vaidas Baumila",
     "album": "Apžavai",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/vaidas-baumila-apzavai-baltas/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:96039": {
@@ -10003,14 +10047,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Gintas Rožė",
     "album": "Paranorama 12“",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gintas-roze-paranorama-12/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:97296": {
@@ -10026,14 +10074,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Gin’Gas",
     "album": "Tirpsta",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/gingas-tirpsta/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 2
   },
   "Vinylomania:97391": {
@@ -10049,14 +10101,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Jonas Mašanauskas",
     "album": "Senieji Vilniaus Stogai. Geriausios Dainos (1960-1969)",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/jonas-masanauskas-%e2%80%8e-senieji-vilniaus-stogai-geriausios-dainos-1960-1969/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 2
   },
   "Vinylomania:97446": {
@@ -10072,14 +10128,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Pelenai",
     "album": "Pelenai II",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/soft-rock/pelenai-pelenai-ii/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 3
   },
   "Vinylomania:97639": {
@@ -10095,14 +10155,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 2
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 2
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Konstantinas Lilas",
     "album": "Niekas Nėra Tikra",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/konstantinas-lilas-niekas-nera-tikra/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 2
   },
   "Vinylomania:97892": {
@@ -10116,7 +10180,7 @@
         "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Arina & Veto Bank",
     "album": "How Are You A.M.E.R.I.K.A.",
     "source": "Vinylomania",
@@ -10137,14 +10201,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Modus",
     "album": "Modus 1994-1998",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/modus-%e2%80%8e-modus-1994-1998/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:98050": {
@@ -10160,14 +10228,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 3
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 3
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Kamanių Šilelis",
     "album": "Arti",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/rock/folk-rock/kamaniu-silelis-arti/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 3
   },
   "Vinylomania:98598": {
@@ -10183,14 +10255,18 @@
       {
         "at": "2026-12-25T17:43:43.403629+00:00",
         "stock": 1
+      },
+      {
+        "at": "2026-12-29T23:34:31.323976+00:00",
+        "stock": 1
       }
     ],
-    "last_attempt": "2026-12-25T17:43:43.403629+00:00",
+    "last_attempt": "2026-12-29T23:34:31.323976+00:00",
     "artist": "Andrius Mamontovas",
     "album": "Mono Arba Stereo",
     "source": "Vinylomania",
     "url": "https://vinylomania.lt/prekes/lietuviu/andrius-mamontovas-mono-arba-stereo/",
-    "last_checked": "2026-12-25T17:43:43.403629+00:00",
+    "last_checked": "2026-12-29T23:34:31.323976+00:00",
     "stock": 1
   },
   "Vinylomania:98874": {
