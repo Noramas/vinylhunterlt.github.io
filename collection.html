@@ -696,7 +696,32 @@ const DRIVE_CSV_BACKUP_NAME = "my-vinyl-lp_backup.csv";
 const DRIVE_SCOPES = "openid email profile https://www.googleapis.com/auth/drive.file";
 
 let driveTokenClient = null;
-let driveAccessToken = "";       // tik atmintyje, niekada localStorage
+let driveAccessToken = "";       // atmintyje + sessionStorage (tik ši skirtuko sesija, ~1 val.)
+const DRIVE_SESSION_KEY = "myVinylDriveSession.v1";
+function storeDriveSession(expiresIn){
+  try{
+    let expires = Date.now() + Math.max(60,(expiresIn||3600)-60)*1000;
+    if(!expiresIn){
+      const old = JSON.parse(sessionStorage.getItem(DRIVE_SESSION_KEY) || "null");
+      if(old && old.token === driveAccessToken && old.expires) expires = old.expires;
+    }
+    sessionStorage.setItem(DRIVE_SESSION_KEY, JSON.stringify({
+      token: driveAccessToken, email: driveEmail, expires
+    }));
+  }catch{}
+}
+function clearDriveSession(){ try{ sessionStorage.removeItem(DRIVE_SESSION_KEY); }catch{} }
+function restoreDriveSession(){
+  try{
+    const s = JSON.parse(sessionStorage.getItem(DRIVE_SESSION_KEY) || "null");
+    if(s && s.token && s.expires > Date.now()){
+      driveAccessToken = s.token; driveEmail = s.email || "";
+      return true;
+    }
+  }catch{}
+  clearDriveSession();
+  return false;
+}
 let driveEmail = "";
 let driveFolderId = "", driveJsonId = "", driveCsvId = "";
 let driveJsonBackupId = "", driveCsvBackupId = "";
@@ -742,6 +767,7 @@ function initDriveClient(){
       const waiter = driveTokenWaiter; driveTokenWaiter = null;
       if(resp && resp.access_token){
         driveAccessToken = resp.access_token;
+        storeDriveSession(resp.expires_in);
         if(waiter) waiter.resolve(resp.access_token);
       }else{
         const err = new Error(t("googleNotConfirmed",{detail:resp && resp.error ? " (" + resp.error + ")" : ""}));
@@ -784,7 +810,7 @@ async function driveFetch(url, options = {}, mayRetry = true){
       await requestDriveToken("");
       return driveFetch(url, options, false);
     }catch{
-      driveAccessToken = ""; driveReady = false; refreshDriveUi();
+      driveAccessToken = ""; driveReady = false; clearDriveSession(); refreshDriveUi();
       throw new Error(t("sessionExpired"));
     }
   }
@@ -980,6 +1006,7 @@ async function driveSignIn(promptValue){
   await requestDriveToken(promptValue);
   refreshDriveUi();
   await driveSetupAndSync();
+  storeDriveSession();
   try{ localStorage.setItem(DRIVE_SIGNED_IN_KEY, "1"); }catch{}
   refreshDriveUi();
 }
@@ -1006,7 +1033,7 @@ $("driveSaveNow").onclick = () => {
 };
 $("driveSignOut").onclick = () => {
   const token = driveAccessToken;
-  driveAccessToken = ""; driveEmail = ""; driveReady = false;
+  driveAccessToken = ""; driveEmail = ""; driveReady = false; clearDriveSession();
   driveFolderId = driveJsonId = driveCsvId = ""; driveJsonBackupId = driveCsvBackupId = "";
   driveKnownModified = ""; driveLastSave = "";
   clearTimeout(driveTimer);
@@ -1056,10 +1083,16 @@ window.addEventListener("storage",e=>{
   await loadCollection(); render();
   // Jei šioje naršyklėje jau buvo prisijungta, bandome prisijungti tyliai.
   try{
-    if(localStorage.getItem(DRIVE_SIGNED_IN_KEY)){
+    if(restoreDriveSession()){
+      refreshDriveUi();
+      driveSetupAndSync().then(()=>{ storeDriveSession(); refreshDriveUi(); }).catch(() => {
+        driveAccessToken = ""; driveReady = false; clearDriveSession(); refreshDriveUi();
+        driveStatus(t("restoreFailed"));
+      });
+    }else if(localStorage.getItem(DRIVE_SIGNED_IN_KEY)){
       driveStatus(t("restoringSignIn"));
       driveSignIn("").catch(() => {
-        driveAccessToken = ""; driveReady = false; refreshDriveUi();
+        driveAccessToken = ""; driveReady = false; clearDriveSession(); refreshDriveUi();
         driveStatus(t("restoreFailed"));
       });
     }
