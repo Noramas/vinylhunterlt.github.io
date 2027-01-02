@@ -54,6 +54,10 @@ label input,label select{margin-top:5px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#dfb875;color:#141414;font-weight:bold;padding:13px 20px;border-radius:12px;box-shadow:0 8px 30px #000a;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:92vw;text-align:center}
 #toast.show{opacity:1;transform:translateX(-50%)}
 button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
+.fmt-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0 0}
+.fmt-tabs button{border-radius:999px;padding:8px 18px;font-weight:bold}
+.fmt-tabs button.active{background:#dfb875;color:#141414;border-color:#dfb875}
+.fmt-badge{display:inline-block;background:#333;border:1px solid #555;color:#dfb875;border-radius:6px;padding:0 7px;font-size:12px;font-weight:bold;margin-right:6px;vertical-align:1px}
 .toolbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:14px 0}
 @media(max-width:600px){.toolbar{grid-template-columns:1fr}.cover{width:70px;height:70px}}
 </style>
@@ -74,6 +78,12 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
   </div>
   <p id="status" data-i18n="loadingCatalog">Kraunamas katalogas kainoms…</p>
 
+  <div class="fmt-tabs" id="viewTabs">
+    <button type="button" data-view="all" class="active" data-i18n="fmtAll">Visi</button>
+    <button type="button" data-view="LP">LP</button>
+    <button type="button" data-view="MC">MC</button>
+    <button type="button" data-view="CD">CD</button>
+  </div>
   <div class="toolbar">
     <input id="filter" type="search" data-i18n-ph="filterPh" placeholder="Filtruoti kolekciją…">
     <select id="sort">
@@ -98,6 +108,11 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
 
   <section class="panel">
     <h2 data-i18n="addFromCatalog">Pridėti iš katalogo</h2>
+    <div class="fmt-tabs" id="catalogTabs" style="margin:0 0 10px">
+      <button type="button" data-cat="LP" class="active">LP</button>
+      <button type="button" data-cat="MC">MC</button>
+      <button type="button" data-cat="CD">CD</button>
+    </div>
     <input id="catalogSearch" type="search" data-i18n-ph="catalogSearchPh" placeholder="Ieškoti kataloge: atlikėjas arba pavadinimas…">
     <div id="catalogResults"></div>
     <p class="note" data-i18n="catalogNote">Pasirinkus iš katalogo, kaina prisiriša automatiškai ir atsinaujina kartu su katalogu.</p>
@@ -113,7 +128,7 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
       <div class="row"><button id="toggleExtraFields" type="button">＋ Papildomi laukai</button></div>
       <div class="grid" id="extraFields" hidden style="margin-top:12px">
         <label><span data-i18n="year">Metai</span><input name="year" inputmode="numeric" placeholder="1975"></label>
-        <label><span data-i18n="format">Formatas</span><input name="format" placeholder="LP, 2LP, 12&quot;…"></label>
+        <label><span data-i18n="format">Formatas</span><input name="format" list="formatList" placeholder="LP, 2LP, MC, CD…"><datalist id="formatList"><option value="LP"></option><option value="2LP"></option><option value="MC"></option><option value="CD"></option></datalist></label>
         <label><span data-i18n="label">Leidykla</span><input name="label"></label>
         <label><span data-i18n="catalogNumber">Katalogo numeris</span><input name="catalog_number"></label>
         <label>Barcode / EAN<input name="barcode"></label>
@@ -176,6 +191,9 @@ let collection = [];
 let demoKeys = new Set(); // viešo demo sąrašo (collection.json) įrašai — į Drive nekeliami
 let catalog = [];
 let catalogReady = false;
+let viewFormat = "all";       // sąrašo rodinys: all / LP / MC / CD
+let catalogFormat = "LP";     // katalogo paieškos formatas
+let mcCdCatalog = [], mcCdIndex = [], mcCdReady = false, mcCdPromise = null;
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -195,6 +213,7 @@ lt:{
   sortValue:"Rikiuoti: vertė (didžiausia pirma)", sortValueAsc:"Rikiuoti: vertė (mažiausia pirma)",
   sortYear:"Rikiuoti: metai (seniausi pirma)", sortYearDesc:"Rikiuoti: metai (naujausi pirma)",
   show10:"Rodyti po 10", show20:"Rodyti po 20", show50:"Rodyti po 50", showAll:"Rodyti visas",
+  fmtAll:"Visi", mcCdLoading:"Kraunamas MC/CD katalogas…", mcCdLoadFailed:"Nepavyko įkelti MC/CD katalogo.",
   addFromCatalog:"Pridėti iš katalogo", catalogSearchPh:"Ieškoti kataloge: atlikėjas arba pavadinimas…",
   catalogNote:"Pasirinkus iš katalogo, kaina prisiriša automatiškai ir atsinaujina kartu su katalogu.",
   addManual:"Pridėti ranka", artist:"Atlikėjas", album:"Pavadinimas", year:"Metai", format:"Formatas",
@@ -274,6 +293,7 @@ en:{
   sortValue:"Sort: value (highest first)", sortValueAsc:"Sort: value (lowest first)",
   sortYear:"Sort: year (oldest first)", sortYearDesc:"Sort: year (newest first)",
   show10:"Show 10 per page", show20:"Show 20 per page", show50:"Show 50 per page", showAll:"Show all",
+  fmtAll:"All", mcCdLoading:"Loading MC/CD catalog…", mcCdLoadFailed:"Could not load the MC/CD catalog.",
   addFromCatalog:"Add from catalog", catalogSearchPh:"Search catalog: artist or title…",
   catalogNote:"When you pick from the catalog, the price is linked automatically and updates with the catalog.",
   addManual:"Add manually", artist:"Artist", album:"Title", year:"Year", format:"Format",
@@ -384,8 +404,14 @@ function median(a){
   const s=[...a].sort((x,y)=>x-y), m=Math.floor(s.length/2);
   return s.length%2 ? s[m] : (s[m-1]+s[m])/2;
 }
+function formatClass(item){
+  const f = String((item && item.format) || item || "");
+  if(/\b(mc|cassette|kaset)/i.test(f)) return "MC";
+  if(/(?:^|[\dx\s+])cd\b/i.test(f)) return "CD";
+  return "LP";
+}
 function keyOf(item){
-  return norm(item.artist)+"|"+norm(item.album)+"|"+(item.catalog_number||item.barcode||item.year||"");
+  return formatClass(item)+"|"+norm(item.artist)+"|"+norm(item.album)+"|"+(item.catalog_number||item.barcode||item.year||"");
 }
 function cleanItem(raw){
   const get=(...names)=>{ for(const n of names){ if(raw[n]!=null && String(raw[n]).trim()!=="") return String(raw[n]).trim(); } return ""; };
@@ -462,18 +488,43 @@ function addItems(items){
 
 /* ---------- price matching ---------- */
 let catalogIndex=[];
-function buildIndex(){
-  catalogIndex=catalog.map(r=>({
+function indexOf(rows){
+  return rows.map(r=>({
     r, na:norm(r.artist), nb:norm(r.album),
     price:typeof r.price_value==="number" ? r.price_value : parseFloat(String(r.price||"").replace(",","."))
   }));
 }
+function buildIndex(){ catalogIndex=indexOf(catalog); }
+function loadMcCd(){
+  if(mcCdReady) return Promise.resolve(true);
+  if(mcCdPromise) return mcCdPromise;
+  mcCdPromise = fetch("mc_cd_catalog.json",{cache:"no-store"})
+    .then(r=>{ if(!r.ok) throw new Error("mc_cd_catalog.json "+r.status); return r.json(); })
+    .then(data=>{
+      mcCdCatalog = (Array.isArray(data) ? data : []).map(r=>({
+        ...r,
+        id: String(r.id).startsWith("CDholikas:") ? r.id : "CDholikas:"+r.id,
+        source: r.source || "CDholikas",
+        url: r.url && !/^https?:/.test(r.url) ? "https://cdholikas.lt/products/"+r.url : r.url
+      }));
+      mcCdIndex = indexOf(mcCdCatalog);
+      mcCdReady = true;
+      render();
+      const cs=$("catalogSearch");
+      if(cs && cs.value && catalogFormat!=="LP") cs.dispatchEvent(new Event("input"));
+      return true;
+    })
+    .catch(()=>{ mcCdPromise=null; return false; });
+  return mcCdPromise;
+}
 function priceFor(item){
-  if(!catalogReady) return null;
+  const cls = formatClass(item);
+  if(cls==="LP" ? !catalogReady : !mcCdReady) return null;
+  const index = cls==="LP" ? catalogIndex : mcCdIndex.filter(x=>formatClass(x.r)===cls);
   const na=norm(item.artist), nb=norm(item.album);
   const nbTokens=new Set(nb.split(" ").filter(Boolean));
   const matches=[];
-  for(const x of catalogIndex){
+  for(const x of index){
     if(!(x.price>0)) continue;
     let ok=false;
     if(item.catalog_id && String(x.r.id)===item.catalog_id) ok=true;
@@ -505,7 +556,8 @@ let currentPage=1;
 function render(){
   const q=norm($("filter").value);
   const rows=collection.map((item,i)=>({item,i,p:priceFor(item)}))
-    .filter(({item})=>!q || norm(item.artist+" "+item.album).includes(q));
+    .filter(({item})=>(viewFormat==="all" || formatClass(item)===viewFormat) &&
+      (!q || norm(item.artist+" "+item.album).includes(q)));
   const sort=$("sort").value;
   const addedTime=r=>r.item.added_at?Date.parse(r.item.added_at)||0:0;
   rows.sort((a,b)=>{
@@ -526,6 +578,7 @@ function render(){
 
   let count=0,totalMedian=0,totalLow=0,priced=0;
   for(const item of collection){
+    if(viewFormat!=="all" && formatClass(item)!==viewFormat) continue;
     const qty=item.quantity||1; count+=qty;
     const p=priceFor(item);
     if(p){ priced+=qty; totalMedian+=p.median*qty; totalLow+=p.min*qty; }
@@ -537,17 +590,17 @@ function render(){
 
   $("list").innerHTML = pageRows.length ? pageRows.map(({item,i,p})=>{
     const img=p?.cheapest?.image;
-    const meta=[item.year,item.format,item.label,item.catalog_number,item.condition==="Nauja"?t("conditionNew"):item.condition,
+    const meta=[item.year,(item.format && item.format!==formatClass(item))?item.format:"",item.label,item.catalog_number,item.condition==="Nauja"?t("conditionNew"):item.condition,
       item.quantity>1?("× "+item.quantity):"",item.notes].filter(Boolean).join(" · ");
     return `<article class="record">
       ${img?`<img class="cover" src="${esc(img)}" alt="" loading="lazy">`:`<div class="cover cover-ph">💿</div>`}
       <div class="info">
         <h3>${item.artist===item.album?esc(item.album):esc((item.artist==="Nežinomas atlikėjas"||item.artist==="Unknown artist")?t("unknownArtist"):item.artist)+" — "+esc(item.album)}</h3>
-        <div class="meta">${esc(meta)}</div>
+        <div class="meta"><span class="fmt-badge">${formatClass(item)}</span>${esc(meta)}</div>
         ${p?`<div class="price">~${eur(p.median)}</div>
              <div class="sources">${t("cheapest",{price:eur(p.min)})} · ${t("offers",{count:p.count})} · ${esc(p.sources.join(", "))}
              ${p.cheapest.url?`· <a href="${esc(p.cheapest.url)}" target="_blank" rel="noopener noreferrer">${t("cheapestOffer")}</a>`:""}</div>`
-           :`<div class="sources">${catalogReady?t("priceNotFound"):t("priceCalculating")}</div>`}
+           :`<div class="sources">${(formatClass(item)==="LP"?catalogReady:mcCdReady)?t("priceNotFound"):t("priceCalculating")}</div>`}
       </div>
       <button class="del" data-del="${i}" title="${t("remove")}">✕</button>
     </article>`;
@@ -573,20 +626,41 @@ function render(){
 $("catalogSearch").addEventListener("input",e=>{
   const q=norm(e.target.value), box=$("catalogResults");
   if(q.length<3){ box.innerHTML=""; return; }
-  if(!catalogReady){ box.innerHTML='<p class="note">'+t("catalogLoading")+'</p>'; return; }
-  const found=catalogIndex.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
+  if(catalogFormat==="LP" && !catalogReady){ box.innerHTML='<p class="note">'+t("catalogLoading")+'</p>'; return; }
+  if(catalogFormat!=="LP" && !mcCdReady){
+    box.innerHTML='<p class="note">'+t("mcCdLoading")+'</p>';
+    loadMcCd().then(ok=>{ if(!ok) box.innerHTML='<p class="note">'+t("mcCdLoadFailed")+'</p>'; });
+    return;
+  }
+  const index = catalogFormat==="LP" ? catalogIndex : mcCdIndex.filter(x=>formatClass(x.r)===catalogFormat);
+  const found=index.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
   box.innerHTML=found.length?found.map((x,idx)=>`
     <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div>${x.r.artist&&x.r.album?`<b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}`:esc(x.r.artist||x.r.album)}
-      <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${x.price>0?eur(x.price):t("noPrice")}</div></div>
+      <div class="sources">${esc([formatClass(x.r),x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${x.price>0?eur(x.price):t("noPrice")}</div></div>
       <button data-add="${idx}">${t("haveIt")}</button></div>`).join("")
     :'<p class="note">'+t("catalogNoResults")+'</p>';
   box.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
+      format:r.format||catalogFormat,
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
     notify(!res.added?(res.invalid?t("addEmpty"):t("alreadyInList")):res.saved?t("addedCatalog",{name:[r.artist,r.album].filter(Boolean).join(" — ")}):t("addedNotSaved"));
     if(res.added){ b.textContent=t("addedBtn"); b.classList.add("added"); b.disabled=true; }
   });
+});
+
+/* ---------- format tabs ---------- */
+document.querySelectorAll("#viewTabs button").forEach(b=>b.onclick=()=>{
+  viewFormat=b.dataset.view;
+  document.querySelectorAll("#viewTabs button").forEach(x=>x.classList.toggle("active",x===b));
+  currentPage=1; render();
+});
+document.querySelectorAll("#catalogTabs button").forEach(b=>b.onclick=()=>{
+  catalogFormat=b.dataset.cat;
+  document.querySelectorAll("#catalogTabs button").forEach(x=>x.classList.toggle("active",x===b));
+  if(catalogFormat!=="LP") loadMcCd();
+  const cs=$("catalogSearch");
+  if(cs.value) cs.dispatchEvent(new Event("input")); else $("catalogResults").innerHTML="";
 });
 
 /* ---------- manual add ---------- */
@@ -598,6 +672,7 @@ $("toggleExtraFields").onclick=()=>{
 $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
+  if(!data.format && (viewFormat==="MC" || viewFormat==="CD")) data.format=viewFormat;
   const res=addItems([data]);
   notify(!res.added?(res.invalid?t("enterArtistAlbum"):t("alreadyInList")):res.saved?t("addedManual",{name:[data.artist,data.album].filter(Boolean).join(" — ")}):t("addedNotSavedShort"));
   if(res.added) e.target.reset();
@@ -1110,6 +1185,7 @@ window.addEventListener("storage",e=>{
     $("status").textContent=t("catalogLoadFailed",{error:err.message});
   }
   render();
+  loadMcCd();
 })();
 </script>
 </body>
