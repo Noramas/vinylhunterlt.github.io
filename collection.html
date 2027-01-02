@@ -42,6 +42,9 @@ label input,label select{margin-top:5px}
 .match{display:flex;gap:10px;align-items:center;border:1px solid #333;border-radius:10px;padding:10px;margin-top:8px;background:#202020}
 .match div{flex:1;min-width:0}
 #status{color:#aaa;font-size:14px;margin:10px 0}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#dfb875;color:#141414;font-weight:bold;padding:13px 20px;border-radius:12px;box-shadow:0 8px 30px #000a;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:92vw;text-align:center}
+#toast.show{opacity:1;transform:translateX(-50%)}
+button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
 .toolbar{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin:14px 0}
 @media(max-width:600px){.toolbar{grid-template-columns:1fr}.cover{width:70px;height:70px}}
 </style>
@@ -127,6 +130,7 @@ label input,label select{margin-top:5px}
     </p>
   </section>
 </main>
+<div id="toast" role="status"></div>
 
 <script>
 "use strict";
@@ -171,8 +175,14 @@ function cleanItem(raw){
   return item.artist && item.album ? item : null;
 }
 function saveLocal(){
-  localStorage.setItem(LS_KEY, JSON.stringify(collection));
+  try{ localStorage.setItem(LS_KEY, JSON.stringify(collection)); }catch(e){}
   $("localNote").textContent = "Rodoma lokali kopija iš šios naršyklės (dar neįkelta į GitHub).";
+}
+let toastTimer=null;
+function notify(msg){
+  $("status").textContent=msg;
+  const t=$("toast"); t.textContent=msg; t.classList.add("show");
+  clearTimeout(toastTimer); toastTimer=setTimeout(()=>t.classList.remove("show"),4000);
 }
 function addItems(items){
   const seen=new Set(collection.map(keyOf));
@@ -184,7 +194,7 @@ function addItems(items){
     if(seen.has(k)){ skipped++; continue; }
     seen.add(k); collection.push(item); added++;
   }
-  if(added) saveLocal();
+  if(added){ saveLocal(); $("filter").value=""; }
   render();
   return {added,skipped};
 }
@@ -289,7 +299,8 @@ $("catalogSearch").addEventListener("input",e=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
-    $("status").textContent=res.added?`Pridėta: ${r.artist} — ${r.album}`:"Ši plokštelė jau sąraše.";
+    notify(res.added?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"Ši plokštelė jau sąraše.");
+    if(res.added){ b.textContent="✓ Pridėta"; b.classList.add("added"); b.disabled=true; }
   });
 });
 
@@ -298,7 +309,7 @@ $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
   const res=addItems([data]);
-  $("status").textContent=res.added?`Pridėta: ${data.artist} — ${data.album}`:"Tokia plokštelė jau sąraše.";
+  notify(res.added?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"Tokia plokštelė jau sąraše.");
   if(res.added) e.target.reset();
 });
 $("filter").addEventListener("input",render);
@@ -344,9 +355,9 @@ $("importFile").addEventListener("change",async e=>{
       });
     }
     const res=addItems(items);
-    $("status").textContent=`Importuota: ${res.added}, praleista (dublikatai / be atlikėjo ar pavadinimo): ${res.skipped}.`;
+    notify(`Importuota: ${res.added}, praleista (dublikatai / be atlikėjo ar pavadinimo): ${res.skipped}.`);
   }catch(err){
-    $("status").textContent="Importas nepavyko: "+err.message;
+    notify("Importas nepavyko: "+err.message);
   }
   e.target.value="";
 });
@@ -370,13 +381,13 @@ $("loadSample").onclick=()=>{
     {artist:"Keith Jarrett",album:"The Köln Concert",year:"1975",format:"2LP",label:"ECM Records"},
     {artist:"Pink Floyd",album:"The Dark Side of the Moon",year:"1973",format:"LP",label:"Harvest",catalog_number:"SHVL 804"}
   ]);
-  $("status").textContent=`Pavyzdinių LP pridėta: ${res.added}. Juos galima pašalinti ✕ mygtuku.`;
+  notify(`Pavyzdinių LP pridėta: ${res.added}. Sąrašas puslapio viršuje, pašalinti galima ✕ mygtuku.`);
 };
 $("resetLocal").onclick=async()=>{
   localStorage.removeItem(LS_KEY);
   $("localNote").textContent="";
   await loadCollection(); render();
-  $("status").textContent="Grįžta prie collection.json iš repozitorijos.";
+  notify("Grįžta prie collection.json iš repozitorijos.");
 };
 
 /* ---------- load ---------- */
