@@ -773,6 +773,10 @@ async function driveSaveNow(){
   }
   if(driveSaving){ drivePending = true; return; }
   driveSaving = true;
+  driveStatus("Saugoma į Google Drive…");
+  notify("Saugoma į Google Drive…");
+  $("driveSaveNow").disabled = true;
+  $("driveSaveNow").textContent = "Saugoma…";
   try{
     // Konflikto apsauga: ar failas Drive pasikeitė nuo paskutinio mūsų matymo?
     if(driveJsonId && driveKnownModified){
@@ -798,13 +802,19 @@ async function driveSaveNow(){
     const csvMeta = await driveUpload(driveCsvId, DRIVE_CSV_NAME, "text/csv", collectionCsv());
     driveCsvId = csvMeta.id || driveCsvId;
     driveLastSave = new Date().toLocaleTimeString("lt-LT");
-    driveStatus("✓ Išsaugota į Google Drive " + driveLastSave + " (" + collection.length +
-      " įrašų, aplankas „" + DRIVE_FOLDER_NAME + "“" + (driveEmail ? ", " + driveEmail : "") + ").");
+    const okMsg = "✓ Išsaugota į Google Drive " + driveLastSave + " (" + collection.length +
+      " įrašų, aplankas „" + DRIVE_FOLDER_NAME + "“" + (driveEmail ? ", " + driveEmail : "") + ").";
+    driveStatus(okMsg);
+    notify(okMsg);
   }catch(err){
-    driveStatus("⚠️ Nepavyko išsaugoti į Google Drive: " + err.message +
-      " Sąrašas liko šioje naršyklėje, bandysiu vėl po kito pakeitimo.");
+    const failMsg = "⚠️ Nepavyko išsaugoti į Google Drive: " + err.message +
+      " Sąrašas liko šioje naršyklėje, bandysiu vėl po kito pakeitimo.";
+    driveStatus(failMsg);
+    notify(failMsg);
   }finally{
     driveSaving = false;
+    $("driveSaveNow").disabled = false;
+    $("driveSaveNow").textContent = "Išsaugoti į Drive dabar";
     if(drivePending){ drivePending = false; scheduleDriveSave(); }
   }
 }
