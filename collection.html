@@ -7,6 +7,7 @@
 <meta name="description" content="Asmeninis vinilinių plokštelių sąrašas su apytiksle kolekcijos verte pagal parduotuvių kainas.">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
 <style>
 *{box-sizing:border-box}
 body{margin:0;background:#101010;color:#fff;font-family:Arial,sans-serif}
@@ -125,6 +126,20 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
       <button id="resetLocal" type="button">Grįžti prie collection.json</button>
     </div>
     <p class="note" id="localNote"></p>
+    <h3 style="margin:16px 0 6px">Sąrašas tavo Google Drive</h3>
+    <p class="note">
+      Prisijungus per Google, sąrašas saugomas tavo paties Google Drive aplanke
+      <code>my-vinyl-lp</code>: <code>collection.json</code> (pagrindinis failas) ir
+      <code>kolekcija.csv</code> (žmogui skaitomas sąrašas, atidaromas Sheets/Excel).
+      Kiekvienas žmogus mato tik savo sąrašą. Svetainė prašo leidimo tik tiems failams,
+      kuriuos pati sukūrė, — viso tavo Drive ji nemato.
+    </p>
+    <div class="row">
+      <button id="driveSignIn" type="button" class="primary">Prisijungti per Google</button>
+      <button id="driveSaveNow" type="button">Išsaugoti į Drive dabar</button>
+      <button id="driveSignOut" type="button">Atsijungti</button>
+    </div>
+    <p class="note" id="driveStatus"></p>
     <h3 style="margin:16px 0 6px">Automatinis išsaugojimas į GitHub</h3>
     <p class="note">
       Įvesk GitHub raktą (fine-grained token) ir sąrašas po kiekvieno pakeitimo pats
@@ -222,6 +237,7 @@ function saveLocal(){
   }
   $("localNote").textContent = `Išsaugota šioje naršyklėje (${collection.length} įrašų).`;
   if(typeof scheduleGithubSave==="function") scheduleGithubSave();
+  if(typeof scheduleDriveSave==="function") scheduleDriveSave();
   return true;
 }
 let toastTimer=null;
@@ -421,11 +437,12 @@ const CSV_HEAD="atlikėjas;pavadinimas;metai;formatas;leidykla;katalogo numeris;
 $("downloadTemplate").onclick=()=>download("kolekcija-sablonas.csv",
   "\ufeff"+CSV_HEAD+"\nPink Floyd;The Dark Side of the Moon;1973;LP;Harvest;SHVL 804;;VG+;1;\n","text/csv;charset=utf-8");
 $("exportJson").onclick=()=>download("collection.json",JSON.stringify(collection,null,2)+"\n","application/json");
-$("exportCsv").onclick=()=>{
+function collectionCsv(){
   const lines=collection.map(i=>[i.artist,i.album,i.year,i.format,i.label,i.catalog_number,i.barcode,i.condition,i.quantity,i.notes]
     .map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(";"));
-  download("kolekcija.csv","\ufeff"+CSV_HEAD+"\n"+lines.join("\n")+"\n","text/csv;charset=utf-8");
-};
+  return "\ufeff"+CSV_HEAD+"\n"+lines.join("\n")+(lines.length?"\n":"");
+}
+$("exportCsv").onclick=()=>download("kolekcija.csv",collectionCsv(),"text/csv;charset=utf-8");
 $("loadSample").onclick=()=>{
   const res=addItems([
     {artist:"Jan Garbarek",album:"Rites",year:"1998",format:"2LP",label:"ECM Records"},
@@ -518,6 +535,286 @@ $("ghForgetToken").onclick=()=>{
   refreshGhUi();
   notify("Raktas pamirštas. Automatinis išsaugojimas išjungtas.");
 };
+
+/* ---------- Google Drive sinchronizacija ---------- */
+// TODO: įrašyk Google Cloud OAuth Client ID (Web application), kai jį sukursi.
+// Kol tuščia, Drive skydelis rodo, kad nustatymas dar nebaigtas.
+const GOOGLE_CLIENT_ID = "937258052954-0vhptveek2tv4jngf9lc98kdhjc3752v.apps.googleusercontent.com";
+const DRIVE_FOLDER_NAME = "my-vinyl-lp";
+const DRIVE_JSON_NAME = "collection.json";
+const DRIVE_CSV_NAME = "kolekcija.csv";
+const DRIVE_SCOPES = "openid email profile https://www.googleapis.com/auth/drive.file";
+
+let driveTokenClient = null;
+let driveAccessToken = "";       // tik atmintyje, niekada localStorage
+let driveEmail = "";
+let driveFolderId = "", driveJsonId = "", driveCsvId = "";
+let driveKnownModified = "";     // collection.json modifiedTime, kurį paskutinį matėme
+let driveReady = false;          // aplankas ir failai rasti/sukurti
+let driveTimer = null, driveSaving = false, drivePending = false;
+let driveSuppressSchedule = false;
+let driveLastSave = "";
+let driveTokenWaiter = null;     // {resolve, reject} laukiančiam token užklausimui
+
+function driveStatus(msg){ $("driveStatus").textContent = msg; }
+function refreshDriveUi(){
+  const configured = !!GOOGLE_CLIENT_ID;
+  const signedIn = !!driveAccessToken;
+  $("driveSignIn").disabled = !configured || signedIn;
+  $("driveSignOut").disabled = !signedIn;
+  $("driveSaveNow").disabled = !configured;
+  if(!configured){
+    driveStatus("Google Drive prisijungimas dar nenustatytas (trūksta OAuth Client ID) — sąrašas kol kas laikomas kaip iki šiol.");
+  }else if(signedIn){
+    driveStatus("Prisijungta: " + (driveEmail || "Google paskyra") +
+      (driveLastSave ? " · paskutinis išsaugojimas į Drive: " + driveLastSave : " · sąrašas saugomas tavo Drive aplanke „" + DRIVE_FOLDER_NAME + "“."));
+  }else{
+    driveStatus("Neprisijungta. Prisijunk per Google, kad sąrašas būtų saugomas tavo Drive aplanke „" + DRIVE_FOLDER_NAME + "“.");
+  }
+}
+function initDriveClient(){
+  if(!GOOGLE_CLIENT_ID || driveTokenClient) return !!driveTokenClient;
+  if(!(window.google && google.accounts && google.accounts.oauth2)) return false;
+  driveTokenClient = google.accounts.oauth2.initTokenClient({
+    client_id: GOOGLE_CLIENT_ID,
+    scope: DRIVE_SCOPES,
+    callback: resp => {
+      const waiter = driveTokenWaiter; driveTokenWaiter = null;
+      if(resp && resp.access_token){
+        driveAccessToken = resp.access_token;
+        if(waiter) waiter.resolve(resp.access_token);
+      }else{
+        const err = new Error("Google nepatvirtino prisijungimo" + (resp && resp.error ? " (" + resp.error + ")" : "") + ".");
+        if(waiter) waiter.reject(err);
+      }
+    },
+    error_callback: err => {
+      const waiter = driveTokenWaiter; driveTokenWaiter = null;
+      if(waiter) waiter.reject(new Error("Google prisijungimo langas uždarytas arba įvyko klaida" + (err && err.type ? " (" + err.type + ")" : "") + "."));
+    }
+  });
+  return true;
+}
+function waitForGis(){
+  return new Promise((resolve, reject) => {
+    let tries = 0;
+    const tick = () => {
+      if(initDriveClient()) return resolve();
+      if(++tries > 50) return reject(new Error("nepavyko užkrauti Google prisijungimo bibliotekos (patikrink internetą)."));
+      setTimeout(tick, 200);
+    };
+    tick();
+  });
+}
+async function requestDriveToken(promptValue){
+  await waitForGis();
+  return new Promise((resolve, reject) => {
+    driveTokenWaiter = {resolve, reject};
+    driveTokenClient.requestAccessToken({prompt: promptValue});
+  });
+}
+async function driveFetch(url, options = {}, mayRetry = true){
+  const res = await fetch(url, {
+    ...options,
+    headers: {Authorization: "Bearer " + driveAccessToken, ...(options.headers || {})}
+  });
+  if(res.status === 401 && mayRetry){
+    // Prieigos raktas paseno — vienas tylus bandymas atnaujinti ir pakartoti.
+    try{
+      await requestDriveToken("");
+      return driveFetch(url, options, false);
+    }catch{
+      driveAccessToken = ""; driveReady = false; refreshDriveUi();
+      throw new Error("Google prisijungimas paseno — prisijunk iš naujo mygtuku „Prisijungti per Google“.");
+    }
+  }
+  if(!res.ok){
+    let detail = "";
+    try{ const data = await res.json(); detail = data?.error?.message || ""; }catch{}
+    if(res.status === 403) throw new Error("Google Drive neleido veiksmo (403" + (detail ? ": " + detail : "") + "). Patikrink, ar suteikei leidimą failams.");
+    if(res.status === 404) throw new Error("Drive aplankas arba failas nerastas (404) — gal jis buvo ištrintas. Prisijunk iš naujo, sukursiu iš naujo.");
+    throw new Error("Google Drive atsakė " + res.status + (detail ? ": " + detail : "") + ".");
+  }
+  return res;
+}
+async function driveList(query){
+  const url = "https://www.googleapis.com/drive/v3/files?spaces=drive&pageSize=100" +
+    "&fields=" + encodeURIComponent("files(id,name,mimeType,modifiedTime,version,size)") +
+    "&q=" + encodeURIComponent(query);
+  const res = await driveFetch(url, {cache: "no-store"});
+  const data = await res.json();
+  return data.files || [];
+}
+const driveQ = s => "'" + String(s).replace(/\\/g, "\\\\").replace(/'/g, "\\'") + "'";
+async function driveCreateFolder(){
+  const res = await driveFetch("https://www.googleapis.com/drive/v3/files?fields=id,name,modifiedTime", {
+    method: "POST",
+    headers: {"Content-Type": "application/json"},
+    body: JSON.stringify({name: DRIVE_FOLDER_NAME, mimeType: "application/vnd.google-apps.folder"})
+  });
+  return res.json();
+}
+async function driveUpload(fileId, name, mimeType, content){
+  const boundary = "myvinyl" + Math.random().toString(36).slice(2) + Date.now().toString(36);
+  const metadata = fileId ? {name, mimeType} : {name, mimeType, parents: [driveFolderId]};
+  const body =
+    "--" + boundary + "\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n" +
+    JSON.stringify(metadata) + "\r\n" +
+    "--" + boundary + "\r\nContent-Type: " + mimeType + "\r\n\r\n" +
+    content + "\r\n--" + boundary + "--";
+  const url = fileId
+    ? "https://www.googleapis.com/upload/drive/v3/files/" + encodeURIComponent(fileId) + "?uploadType=multipart&fields=id,name,modifiedTime,version"
+    : "https://www.googleapis.com/upload/drive/v3/files?uploadType=multipart&fields=id,name,modifiedTime,version";
+  const res = await driveFetch(url, {
+    method: fileId ? "PATCH" : "POST",
+    headers: {"Content-Type": "multipart/related; boundary=" + boundary},
+    body
+  });
+  return res.json();
+}
+async function driveDownloadJson(fileId){
+  const res = await driveFetch("https://www.googleapis.com/drive/v3/files/" + encodeURIComponent(fileId) + "?alt=media", {cache: "no-store"});
+  const text = await res.text();
+  if(!text.trim()) return [];
+  const data = JSON.parse(text);
+  const items = Array.isArray(data) ? data : (data.collection || []);
+  return items.map(cleanItem).filter(Boolean);
+}
+function mergeUnion(localItems, remoteItems){
+  const seen = new Set(localItems.map(keyOf));
+  return [...localItems, ...remoteItems.filter(it => !seen.has(keyOf(it)))];
+}
+function applyCollection(items){
+  collection = items;
+  driveSuppressSchedule = true;
+  try{ saveLocal(); }finally{ driveSuppressSchedule = false; }
+  render();
+}
+async function driveSetupAndSync(){
+  driveStatus("Jungiamasi prie Google Drive…");
+  // Kas prisijungė?
+  try{
+    const res = await driveFetch("https://www.googleapis.com/oauth2/v3/userinfo", {cache: "no-store"});
+    const info = await res.json();
+    driveEmail = info.email || "";
+  }catch(e){ if(!driveAccessToken) throw e; /* el. paštas nebūtinas */ }
+
+  const folders = await driveList(
+    "name=" + driveQ(DRIVE_FOLDER_NAME) +
+    " and mimeType='application/vnd.google-apps.folder' and trashed=false");
+  driveFolderId = folders.length ? folders[0].id : (await driveCreateFolder()).id;
+
+  const inFolder = name => driveList(
+    "name=" + driveQ(name) + " and " + driveQ(driveFolderId) + " in parents and trashed=false");
+  const [jsonFiles, csvFiles] = await Promise.all([inFolder(DRIVE_JSON_NAME), inFolder(DRIVE_CSV_NAME)]);
+  driveJsonId = jsonFiles.length ? jsonFiles[0].id : "";
+  driveCsvId = csvFiles.length ? csvFiles[0].id : "";
+  driveKnownModified = jsonFiles.length ? (jsonFiles[0].modifiedTime || "") : "";
+
+  // Sujungiame Drive sąrašą su vietiniu — nieko netriname.
+  let remoteItems = [];
+  if(driveJsonId){
+    try{ remoteItems = await driveDownloadJson(driveJsonId); }
+    catch(e){ if(!driveAccessToken) throw e; remoteItems = []; }
+  }
+  const merged = mergeUnion(collection, remoteItems);
+  const localChanged = JSON.stringify(merged) !== JSON.stringify(collection);
+  const remoteChanged = !driveJsonId || JSON.stringify(merged) !== JSON.stringify(remoteItems);
+  if(localChanged) applyCollection(merged);
+  driveReady = true;
+  refreshDriveUi();
+  if(remoteChanged || !driveCsvId){
+    // Tuščias/naujas Drive failas + esamas vietinis sąrašas = perkėlimas į Drive.
+    await driveSaveNow();
+  }else{
+    driveStatus("✓ Prisijungta: " + (driveEmail || "Google paskyra") + " · sąrašas Drive aplanke „" +
+      DRIVE_FOLDER_NAME + "“ (" + collection.length + " įrašų).");
+  }
+}
+async function driveSaveNow(){
+  if(!driveAccessToken){
+    driveStatus("Pirmiausia prisijunk per Google.");
+    return;
+  }
+  if(!driveReady){
+    try{ await driveSetupAndSync(); }
+    catch(err){ driveStatus("⚠️ Nepavyko prisijungti prie Google Drive: " + err.message); }
+    return;
+  }
+  if(driveSaving){ drivePending = true; return; }
+  driveSaving = true;
+  try{
+    // Konflikto apsauga: ar failas Drive pasikeitė nuo paskutinio mūsų matymo?
+    if(driveJsonId && driveKnownModified){
+      const res = await driveFetch(
+        "https://www.googleapis.com/drive/v3/files/" + encodeURIComponent(driveJsonId) +
+        "?fields=id,modifiedTime,version", {cache: "no-store"});
+      const meta = await res.json();
+      if(meta.modifiedTime && meta.modifiedTime !== driveKnownModified){
+        const remoteItems = await driveDownloadJson(driveJsonId);
+        if(JSON.stringify(remoteItems) !== JSON.stringify(collection)){
+          const merged = mergeUnion(collection, remoteItems);
+          if(JSON.stringify(merged) !== JSON.stringify(collection)) applyCollection(merged);
+          notify("Drive sąrašas buvo pakeistas kitame įrenginyje — sujungiau abu sąrašus, niekas neprarasta.");
+        }
+        driveKnownModified = meta.modifiedTime;
+      }
+    }
+    const jsonMeta = await driveUpload(driveJsonId, DRIVE_JSON_NAME, "application/json",
+      JSON.stringify(collection, null, 2) + "\n");
+    driveJsonId = jsonMeta.id || driveJsonId;
+    driveKnownModified = jsonMeta.modifiedTime || driveKnownModified;
+    const csvMeta = await driveUpload(driveCsvId, DRIVE_CSV_NAME, "text/csv", collectionCsv());
+    driveCsvId = csvMeta.id || driveCsvId;
+    driveLastSave = new Date().toLocaleTimeString("lt-LT");
+    driveStatus("✓ Išsaugota į Google Drive " + driveLastSave + " (" + collection.length +
+      " įrašų, aplankas „" + DRIVE_FOLDER_NAME + "“" + (driveEmail ? ", " + driveEmail : "") + ").");
+  }catch(err){
+    driveStatus("⚠️ Nepavyko išsaugoti į Google Drive: " + err.message +
+      " Sąrašas liko šioje naršyklėje, bandysiu vėl po kito pakeitimo.");
+  }finally{
+    driveSaving = false;
+    if(drivePending){ drivePending = false; scheduleDriveSave(); }
+  }
+}
+function scheduleDriveSave(){
+  if(driveSuppressSchedule || !driveAccessToken || !driveReady) return;
+  driveStatus("Laukiama išsaugojimo į Google Drive…");
+  clearTimeout(driveTimer);
+  driveTimer = setTimeout(driveSaveNow, 1500);
+}
+$("driveSignIn").onclick = async () => {
+  if(!GOOGLE_CLIENT_ID){ refreshDriveUi(); return; }
+  driveStatus("Atidaromas Google prisijungimas…");
+  try{
+    await requestDriveToken("");
+    refreshDriveUi();
+    await driveSetupAndSync();
+  }catch(err){
+    driveStatus("⚠️ Prisijungti nepavyko: " + err.message);
+    refreshDriveUi();
+    if(driveAccessToken) driveStatus("⚠️ Prisijungta, bet Drive sinchronizacija nepavyko: " + err.message);
+  }
+};
+$("driveSaveNow").onclick = () => {
+  if(!GOOGLE_CLIENT_ID){ refreshDriveUi(); return; }
+  if(!driveAccessToken){ $("driveSignIn").click(); return; }
+  driveSaveNow();
+};
+$("driveSignOut").onclick = () => {
+  const token = driveAccessToken;
+  driveAccessToken = ""; driveEmail = ""; driveReady = false;
+  driveFolderId = driveJsonId = driveCsvId = ""; driveKnownModified = ""; driveLastSave = "";
+  clearTimeout(driveTimer);
+  if(token && window.google && google.accounts && google.accounts.oauth2){
+    try{ google.accounts.oauth2.revoke(token, () => {}); }catch{}
+  }
+  refreshDriveUi();
+  notify("Atsijungta nuo Google. Sąrašas lieka tavo Drive aplanke „" + DRIVE_FOLDER_NAME + "“.");
+};
+refreshDriveUi();
+if(GOOGLE_CLIENT_ID) waitForGis().catch(() => {});
+
 
 /* ---------- load ---------- */
 async function loadCollection(){
