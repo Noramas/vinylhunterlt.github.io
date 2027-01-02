@@ -129,8 +129,10 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
     <h3 style="margin:16px 0 6px">Sąrašas tavo Google Drive</h3>
     <p class="note">
       Prisijungus per Google, sąrašas saugomas tavo paties Google Drive aplanke
-      <code>my-vinyl-lp</code>: <code>collection.json</code> (pagrindinis failas) ir
-      <code>kolekcija.csv</code> (žmogui skaitomas sąrašas, atidaromas Sheets/Excel).
+      <code>my-vinyl-lp</code>: <code>my-vinyl-lp.json</code> (pagrindinis failas) ir
+      <code>my-vinyl-lp.csv</code> (žmogui skaitomas sąrašas, atidaromas Sheets/Excel),
+      o prieš perrašant daromos <code>my-vinyl-lp_backup</code> kopijos.
+      Neprisijungus rodomas viešas demo sąrašas — jis į tavo Drive nekeliamas.
       Kiekvienas žmogus mato tik savo sąrašą. Svetainė prašo leidimo tik tiems failams,
       kuriuos pati sukūrė, — viso tavo Drive ji nemato.
     </p>
@@ -169,6 +171,7 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
 "use strict";
 const LS_KEY = "myVinylCollection.v1";
 let collection = [];
+let demoKeys = new Set(); // viešo demo sąrašo (collection.json) įrašai — į Drive nekeliami
 let catalog = [];
 let catalogReady = false;
 
@@ -236,7 +239,6 @@ function saveLocal(){
     return false;
   }
   $("localNote").textContent = `Išsaugota šioje naršyklėje (${collection.length} įrašų).`;
-  if(typeof scheduleGithubSave==="function") scheduleGithubSave();
   if(typeof scheduleDriveSave==="function") scheduleDriveSave();
   return true;
 }
@@ -728,7 +730,9 @@ async function driveSetupAndSync(){
     try{ remoteItems = await driveDownloadJson(driveJsonId); }
     catch(e){ if(!driveAccessToken) throw e; remoteItems = []; }
   }
-  const merged = mergeUnion(collection, remoteItems);
+  // Viešo demo įrašai į asmeninį Drive sąrašą nekeliami.
+  const ownLocal = collection.filter(it => !demoKeys.has(keyOf(it)));
+  const merged = mergeUnion(ownLocal, remoteItems);
   const localChanged = JSON.stringify(merged) !== JSON.stringify(collection);
   const remoteChanged = !driveJsonId || JSON.stringify(merged) !== JSON.stringify(remoteItems);
   if(localChanged) applyCollection(merged);
@@ -857,6 +861,7 @@ async function loadCollection(){
     const data=r.ok?await r.json():[];
     repoItems=Array.isArray(data)?data:(data.collection||[]);
   }catch{}
+  demoKeys=new Set(repoItems.map(keyOf));
   if(localItems===null){ collection=repoItems; return; }
   // Sujungiame: lokali kopija + repozitorijos įrašai, kurių lokalioje dar nėra.
   // Taip tuščia lokali kopija nepaslepia į GitHub jau įkelto sąrašo.
