@@ -281,6 +281,8 @@ function render(){
 
   document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{
     collection.splice(Number(b.dataset.del),1); saveLocal(); render();
+    const cs=$("catalogSearch");
+    if(cs.value) cs.dispatchEvent(new Event("input"));
   });
 }
 
