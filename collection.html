@@ -51,7 +51,7 @@ label input,label select{margin-top:5px}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#dfb875;color:#141414;font-weight:bold;padding:13px 20px;border-radius:12px;box-shadow:0 8px 30px #000a;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:92vw;text-align:center}
 #toast.show{opacity:1;transform:translateX(-50%)}
 button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
-.toolbar{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin:14px 0}
+.toolbar{display:grid;grid-template-columns:2fr 1fr 1fr;gap:10px;margin:14px 0}
 @media(max-width:600px){.toolbar{grid-template-columns:1fr}.cover{width:70px;height:70px}}
 </style>
 </head>
@@ -73,12 +73,24 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
   <div class="toolbar">
     <input id="filter" type="search" placeholder="Filtruoti kolekciją…">
     <select id="sort">
-      <option value="artist">Rikiuoti: atlikėjas</option>
+      <option value="added-desc">Rikiuoti: naujausios pirma</option>
+      <option value="added-asc">Rikiuoti: seniausios pirma</option>
+      <option value="artist">Rikiuoti: atlikėjas (A–Ž)</option>
+      <option value="album">Rikiuoti: pavadinimas (A–Ž)</option>
       <option value="value">Rikiuoti: vertė (didžiausia pirma)</option>
-      <option value="year">Rikiuoti: metai</option>
+      <option value="value-asc">Rikiuoti: vertė (mažiausia pirma)</option>
+      <option value="year">Rikiuoti: metai (seniausi pirma)</option>
+      <option value="year-desc">Rikiuoti: metai (naujausi pirma)</option>
+    </select>
+    <select id="pageSize">
+      <option value="10">Rodyti po 10</option>
+      <option value="20" selected>Rodyti po 20</option>
+      <option value="50">Rodyti po 50</option>
+      <option value="0">Rodyti visas</option>
     </select>
   </div>
   <div id="list"></div>
+  <div class="row" id="pager" style="justify-content:center"></div>
 
   <section class="panel">
     <h2>Pridėti iš katalogo</h2>
@@ -192,7 +204,8 @@ function cleanItem(raw){
     condition:get("condition","būklė","bukle"),
     quantity:Math.max(1,parseInt(get("quantity","kiekis","qty"))||1),
     notes:get("notes","pastabos","note"),
-    catalog_id:get("catalog_id","id")
+    catalog_id:get("catalog_id","id"),
+    added_at:get("added_at","pridėta","prideta")
   };
   item.artist=item.artist.replace(/[\u200e\u200f\ufeff]/g,"").trim();
   item.album=item.album.replace(/[\u200e\u200f\ufeff]/g,"").trim();
@@ -242,10 +255,11 @@ function addItems(items){
     if(!item){ invalid++; continue; }
     const k=keyOf(item);
     if(seen.has(k)){ skipped++; continue; }
+    if(!item.added_at) item.added_at=new Date().toISOString();
     seen.add(k); collection.push(item); added++;
   }
   let saved=true;
-  if(added){ saved=saveLocal(); $("filter").value=""; }
+  if(added){ saved=saveLocal(); $("filter").value=""; currentPage=1; }
   render();
   return {added,skipped,invalid,saved};
 }
@@ -291,16 +305,28 @@ function priceFor(item){
 }
 
 /* ---------- rendering ---------- */
+let currentPage=1;
 function render(){
   const q=norm($("filter").value);
   const rows=collection.map((item,i)=>({item,i,p:priceFor(item)}))
     .filter(({item})=>!q || norm(item.artist+" "+item.album).includes(q));
   const sort=$("sort").value;
+  const addedTime=r=>r.item.added_at?Date.parse(r.item.added_at)||0:0;
   rows.sort((a,b)=>{
+    if(sort==="added-desc") return addedTime(b)-addedTime(a) || b.i-a.i;
+    if(sort==="added-asc") return addedTime(a)-addedTime(b) || a.i-b.i;
     if(sort==="value") return (b.p?.median||0)-(a.p?.median||0);
-    if(sort==="year") return String(a.item.year).localeCompare(String(b.item.year));
+    if(sort==="value-asc") return (a.p?.median||0)-(b.p?.median||0);
+    if(sort==="year") return String(a.item.year||"9999").localeCompare(String(b.item.year||"9999"));
+    if(sort==="year-desc") return String(b.item.year||"").localeCompare(String(a.item.year||""));
+    if(sort==="album") return (a.item.album+a.item.artist).localeCompare(b.item.album+b.item.artist,"lt");
     return (a.item.artist+a.item.album).localeCompare(b.item.artist+b.item.album,"lt");
   });
+  const pageSize=parseInt($("pageSize").value)||0;
+  const pageCount=pageSize?Math.max(1,Math.ceil(rows.length/pageSize)):1;
+  if(currentPage>pageCount) currentPage=pageCount;
+  if(currentPage<1) currentPage=1;
+  const pageRows=pageSize?rows.slice((currentPage-1)*pageSize,currentPage*pageSize):rows;
 
   let count=0,totalMedian=0,totalLow=0,priced=0;
   for(const item of collection){
@@ -313,7 +339,7 @@ function render(){
   $("statLow").textContent=priced?eur(totalLow):"–";
   $("statPriced").textContent=count?priced+" / "+count:"–";
 
-  $("list").innerHTML = rows.length ? rows.map(({item,i,p})=>{
+  $("list").innerHTML = pageRows.length ? pageRows.map(({item,i,p})=>{
     const img=p?.cheapest?.image;
     const meta=[item.year,item.format,item.label,item.catalog_number,item.condition,
       item.quantity>1?("× "+item.quantity):"",item.notes].filter(Boolean).join(" · ");
@@ -331,6 +357,15 @@ function render(){
     </article>`;
   }).join("") : `<div class="panel"><p class="note">Sąrašas tuščias. Pridėk LP iš katalogo, ranka arba importuok XLSX/CSV failą.
     Testui gali įkelti pavyzdinius LP žemiau esančiu mygtuku.</p></div>`;
+
+  $("pager").innerHTML = pageCount>1
+    ? `<button id="pagePrev" ${currentPage<=1?"disabled":""}>← Ankstesnis</button>
+       <span class="note">Puslapis ${currentPage} iš ${pageCount} · rodoma ${pageRows.length} iš ${rows.length}</span>
+       <button id="pageNext" ${currentPage>=pageCount?"disabled":""}>Kitas →</button>`
+    : (rows.length?`<span class="note">Rodoma ${rows.length} įrašų</span>`:"");
+  const prev=$("pagePrev"), next=$("pageNext");
+  if(prev) prev.onclick=()=>{ currentPage--; render(); window.scrollTo({top:0,behavior:"smooth"}); };
+  if(next) next.onclick=()=>{ currentPage++; render(); window.scrollTo({top:0,behavior:"smooth"}); };
 
   document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{
     collection.splice(Number(b.dataset.del),1); saveLocal(); render();
@@ -372,8 +407,9 @@ $("addForm").addEventListener("submit",e=>{
   notify(!res.added?(res.invalid?"Įrašyk bent atlikėją arba pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${[data.artist,data.album].filter(Boolean).join(" — ")}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
   if(res.added) e.target.reset();
 });
-$("filter").addEventListener("input",render);
-$("sort").addEventListener("change",render);
+$("filter").addEventListener("input",()=>{ currentPage=1; render(); });
+$("sort").addEventListener("change",()=>{ currentPage=1; render(); });
+$("pageSize").addEventListener("change",()=>{ currentPage=1; render(); });
 
 /* ---------- import / export ---------- */
 function parseCsv(text){
