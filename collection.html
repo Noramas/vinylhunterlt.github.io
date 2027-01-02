@@ -125,10 +125,26 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
       <button id="resetLocal" type="button">Grįžti prie collection.json</button>
     </div>
     <p class="note" id="localNote"></p>
+    <h3 style="margin:16px 0 6px">Automatinis išsaugojimas į GitHub</h3>
     <p class="note">
-      Kaip išsaugoti visam laikui: pakeitimai pirmiausia laikomi tik šioje naršyklėje.
-      Eksportuok <code>collection.json</code> ir įkelk jį į GitHub repozitoriją (arba atsiųsk Muse) —
-      tada sąrašas bus matomas visiems ir visur. Sąrašas viešas, todėl jautrių pastabų nerašyk.
+      Įvesk GitHub raktą (fine-grained token) ir sąrašas po kiekvieno pakeitimo pats
+      išsaugos į repozitoriją <code>Noramas/my-vinyl-lp</code> kaip <code>collection.json</code> —
+      tada jis bus tas pats visuose įrenginiuose. Raktas laikomas tik šioje naršyklėje ir
+      siunčiamas tik į GitHub. Kurti raktą: GitHub → Settings → Developer settings →
+      Personal access tokens → Fine-grained tokens → Generate new token; Repository access:
+      tik <code>my-vinyl-lp</code>; Permissions → Contents: <b>Read and write</b>.
+      Sąrašas viešas, todėl jautrių pastabų nerašyk.
+    </p>
+    <div class="row">
+      <input id="ghToken" type="password" placeholder="GitHub raktas (github_pat_…)" autocomplete="off" style="flex:1;min-width:220px">
+      <button id="ghSaveToken" type="button" class="primary">Įjungti automatinį išsaugojimą</button>
+      <button id="ghSyncNow" type="button">Išsaugoti į GitHub dabar</button>
+      <button id="ghForgetToken" type="button">Pamiršti raktą</button>
+    </div>
+    <p class="note" id="ghStatus"></p>
+    <p class="note">
+      Be rakto pakeitimai laikomi tik šioje naršyklėje; tada eksportuok
+      <code>collection.json</code> ir įkelk jį į GitHub repozitoriją (arba atsiųsk Muse).
     </p>
   </section>
 </main>
@@ -185,7 +201,8 @@ function saveLocal(){
     $("localNote").textContent = "⚠️ Ši naršyklė neišsaugojo sąrašo (privatus režimas arba užblokuota svetainės atmintis) — po perkrovimo įrašai dings. Eksportuok collection.json arba naudok kitą naršyklę.";
     return false;
   }
-  $("localNote").textContent = `Išsaugota šioje naršyklėje (${collection.length} įrašų, dar neįkelta į GitHub).`;
+  $("localNote").textContent = `Išsaugota šioje naršyklėje (${collection.length} įrašų).`;
+  if(typeof scheduleGithubSave==="function") scheduleGithubSave();
   return true;
 }
 let toastTimer=null;
@@ -399,8 +416,86 @@ $("loadSample").onclick=()=>{
 $("resetLocal").onclick=async()=>{
   localStorage.removeItem(LS_KEY);
   $("localNote").textContent="";
-  await loadCollection(); render();
+  await loadCollection(); render(); refreshGhUi();
   notify("Grįžta prie collection.json iš repozitorijos.");
+};
+
+/* ---------- GitHub auto-save ---------- */
+const GH_TOKEN_KEY="myVinylGithubToken.v1";
+const GH_API="https://api.github.com/repos/Noramas/my-vinyl-lp/contents/collection.json";
+let ghTimer=null, ghSaving=false, ghPending=false;
+function ghToken(){ try{ return localStorage.getItem(GH_TOKEN_KEY)||""; }catch{ return ""; } }
+function ghStatus(msg){ $("ghStatus").textContent=msg; }
+function b64encodeUtf8(str){
+  const bytes=new TextEncoder().encode(str); let bin="";
+  for(let i=0;i<bytes.length;i+=0x8000) bin+=String.fromCharCode(...bytes.subarray(i,i+0x8000));
+  return btoa(bin);
+}
+function b64decodeUtf8(b64){
+  const bin=atob(String(b64).replace(/\s/g,""));
+  const bytes=Uint8Array.from(bin,c=>c.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
+}
+async function ghSaveToGithub(){
+  const token=ghToken();
+  if(!token) return;
+  if(ghSaving){ ghPending=true; return; }
+  ghSaving=true;
+  try{
+    const headers={Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"};
+    const content=JSON.stringify(collection,null,2)+"\n";
+    for(let attempt=0;attempt<2;attempt++){
+      const getRes=await fetch(GH_API+"?ref=main",{headers,cache:"no-store"});
+      if(getRes.status===401||getRes.status===403) throw new Error("raktas netinka arba neturi teisių (Contents: Read and write, repozitorija my-vinyl-lp)");
+      if(!getRes.ok && getRes.status!==404) throw new Error("GitHub atsakė "+getRes.status);
+      let sha=null, remote=null;
+      if(getRes.ok){ const data=await getRes.json(); sha=data.sha; try{ remote=b64decodeUtf8(data.content||""); }catch{} }
+      if(remote!==null){
+        try{ if(JSON.stringify(JSON.parse(remote))===JSON.stringify(collection)){ ghStatus("✓ Sąrašas GitHub'e jau toks pat ("+collection.length+" įrašų)."); return; } }catch{}
+      }
+      const putRes=await fetch(GH_API,{method:"PUT",headers:{...headers,"Content-Type":"application/json"},
+        body:JSON.stringify({message:"Update LP collection ("+collection.length+" records)",content:b64encodeUtf8(content),branch:"main",...(sha?{sha}:{})})});
+      if(putRes.status===409 && attempt===0) continue;
+      if(!putRes.ok) throw new Error("GitHub atsakė "+putRes.status);
+      ghStatus("✓ Išsaugota į GitHub "+new Date().toLocaleTimeString("lt-LT")+" ("+collection.length+" įrašų). Po minutės sąrašas atsinaujins visuose įrenginiuose.");
+      return;
+    }
+  }catch(err){
+    ghStatus("⚠️ Nepavyko išsaugoti į GitHub: "+err.message+". Sąrašas liko šioje naršyklėje, bandysiu vėl po kito pakeitimo.");
+  }finally{
+    ghSaving=false;
+    if(ghPending){ ghPending=false; scheduleGithubSave(); }
+  }
+}
+function scheduleGithubSave(){
+  if(!ghToken()) return;
+  ghStatus("Laukiama išsaugojimo į GitHub…");
+  clearTimeout(ghTimer);
+  ghTimer=setTimeout(ghSaveToGithub,1500);
+}
+function refreshGhUi(){
+  const has=!!ghToken();
+  $("ghToken").value="";
+  $("ghToken").placeholder=has?"Raktas išsaugotas šioje naršyklėje ✓ (įvesk naują, jei nori pakeisti)":"GitHub raktas (github_pat_…)";
+  if(has && !$("ghStatus").textContent) ghStatus("Automatinis išsaugojimas į GitHub įjungtas.");
+  if(!has) ghStatus("Automatinis išsaugojimas išjungtas — sąrašas laikomas tik šioje naršyklėje.");
+}
+$("ghSaveToken").onclick=()=>{
+  const token=$("ghToken").value.trim();
+  if(!token){ notify("Pirmiausia įklijuok GitHub raktą."); return; }
+  try{ localStorage.setItem(GH_TOKEN_KEY,token); }catch{ notify("Naršyklė neleido išsaugoti rakto."); return; }
+  refreshGhUi();
+  notify("Raktas išsaugotas. Tikrinu ir išsaugau sąrašą į GitHub…");
+  ghSaveToGithub();
+};
+$("ghSyncNow").onclick=()=>{
+  if(!ghToken()){ notify("Pirmiausia įvesk GitHub raktą ir įjunk automatinį išsaugojimą."); return; }
+  ghSaveToGithub();
+};
+$("ghForgetToken").onclick=()=>{
+  try{ localStorage.removeItem(GH_TOKEN_KEY); }catch{}
+  refreshGhUi();
+  notify("Raktas pamirštas. Automatinis išsaugojimas išjungtas.");
 };
 
 /* ---------- load ---------- */
