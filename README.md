@@ -1,2 +1,2 @@
-# Vinyl-hunter-lt
+# https://vinil.lt
 Lietuviškų vinilinių plokštelių paieška
