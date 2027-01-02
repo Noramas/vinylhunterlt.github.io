@@ -79,8 +79,8 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
   <p id="status" data-i18n="loadingCatalog">Kraunamas katalogas kainoms…</p>
 
   <div class="fmt-tabs" id="viewTabs">
-    <button type="button" data-view="all" class="active" data-i18n="fmtAll">Visi</button>
-    <button type="button" data-view="LP">LP</button>
+    <button type="button" data-view="all" data-i18n="fmtAll">Visi</button>
+    <button type="button" data-view="LP" class="active">LP</button>
     <button type="button" data-view="MC">MC</button>
     <button type="button" data-view="CD">CD</button>
   </div>
@@ -191,7 +191,7 @@ let collection = [];
 let demoKeys = new Set(); // viešo demo sąrašo (collection.json) įrašai — į Drive nekeliami
 let catalog = [];
 let catalogReady = false;
-let viewFormat = "all";       // sąrašo rodinys: all / LP / MC / CD
+let viewFormat = "LP";       // sąrašo rodinys: all / LP / MC / CD
 let catalogFormat = "LP";     // katalogo paieškos formatas
 let mcCdCatalog = [], mcCdIndex = [], mcCdReady = false, mcCdPromise = null;
 
@@ -650,17 +650,26 @@ $("catalogSearch").addEventListener("input",e=>{
 });
 
 /* ---------- format tabs ---------- */
-document.querySelectorAll("#viewTabs button").forEach(b=>b.onclick=()=>{
-  viewFormat=b.dataset.view;
-  document.querySelectorAll("#viewTabs button").forEach(x=>x.classList.toggle("active",x===b));
-  currentPage=1; render();
-});
-document.querySelectorAll("#catalogTabs button").forEach(b=>b.onclick=()=>{
-  catalogFormat=b.dataset.cat;
-  document.querySelectorAll("#catalogTabs button").forEach(x=>x.classList.toggle("active",x===b));
-  if(catalogFormat!=="LP") loadMcCd();
+function setCatalogFormat(fmt){
+  catalogFormat=fmt;
+  document.querySelectorAll("#catalogTabs button").forEach(x=>x.classList.toggle("active",x.dataset.cat===fmt));
+  if(fmt!=="LP") loadMcCd();
   const cs=$("catalogSearch");
   if(cs.value) cs.dispatchEvent(new Event("input")); else $("catalogResults").innerHTML="";
+}
+function setViewFormat(fmt){
+  viewFormat=fmt;
+  document.querySelectorAll("#viewTabs button").forEach(x=>x.classList.toggle("active",x.dataset.view===fmt));
+  currentPage=1; render();
+}
+document.querySelectorAll("#viewTabs button").forEach(b=>b.onclick=()=>{
+  setViewFormat(b.dataset.view);
+  // Paieška seka pasirinktą formatą (išskyrus „Visi“ — tada lieka kaip buvo).
+  if(b.dataset.view!=="all") setCatalogFormat(b.dataset.view);
+});
+document.querySelectorAll("#catalogTabs button").forEach(b=>b.onclick=()=>{
+  setCatalogFormat(b.dataset.cat);
+  setViewFormat(b.dataset.cat);
 });
 
 /* ---------- manual add ---------- */
