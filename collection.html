@@ -17,6 +17,9 @@ header h1{margin:0;color:#dfb875;font-size:26px}
 header p{color:#aaa;margin:6px 0 0}
 #driveBadge{display:inline-block;margin-top:10px;padding:7px 12px;border-radius:999px;border:1px solid #555;color:#bbb;font-size:13px;font-weight:bold}
 #driveBadge.on{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
+.lang-toggle{display:inline-flex;gap:4px;margin:10px 0 0 8px;vertical-align:top}
+.lang-toggle button{padding:7px 12px;border-radius:999px;font-size:13px;font-weight:bold}
+.lang-toggle button.active{background:#dfb875;color:#141414;border-color:#dfb875}
 main{max-width:1100px;margin:auto;padding:16px}
 a{color:#dfb875}
 button,.btn{background:#292929;color:#fff;border:1px solid #444;padding:10px 14px;border-radius:10px;cursor:pointer;font-size:14px;display:inline-block;text-decoration:none}
@@ -57,96 +60,97 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
 </head>
 <body>
 <header>
-  <h1>💿 Mano LP kolekcija</h1>
-  <p>Testinė versija · <a href="index.html">← Katalogas ir kainų paieška</a></p>
+  <h1 data-i18n="title">💿 Mano LP kolekcija</h1>
+  <p><span data-i18n="testVersion">Testinė versija</span> · <a href="index.html" data-i18n="catalogLink">← Katalogas ir kainų paieška</a></p>
   <button id="driveBadge" type="button">⚪ Neprisijungta prie Google Drive — prisijungti</button>
+  <span class="lang-toggle"><button id="langLt" type="button">LT</button><button id="langEn" type="button">EN</button></span>
 </header>
 <main>
   <div class="stats">
-    <div class="stat"><span>Plokštelių</span><b id="statCount">–</b></div>
-    <div class="stat"><span>Apytikslė kolekcijos vertė</span><b id="statValue">–</b></div>
-    <div class="stat"><span>Pagal pigiausius pasiūlymus</span><b id="statLow">–</b></div>
-    <div class="stat"><span>Kaina rasta</span><b id="statPriced">–</b></div>
+    <div class="stat"><span data-i18n="statRecords">Plokštelių</span><b id="statCount">–</b></div>
+    <div class="stat"><span data-i18n="statValue">Apytikslė kolekcijos vertė</span><b id="statValue">–</b></div>
+    <div class="stat"><span data-i18n="statLow">Pagal pigiausius pasiūlymus</span><b id="statLow">–</b></div>
+    <div class="stat"><span data-i18n="statPriced">Kaina rasta</span><b id="statPriced">–</b></div>
   </div>
-  <p id="status">Kraunamas katalogas kainoms…</p>
+  <p id="status" data-i18n="loadingCatalog">Kraunamas katalogas kainoms…</p>
 
   <div class="toolbar">
-    <input id="filter" type="search" placeholder="Filtruoti kolekciją…">
+    <input id="filter" type="search" data-i18n-ph="filterPh" placeholder="Filtruoti kolekciją…">
     <select id="sort">
-      <option value="added-desc">Rikiuoti: naujausios pirma</option>
-      <option value="added-asc">Rikiuoti: seniausios pirma</option>
-      <option value="artist">Rikiuoti: atlikėjas (A–Ž)</option>
-      <option value="album">Rikiuoti: pavadinimas (A–Ž)</option>
-      <option value="value">Rikiuoti: vertė (didžiausia pirma)</option>
-      <option value="value-asc">Rikiuoti: vertė (mažiausia pirma)</option>
-      <option value="year">Rikiuoti: metai (seniausi pirma)</option>
-      <option value="year-desc">Rikiuoti: metai (naujausi pirma)</option>
+      <option value="added-desc" data-i18n="sortAddedDesc">Rikiuoti: naujausios pirma</option>
+      <option value="added-asc" data-i18n="sortAddedAsc">Rikiuoti: seniausios pirma</option>
+      <option value="artist" data-i18n="sortArtist">Rikiuoti: atlikėjas (A–Ž)</option>
+      <option value="album" data-i18n="sortAlbum">Rikiuoti: pavadinimas (A–Ž)</option>
+      <option value="value" data-i18n="sortValue">Rikiuoti: vertė (didžiausia pirma)</option>
+      <option value="value-asc" data-i18n="sortValueAsc">Rikiuoti: vertė (mažiausia pirma)</option>
+      <option value="year" data-i18n="sortYear">Rikiuoti: metai (seniausi pirma)</option>
+      <option value="year-desc" data-i18n="sortYearDesc">Rikiuoti: metai (naujausi pirma)</option>
     </select>
     <select id="pageSize">
-      <option value="10">Rodyti po 10</option>
-      <option value="20" selected>Rodyti po 20</option>
-      <option value="50">Rodyti po 50</option>
-      <option value="0">Rodyti visas</option>
+      <option value="10" data-i18n="show10">Rodyti po 10</option>
+      <option value="20" selected data-i18n="show20">Rodyti po 20</option>
+      <option value="50" data-i18n="show50">Rodyti po 50</option>
+      <option value="0" data-i18n="showAll">Rodyti visas</option>
     </select>
   </div>
   <div id="list"></div>
   <div class="row" id="pager" style="justify-content:center"></div>
 
   <section class="panel">
-    <h2>Pridėti iš katalogo</h2>
-    <input id="catalogSearch" type="search" placeholder="Ieškoti kataloge: atlikėjas arba pavadinimas…">
+    <h2 data-i18n="addFromCatalog">Pridėti iš katalogo</h2>
+    <input id="catalogSearch" type="search" data-i18n-ph="catalogSearchPh" placeholder="Ieškoti kataloge: atlikėjas arba pavadinimas…">
     <div id="catalogResults"></div>
-    <p class="note">Pasirinkus iš katalogo, kaina prisiriša automatiškai ir atsinaujina kartu su katalogu.</p>
+    <p class="note" data-i18n="catalogNote">Pasirinkus iš katalogo, kaina prisiriša automatiškai ir atsinaujina kartu su katalogu.</p>
   </section>
 
   <section class="panel">
-    <h2>Pridėti ranka</h2>
+    <h2 data-i18n="addManual">Pridėti ranka</h2>
     <form id="addForm">
       <div class="grid">
-        <label>Atlikėjas<input name="artist"></label>
-        <label>Pavadinimas<input name="album"></label>
+        <label><span data-i18n="artist">Atlikėjas</span><input name="artist"></label>
+        <label><span data-i18n="album">Pavadinimas</span><input name="album"></label>
       </div>
       <div class="row"><button id="toggleExtraFields" type="button">＋ Papildomi laukai</button></div>
       <div class="grid" id="extraFields" hidden style="margin-top:12px">
-        <label>Metai<input name="year" inputmode="numeric" placeholder="1975"></label>
-        <label>Formatas<input name="format" placeholder="LP, 2LP, 12&quot;…"></label>
-        <label>Leidykla<input name="label"></label>
-        <label>Katalogo numeris<input name="catalog_number"></label>
+        <label><span data-i18n="year">Metai</span><input name="year" inputmode="numeric" placeholder="1975"></label>
+        <label><span data-i18n="format">Formatas</span><input name="format" placeholder="LP, 2LP, 12&quot;…"></label>
+        <label><span data-i18n="label">Leidykla</span><input name="label"></label>
+        <label><span data-i18n="catalogNumber">Katalogo numeris</span><input name="catalog_number"></label>
         <label>Barcode / EAN<input name="barcode"></label>
-        <label>Būklė
+        <label><span data-i18n="condition">Būklė</span>
           <select name="condition">
-            <option value="">—</option><option>Nauja</option><option>Mint (M)</option>
+            <option value="">—</option><option value="Nauja" data-i18n="conditionNew">Nauja</option><option>Mint (M)</option>
             <option>Near Mint (NM)</option><option>Very Good Plus (VG+)</option>
             <option>Very Good (VG)</option><option>Good (G)</option>
           </select>
         </label>
-        <label>Kiekis<input name="quantity" type="number" min="1" value="1"></label>
-        <label>Pastabos<input name="notes"></label>
+        <label><span data-i18n="quantity">Kiekis</span><input name="quantity" type="number" min="1" value="1"></label>
+        <label><span data-i18n="notes">Pastabos</span><input name="notes"></label>
       </div>
-      <div class="row"><button class="primary" type="submit">Pridėti į sąrašą</button></div>
+      <div class="row"><button class="primary" type="submit" data-i18n="addToList">Pridėti į sąrašą</button></div>
     </form>
   </section>
 
   <section class="panel">
-    <h2>Importas / eksportas</h2>
-    <p class="note">
+    <h2 data-i18n="importExport">Importas / eksportas</h2>
+    <p class="note" data-i18n-html="importNote">
       Galima importuoti <b>.xlsx</b>, <b>.csv</b> arba <b>.json</b> failą. Stulpelių pavadinimai gali būti lietuviški arba angliški:
       atlikėjas/artist, pavadinimas/album, metai/year, formatas/format, leidykla/label,
       katalogo numeris/catalog, barcode, būklė/condition, kiekis/quantity, pastabos/notes.
       Privalomi tik atlikėjas ir pavadinimas. Dublikatai praleidžiami.
     </p>
     <div class="row">
-      <label class="btn primary" for="importFile">Importuoti failą</label>
+      <label class="btn primary" for="importFile" data-i18n="importFile">Importuoti failą</label>
       <input id="importFile" type="file" accept=".xlsx,.xls,.csv,.json" hidden>
-      <button id="downloadTemplate" type="button">Atsisiųsti CSV šabloną</button>
-      <button id="exportJson" type="button">Eksportuoti collection.json</button>
-      <button id="exportCsv" type="button">Eksportuoti CSV</button>
-      <button id="loadSample" type="button">Įkelti pavyzdinius LP testui</button>
-      <button id="resetLocal" type="button">Grįžti prie collection.json</button>
+      <button id="downloadTemplate" type="button" data-i18n="downloadTemplate">Atsisiųsti CSV šabloną</button>
+      <button id="exportJson" type="button" data-i18n="exportJson">Eksportuoti collection.json</button>
+      <button id="exportCsv" type="button" data-i18n="exportCsv">Eksportuoti CSV</button>
+      <button id="loadSample" type="button" data-i18n="loadSample">Įkelti pavyzdinius LP testui</button>
+      <button id="resetLocal" type="button" data-i18n="resetLocal">Grįžti prie collection.json</button>
     </div>
     <p class="note" id="localNote"></p>
-    <h3 style="margin:16px 0 6px">Sąrašas tavo Google Drive</h3>
-    <p class="note">
+    <h3 style="margin:16px 0 6px" data-i18n="driveHeading">Sąrašas tavo Google Drive</h3>
+    <p class="note" data-i18n-html="driveNote">
       Prisijungus per Google, sąrašas saugomas tavo paties Google Drive aplanke
       <code>my-vinyl-lp</code>: <code>my-vinyl-lp.json</code> (pagrindinis failas) ir
       <code>my-vinyl-lp.csv</code> (žmogui skaitomas sąrašas, atidaromas Sheets/Excel),
@@ -156,9 +160,9 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
       kuriuos pati sukūrė, — viso tavo Drive ji nemato.
     </p>
     <div class="row">
-      <button id="driveSignIn" type="button" class="primary">Prisijungti per Google</button>
-      <button id="driveSaveNow" type="button">Išsaugoti į Drive dabar</button>
-      <button id="driveSignOut" type="button">Atsijungti</button>
+      <button id="driveSignIn" type="button" class="primary" data-i18n="signIn">Prisijungti per Google</button>
+      <button id="driveSaveNow" type="button" data-i18n="saveDriveNow">Išsaugoti į Drive dabar</button>
+      <button id="driveSignOut" type="button" data-i18n="signOut">Atsijungti</button>
     </div>
     <p class="note" id="driveStatus"></p>
   </section>
@@ -175,7 +179,199 @@ let catalogReady = false;
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const eur = v => v == null ? "–" : v.toLocaleString("lt-LT",{style:"currency",currency:"EUR",maximumFractionDigits: v >= 100 ? 0 : 2});
+
+/* ---------- LT/EN kalba (bendra su pagrindine svetaine: localStorage "vhLang") ---------- */
+let lang = "lt";
+try{ if(localStorage.getItem("vhLang")==="en") lang="en"; }catch{}
+const STR = {
+lt:{
+  docTitle:"Mano LP kolekcija | My Vinyl LP",
+  metaDesc:"Asmeninis vinilinių plokštelių sąrašas su apytiksle kolekcijos verte pagal parduotuvių kainas.",
+  title:"💿 Mano LP kolekcija", testVersion:"Testinė versija", catalogLink:"← Katalogas ir kainų paieška",
+  statRecords:"Plokštelių", statValue:"Apytikslė kolekcijos vertė", statLow:"Pagal pigiausius pasiūlymus", statPriced:"Kaina rasta",
+  loadingCatalog:"Kraunamas katalogas kainoms…", filterPh:"Filtruoti kolekciją…",
+  sortAddedDesc:"Rikiuoti: naujausios pirma", sortAddedAsc:"Rikiuoti: seniausios pirma",
+  sortArtist:"Rikiuoti: atlikėjas (A–Ž)", sortAlbum:"Rikiuoti: pavadinimas (A–Ž)",
+  sortValue:"Rikiuoti: vertė (didžiausia pirma)", sortValueAsc:"Rikiuoti: vertė (mažiausia pirma)",
+  sortYear:"Rikiuoti: metai (seniausi pirma)", sortYearDesc:"Rikiuoti: metai (naujausi pirma)",
+  show10:"Rodyti po 10", show20:"Rodyti po 20", show50:"Rodyti po 50", showAll:"Rodyti visas",
+  addFromCatalog:"Pridėti iš katalogo", catalogSearchPh:"Ieškoti kataloge: atlikėjas arba pavadinimas…",
+  catalogNote:"Pasirinkus iš katalogo, kaina prisiriša automatiškai ir atsinaujina kartu su katalogu.",
+  addManual:"Pridėti ranka", artist:"Atlikėjas", album:"Pavadinimas", year:"Metai", format:"Formatas",
+  label:"Leidykla", catalogNumber:"Katalogo numeris", condition:"Būklė", conditionNew:"Nauja",
+  quantity:"Kiekis", notes:"Pastabos", addToList:"Pridėti į sąrašą",
+  extraFieldsShow:"＋ Papildomi laukai", extraFieldsHide:"－ Papildomi laukai",
+  importExport:"Importas / eksportas",
+  importNote:"Galima importuoti <b>.xlsx</b>, <b>.csv</b> arba <b>.json</b> failą. Stulpelių pavadinimai gali būti lietuviški arba angliški: atlikėjas/artist, pavadinimas/album, metai/year, formatas/format, leidykla/label, katalogo numeris/catalog, barcode, būklė/condition, kiekis/quantity, pastabos/notes. Privalomi tik atlikėjas ir pavadinimas. Dublikatai praleidžiami.",
+  importFile:"Importuoti failą", downloadTemplate:"Atsisiųsti CSV šabloną", exportJson:"Eksportuoti collection.json",
+  exportCsv:"Eksportuoti CSV", loadSample:"Įkelti pavyzdinius LP testui", resetLocal:"Grįžti prie collection.json",
+  driveHeading:"Sąrašas tavo Google Drive",
+  driveNote:"Prisijungus per Google, sąrašas saugomas tavo paties Google Drive aplanke <code>my-vinyl-lp</code>: <code>my-vinyl-lp.json</code> (pagrindinis failas) ir <code>my-vinyl-lp.csv</code> (žmogui skaitomas sąrašas, atidaromas Sheets/Excel), o prieš perrašant daromos <code>my-vinyl-lp_backup</code> kopijos. Neprisijungus rodomas viešas demo sąrašas — jis į tavo Drive nekeliamas. Kiekvienas žmogus mato tik savo sąrašą. Svetainė prašo leidimo tik tiems failams, kuriuos pati sukūrė, — viso tavo Drive ji nemato.",
+  signIn:"Prisijungti per Google", signedInBtn:"✓ Prisijungta per Google", saveDriveNow:"Išsaugoti į Drive dabar",
+  savingBtn:"Saugoma…", signOut:"Atsijungti",
+  badgeOff:"⚪ Neprisijungta prie Google Drive — prisijungti",
+  badgeOn:"🟢 Prisijungta: {email} · saugoma į Drive", googleAccount:"Google paskyra",
+  unknownArtist:"Nežinomas atlikėjas",
+  browserNotSaved:"⚠️ Ši naršyklė neišsaugojo sąrašo (privatus režimas arba užblokuota svetainės atmintis) — po perkrovimo įrašai dings. Eksportuok collection.json arba naudok kitą naršyklę.",
+  savedBrowser:"Išsaugota šioje naršyklėje ({count} įrašų).",
+  cheapest:"pigiausia {price}", offers:"pasiūlymų: {count}", cheapestOffer:"pigiausias pasiūlymas",
+  priceNotFound:"Kaina kataloge nerasta", priceCalculating:"Kaina skaičiuojama…", remove:"Pašalinti",
+  emptyList:"Sąrašas tuščias. Pridėk LP iš katalogo, ranka arba importuok XLSX/CSV failą. Testui gali įkelti pavyzdinius LP žemiau esančiu mygtuku.",
+  pagePrev:"← Ankstesnis", pageNext:"Kitas →",
+  pagerInfo:"Puslapis {page} iš {pages} · rodoma {shown} iš {total}", showingCount:"Rodoma {count} įrašų",
+  catalogLoading:"Katalogas dar kraunamas…", noPrice:"kaina nenurodyta", haveIt:"＋ Turiu", addedBtn:"✓ Pridėta",
+  catalogNoResults:"Kataloge nieko nerasta.",
+  addEmpty:"Nepavyko pridėti: įrašas visiškai tuščias.", alreadyInList:"Ši plokštelė jau sąraše.",
+  addedCatalog:"✓ Pridėta į kolekciją: {name}. Sąrašas yra puslapio viršuje.",
+  addedNotSaved:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.",
+  enterArtistAlbum:"Įrašyk bent atlikėją arba pavadinimą.",
+  addedManual:"✓ Pridėta į kolekciją: {name}",
+  addedNotSavedShort:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.",
+  xlsxError:"XLSX skaitytuvas neužsikrovė (reikia interneto). Išsaugok failą kaip CSV ir importuok jį.",
+  imported:"Importuota: {added}, praleista (dublikatai / be atlikėjo ar pavadinimo): {skipped}.",
+  importFailed:"Importas nepavyko: {error}",
+  sampleAdded:"Pavyzdinių LP pridėta: {count}. Sąrašas puslapio viršuje, pašalinti galima ✕ mygtuku.",
+  backToDemo:"Grįžta prie demo sąrašo.",
+  driveNotConfigured:"Google Drive prisijungimas dar nenustatytas (trūksta OAuth Client ID) — sąrašas kol kas laikomas kaip iki šiol.",
+  driveSignedInLastSave:"Prisijungta: {email} · paskutinis išsaugojimas į Drive: {time}",
+  driveSignedInFolder:"Prisijungta: {email} · sąrašas saugomas tavo Drive aplanke „{folder}“.",
+  driveSignedOut:"Neprisijungta. Prisijunk per Google, kad sąrašas būtų saugomas tavo Drive aplanke „{folder}“.",
+  googleNotConfirmed:"Google nepatvirtino prisijungimo{detail}.",
+  googleWindowClosed:"Google prisijungimo langas uždarytas arba įvyko klaida{detail}.",
+  gisLoadFailed:"nepavyko užkrauti Google prisijungimo bibliotekos (patikrink internetą).",
+  sessionExpired:"Google prisijungimas paseno — prisijunk iš naujo mygtuku „Prisijungti per Google“.",
+  driveForbidden:"Google Drive neleido veiksmo (403{detail}). Patikrink, ar suteikei leidimą failams.",
+  driveNotFound:"Drive aplankas arba failas nerastas (404) — gal jis buvo ištrintas. Prisijunk iš naujo, sukursiu iš naujo.",
+  driveResponded:"Google Drive atsakė {status}{detail}.",
+  connectingDrive:"Jungiamasi prie Google Drive…",
+  driveSignedInCount:"✓ Prisijungta: {email} · sąrašas Drive aplanke „{folder}“ ({count} įrašų).",
+  signInFirst:"Pirmiausia prisijunk per Google.",
+  driveConnectFailed:"⚠️ Nepavyko prisijungti prie Google Drive: {error}",
+  savingDrive:"Saugoma į Google Drive…",
+  mergedOtherDevice:"Drive sąrašas buvo pakeistas kitame įrenginyje — sujungiau abu sąrašus, niekas neprarasta.",
+  savedDrive:"✓ Išsaugota į Google Drive {time} ({count} įrašų, aplankas „{folder}“{email}).",
+  saveDriveFailed:"⚠️ Nepavyko išsaugoti į Google Drive: {error} Sąrašas liko šioje naršyklėje, bandysiu vėl po kito pakeitimo.",
+  waitingDriveSave:"Laukiama išsaugojimo į Google Drive…",
+  openingGoogle:"Atidaromas Google prisijungimas…",
+  signInFailed:"⚠️ Prisijungti nepavyko: {error}",
+  signedInSyncFailed:"⚠️ Prisijungta, bet Drive sinchronizacija nepavyko: {error}",
+  signedOutMsg:"Atsijungta nuo Google. Sąrašas lieka tavo Drive aplanke „{folder}“.",
+  localCopyNote:"Rodoma kopija iš šios naršyklės ({count} įrašų). Prisijungus per Google ji sinchronizuojama su tavo Drive.",
+  updatedOtherTab:"Sąrašas atnaujintas iš kito naršyklės skirtuko.",
+  restoringSignIn:"Atkuriamas Google prisijungimas…",
+  restoreFailed:"Prisijungimas neatsikūrė automatiškai — spausk „Prisijungti per Google“.",
+  catalogLoaded:"Katalogas užkrautas ({count} pasiūlymų). Kainos apytikslės, pagal dabartinius parduotuvių pasiūlymus.",
+  catalogLoadFailed:"Nepavyko užkrauti katalogo kainoms: {error}"
+},
+en:{
+  docTitle:"My LP Collection | My Vinyl LP",
+  metaDesc:"A personal vinyl record list with an approximate collection value based on shop prices.",
+  title:"💿 My LP Collection", testVersion:"Test version", catalogLink:"← Catalog and price search",
+  statRecords:"Records", statValue:"Approximate collection value", statLow:"By cheapest offers", statPriced:"Price found",
+  loadingCatalog:"Loading catalog for prices…", filterPh:"Filter collection…",
+  sortAddedDesc:"Sort: newest first", sortAddedAsc:"Sort: oldest first",
+  sortArtist:"Sort: artist (A–Z)", sortAlbum:"Sort: title (A–Z)",
+  sortValue:"Sort: value (highest first)", sortValueAsc:"Sort: value (lowest first)",
+  sortYear:"Sort: year (oldest first)", sortYearDesc:"Sort: year (newest first)",
+  show10:"Show 10 per page", show20:"Show 20 per page", show50:"Show 50 per page", showAll:"Show all",
+  addFromCatalog:"Add from catalog", catalogSearchPh:"Search catalog: artist or title…",
+  catalogNote:"When you pick from the catalog, the price is linked automatically and updates with the catalog.",
+  addManual:"Add manually", artist:"Artist", album:"Title", year:"Year", format:"Format",
+  label:"Label", catalogNumber:"Catalog number", condition:"Condition", conditionNew:"New",
+  quantity:"Quantity", notes:"Notes", addToList:"Add to list",
+  extraFieldsShow:"＋ Extra fields", extraFieldsHide:"－ Extra fields",
+  importExport:"Import / export",
+  importNote:"You can import an <b>.xlsx</b>, <b>.csv</b> or <b>.json</b> file. Column names can be Lithuanian or English: atlikėjas/artist, pavadinimas/album, metai/year, formatas/format, leidykla/label, katalogo numeris/catalog, barcode, būklė/condition, kiekis/quantity, pastabos/notes. Only artist and title are required. Duplicates are skipped.",
+  importFile:"Import file", downloadTemplate:"Download CSV template", exportJson:"Export collection.json",
+  exportCsv:"Export CSV", loadSample:"Load sample LPs for testing", resetLocal:"Back to collection.json",
+  driveHeading:"Your list in Google Drive",
+  driveNote:"When signed in with Google, your list is stored in your own Google Drive folder <code>my-vinyl-lp</code>: <code>my-vinyl-lp.json</code> (main file) and <code>my-vinyl-lp.csv</code> (human-readable list, opens in Sheets/Excel), and <code>my-vinyl-lp_backup</code> copies are made before overwriting. When signed out, a public demo list is shown — it is not uploaded to your Drive. Everyone sees only their own list. The site only asks permission for files it created itself — it cannot see your whole Drive.",
+  signIn:"Sign in with Google", signedInBtn:"✓ Signed in with Google", saveDriveNow:"Save to Drive now",
+  savingBtn:"Saving…", signOut:"Sign out",
+  badgeOff:"⚪ Not signed in to Google Drive — sign in",
+  badgeOn:"🟢 Signed in: {email} · saving to Drive", googleAccount:"Google account",
+  unknownArtist:"Unknown artist",
+  browserNotSaved:"⚠️ This browser did not save the list (private mode or blocked site storage) — records will disappear after reload. Export collection.json or use another browser.",
+  savedBrowser:"Saved in this browser ({count} records).",
+  cheapest:"cheapest {price}", offers:"offers: {count}", cheapestOffer:"cheapest offer",
+  priceNotFound:"Price not found in catalog", priceCalculating:"Calculating price…", remove:"Remove",
+  emptyList:"The list is empty. Add LPs from the catalog, manually, or import an XLSX/CSV file. For testing, you can load sample LPs with the button below.",
+  pagePrev:"← Previous", pageNext:"Next →",
+  pagerInfo:"Page {page} of {pages} · showing {shown} of {total}", showingCount:"Showing {count} records",
+  catalogLoading:"Catalog is still loading…", noPrice:"no price listed", haveIt:"＋ I have it", addedBtn:"✓ Added",
+  catalogNoResults:"Nothing found in the catalog.",
+  addEmpty:"Could not add: the record is completely empty.", alreadyInList:"This record is already in the list.",
+  addedCatalog:"✓ Added to collection: {name}. The list is at the top of the page.",
+  addedNotSaved:"⚠️ Added, but the browser did not save it — it will disappear after reload. Export collection.json or use another browser.",
+  enterArtistAlbum:"Enter at least an artist or a title.",
+  addedManual:"✓ Added to collection: {name}",
+  addedNotSavedShort:"⚠️ Added, but the browser did not save it — it will disappear after reload. Export collection.json.",
+  xlsxError:"The XLSX reader did not load (internet required). Save the file as CSV and import that.",
+  imported:"Imported: {added}, skipped (duplicates / no artist or title): {skipped}.",
+  importFailed:"Import failed: {error}",
+  sampleAdded:"Sample LPs added: {count}. The list is at the top of the page; remove them with the ✕ button.",
+  backToDemo:"Back to the demo list.",
+  driveNotConfigured:"Google Drive sign-in is not set up yet (missing OAuth Client ID) — the list is kept as before for now.",
+  driveSignedInLastSave:"Signed in: {email} · last saved to Drive: {time}",
+  driveSignedInFolder:"Signed in: {email} · list is stored in your Drive folder “{folder}”.",
+  driveSignedOut:"Not signed in. Sign in with Google so your list is stored in your Drive folder “{folder}”.",
+  googleNotConfirmed:"Google did not confirm the sign-in{detail}.",
+  googleWindowClosed:"The Google sign-in window was closed or an error occurred{detail}.",
+  gisLoadFailed:"could not load the Google sign-in library (check your internet connection).",
+  sessionExpired:"Google sign-in expired — sign in again with the “Sign in with Google” button.",
+  driveForbidden:"Google Drive did not allow the action (403{detail}). Check that you granted file permission.",
+  driveNotFound:"Drive folder or file not found (404) — it may have been deleted. Sign in again and I will recreate it.",
+  driveResponded:"Google Drive responded {status}{detail}.",
+  connectingDrive:"Connecting to Google Drive…",
+  driveSignedInCount:"✓ Signed in: {email} · list in Drive folder “{folder}” ({count} records).",
+  signInFirst:"Sign in with Google first.",
+  driveConnectFailed:"⚠️ Could not connect to Google Drive: {error}",
+  savingDrive:"Saving to Google Drive…",
+  mergedOtherDevice:"The Drive list was changed on another device — I merged both lists, nothing was lost.",
+  savedDrive:"✓ Saved to Google Drive {time} ({count} records, folder “{folder}”{email}).",
+  saveDriveFailed:"⚠️ Could not save to Google Drive: {error} The list remains in this browser; I will retry after the next change.",
+  waitingDriveSave:"Waiting to save to Google Drive…",
+  openingGoogle:"Opening Google sign-in…",
+  signInFailed:"⚠️ Sign-in failed: {error}",
+  signedInSyncFailed:"⚠️ Signed in, but Drive sync failed: {error}",
+  signedOutMsg:"Signed out of Google. Your list remains in your Drive folder “{folder}”.",
+  localCopyNote:"Showing the copy from this browser ({count} records). When signed in with Google it syncs with your Drive.",
+  updatedOtherTab:"List updated from another browser tab.",
+  restoringSignIn:"Restoring Google sign-in…",
+  restoreFailed:"Sign-in was not restored automatically — press “Sign in with Google”.",
+  catalogLoaded:"Catalog loaded ({count} offers). Prices are approximate, based on current shop offers.",
+  catalogLoadFailed:"Could not load the catalog for prices: {error}"
+}};
+function t(key, vars){
+  let str = (STR[lang] && STR[lang][key]) || STR.lt[key] || key;
+  if(vars) for(const k in vars) str = str.split("{"+k+"}").join(vars[k]);
+  return str;
+}
+const eur = v => v == null ? "–" : v.toLocaleString(lang==="en"?"en-GB":"lt-LT",{style:"currency",currency:"EUR",maximumFractionDigits: v >= 100 ? 0 : 2});
+function applyLang(){
+  document.documentElement.lang = lang;
+  document.title = t("docTitle");
+  const meta = document.querySelector('meta[name="description"]');
+  if(meta) meta.content = t("metaDesc");
+  document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll("[data-i18n-html]").forEach(el => { el.innerHTML = t(el.dataset.i18nHtml); });
+  document.querySelectorAll("[data-i18n-ph]").forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  $("toggleExtraFields").textContent = t($("extraFields").hidden ? "extraFieldsShow" : "extraFieldsHide");
+  $("langLt").classList.toggle("active", lang==="lt");
+  $("langEn").classList.toggle("active", lang==="en");
+  if(typeof refreshDriveUi === "function") refreshDriveUi();
+  const ln=$("localNote");
+  if(ln && ln.dataset.i18nKey) ln.textContent=t(ln.dataset.i18nKey,{count:collection.length});
+  if(catalogReady) $("status").textContent = t("catalogLoaded",{count:catalog.length.toLocaleString(lang==="en"?"en-GB":"lt-LT")});
+  render();
+  const cs = $("catalogSearch");
+  if(cs && cs.value) cs.dispatchEvent(new Event("input"));
+}
+function setLang(newLang){
+  lang = newLang==="en" ? "en" : "lt";
+  try{ localStorage.setItem("vhLang", lang); }catch{}
+  applyLang();
+}
 
 function norm(s){
   return String(s ?? "").toLowerCase()
@@ -223,7 +419,7 @@ function cleanItem(raw){
   if(!item.artist && !item.album){
     const anyText=[item.catalog_number,item.barcode,item.label,item.notes,item.catalog_id].find(Boolean);
     if(!anyText) return null; // visiškai tuščia eilutė (pvz., importo failo pabaiga)
-    item.artist="Nežinomas atlikėjas";
+    item.artist=t("unknownArtist");
     item.album=anyText;
   }
   return item;
@@ -234,10 +430,10 @@ function saveLocal(){
     localStorage.setItem(LS_KEY, data);
     if(localStorage.getItem(LS_KEY)!==data) throw new Error("readback mismatch");
   }catch(e){
-    $("localNote").textContent = "⚠️ Ši naršyklė neišsaugojo sąrašo (privatus režimas arba užblokuota svetainės atmintis) — po perkrovimo įrašai dings. Eksportuok collection.json arba naudok kitą naršyklę.";
+    $("localNote").dataset.i18nKey="browserNotSaved"; $("localNote").textContent = t("browserNotSaved");
     return false;
   }
-  $("localNote").textContent = `Išsaugota šioje naršyklėje (${collection.length} įrašų).`;
+  $("localNote").dataset.i18nKey="savedBrowser"; $("localNote").textContent = t("savedBrowser",{count:collection.length});
   if(typeof scheduleDriveSave==="function") scheduleDriveSave();
   return true;
 }
@@ -319,8 +515,8 @@ function render(){
     if(sort==="value-asc") return (a.p?.median||0)-(b.p?.median||0);
     if(sort==="year") return String(a.item.year||"9999").localeCompare(String(b.item.year||"9999"));
     if(sort==="year-desc") return String(b.item.year||"").localeCompare(String(a.item.year||""));
-    if(sort==="album") return (a.item.album+a.item.artist).localeCompare(b.item.album+b.item.artist,"lt");
-    return (a.item.artist+a.item.album).localeCompare(b.item.artist+b.item.album,"lt");
+    if(sort==="album") return (a.item.album+a.item.artist).localeCompare(b.item.album+b.item.artist,lang);
+    return (a.item.artist+a.item.album).localeCompare(b.item.artist+b.item.album,lang);
   });
   const pageSize=parseInt($("pageSize").value)||0;
   const pageCount=pageSize?Math.max(1,Math.ceil(rows.length/pageSize)):1;
@@ -341,28 +537,27 @@ function render(){
 
   $("list").innerHTML = pageRows.length ? pageRows.map(({item,i,p})=>{
     const img=p?.cheapest?.image;
-    const meta=[item.year,item.format,item.label,item.catalog_number,item.condition,
+    const meta=[item.year,item.format,item.label,item.catalog_number,item.condition==="Nauja"?t("conditionNew"):item.condition,
       item.quantity>1?("× "+item.quantity):"",item.notes].filter(Boolean).join(" · ");
     return `<article class="record">
       ${img?`<img class="cover" src="${esc(img)}" alt="" loading="lazy">`:`<div class="cover cover-ph">💿</div>`}
       <div class="info">
-        <h3>${item.artist===item.album?esc(item.album):esc(item.artist)+" — "+esc(item.album)}</h3>
+        <h3>${item.artist===item.album?esc(item.album):esc((item.artist==="Nežinomas atlikėjas"||item.artist==="Unknown artist")?t("unknownArtist"):item.artist)+" — "+esc(item.album)}</h3>
         <div class="meta">${esc(meta)}</div>
         ${p?`<div class="price">~${eur(p.median)}</div>
-             <div class="sources">pigiausia ${eur(p.min)} · pasiūlymų: ${p.count} · ${esc(p.sources.join(", "))}
-             ${p.cheapest.url?`· <a href="${esc(p.cheapest.url)}" target="_blank" rel="noopener noreferrer">pigiausias pasiūlymas</a>`:""}</div>`
-           :`<div class="sources">${catalogReady?"Kaina kataloge nerasta":"Kaina skaičiuojama…"}</div>`}
+             <div class="sources">${t("cheapest",{price:eur(p.min)})} · ${t("offers",{count:p.count})} · ${esc(p.sources.join(", "))}
+             ${p.cheapest.url?`· <a href="${esc(p.cheapest.url)}" target="_blank" rel="noopener noreferrer">${t("cheapestOffer")}</a>`:""}</div>`
+           :`<div class="sources">${catalogReady?t("priceNotFound"):t("priceCalculating")}</div>`}
       </div>
-      <button class="del" data-del="${i}" title="Pašalinti">✕</button>
+      <button class="del" data-del="${i}" title="${t("remove")}">✕</button>
     </article>`;
-  }).join("") : `<div class="panel"><p class="note">Sąrašas tuščias. Pridėk LP iš katalogo, ranka arba importuok XLSX/CSV failą.
-    Testui gali įkelti pavyzdinius LP žemiau esančiu mygtuku.</p></div>`;
+  }).join("") : `<div class="panel"><p class="note">${t("emptyList")}</p></div>`;
 
   $("pager").innerHTML = pageCount>1
-    ? `<button id="pagePrev" ${currentPage<=1?"disabled":""}>← Ankstesnis</button>
-       <span class="note">Puslapis ${currentPage} iš ${pageCount} · rodoma ${pageRows.length} iš ${rows.length}</span>
-       <button id="pageNext" ${currentPage>=pageCount?"disabled":""}>Kitas →</button>`
-    : (rows.length?`<span class="note">Rodoma ${rows.length} įrašų</span>`:"");
+    ? `<button id="pagePrev" ${currentPage<=1?"disabled":""}>${t("pagePrev")}</button>
+       <span class="note">${t("pagerInfo",{page:currentPage,pages:pageCount,shown:pageRows.length,total:rows.length})}</span>
+       <button id="pageNext" ${currentPage>=pageCount?"disabled":""}>${t("pageNext")}</button>`
+    : (rows.length?`<span class="note">${t("showingCount",{count:rows.length})}</span>`:"");
   const prev=$("pagePrev"), next=$("pageNext");
   if(prev) prev.onclick=()=>{ currentPage--; render(); window.scrollTo({top:0,behavior:"smooth"}); };
   if(next) next.onclick=()=>{ currentPage++; render(); window.scrollTo({top:0,behavior:"smooth"}); };
@@ -378,19 +573,19 @@ function render(){
 $("catalogSearch").addEventListener("input",e=>{
   const q=norm(e.target.value), box=$("catalogResults");
   if(q.length<3){ box.innerHTML=""; return; }
-  if(!catalogReady){ box.innerHTML='<p class="note">Katalogas dar kraunamas…</p>'; return; }
+  if(!catalogReady){ box.innerHTML='<p class="note">'+t("catalogLoading")+'</p>'; return; }
   const found=catalogIndex.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
   box.innerHTML=found.length?found.map((x,idx)=>`
     <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div>${x.r.artist&&x.r.album?`<b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}`:esc(x.r.artist||x.r.album)}
-      <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${x.price>0?eur(x.price):"kaina nenurodyta"}</div></div>
-      <button data-add="${idx}">＋ Turiu</button></div>`).join("")
-    :'<p class="note">Kataloge nieko nerasta.</p>';
+      <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${x.price>0?eur(x.price):t("noPrice")}</div></div>
+      <button data-add="${idx}">${t("haveIt")}</button></div>`).join("")
+    :'<p class="note">'+t("catalogNoResults")+'</p>';
   box.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
-    notify(!res.added?(res.invalid?"Nepavyko pridėti: įrašas visiškai tuščias.":"Ši plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${[r.artist,r.album].filter(Boolean).join(" — ")}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
-    if(res.added){ b.textContent="✓ Pridėta"; b.classList.add("added"); b.disabled=true; }
+    notify(!res.added?(res.invalid?t("addEmpty"):t("alreadyInList")):res.saved?t("addedCatalog",{name:[r.artist,r.album].filter(Boolean).join(" — ")}):t("addedNotSaved"));
+    if(res.added){ b.textContent=t("addedBtn"); b.classList.add("added"); b.disabled=true; }
   });
 });
 
@@ -398,13 +593,13 @@ $("catalogSearch").addEventListener("input",e=>{
 $("toggleExtraFields").onclick=()=>{
   const extra=$("extraFields");
   extra.hidden=!extra.hidden;
-  $("toggleExtraFields").textContent=extra.hidden?"＋ Papildomi laukai":"－ Papildomi laukai";
+  $("toggleExtraFields").textContent=t(extra.hidden?"extraFieldsShow":"extraFieldsHide");
 };
 $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
   const res=addItems([data]);
-  notify(!res.added?(res.invalid?"Įrašyk bent atlikėją arba pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${[data.artist,data.album].filter(Boolean).join(" — ")}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
+  notify(!res.added?(res.invalid?t("enterArtistAlbum"):t("alreadyInList")):res.saved?t("addedManual",{name:[data.artist,data.album].filter(Boolean).join(" — ")}):t("addedNotSavedShort"));
   if(res.added) e.target.reset();
 });
 $("filter").addEventListener("input",()=>{ currentPage=1; render(); });
@@ -443,7 +638,7 @@ $("importFile").addEventListener("change",async e=>{
     }else if(/\.csv$/i.test(file.name)){
       items=parseCsv(await file.text());
     }else{
-      if(typeof XLSX==="undefined") throw new Error("XLSX skaitytuvas neužsikrovė (reikia interneto). Išsaugok failą kaip CSV ir importuok jį.");
+      if(typeof XLSX==="undefined") throw new Error(t("xlsxError"));
       const wb=XLSX.read(await file.arrayBuffer());
       const ws=wb.Sheets[wb.SheetNames[0]];
       items=XLSX.utils.sheet_to_json(ws,{defval:""}).map(o=>{
@@ -451,9 +646,9 @@ $("importFile").addEventListener("change",async e=>{
       });
     }
     const res=addItems(items);
-    notify(`Importuota: ${res.added}, praleista (dublikatai / be atlikėjo ar pavadinimo): ${res.skipped}.`);
+    notify(t("imported",{added:res.added,skipped:res.skipped}));
   }catch(err){
-    notify("Importas nepavyko: "+err.message);
+    notify(t("importFailed",{error:err.message}));
   }
   e.target.value="";
 });
@@ -478,13 +673,13 @@ $("loadSample").onclick=()=>{
     {artist:"Keith Jarrett",album:"The Köln Concert",year:"1975",format:"2LP",label:"ECM Records"},
     {artist:"Pink Floyd",album:"The Dark Side of the Moon",year:"1973",format:"LP",label:"Harvest",catalog_number:"SHVL 804"}
   ]);
-  notify(`Pavyzdinių LP pridėta: ${res.added}. Sąrašas puslapio viršuje, pašalinti galima ✕ mygtuku.`);
+  notify(t("sampleAdded",{count:res.added}));
 };
 $("resetLocal").onclick=async()=>{
   localStorage.removeItem(LS_KEY);
-  $("localNote").textContent="";
+  $("localNote").textContent=""; delete $("localNote").dataset.i18nKey;
   await loadCollection(); render();
-  notify("Grįžta prie demo sąrašo.");
+  notify(t("backToDemo"));
 };
 
 /* ---------- Google Drive sinchronizacija ---------- */
@@ -517,21 +712,24 @@ function refreshDriveUi(){
   const configured = !!GOOGLE_CLIENT_ID;
   const signedIn = !!driveAccessToken;
   $("driveSignIn").disabled = !configured || signedIn;
-  $("driveSignIn").textContent = signedIn ? "✓ Prisijungta per Google" : "Prisijungti per Google";
+  $("driveSignIn").textContent = signedIn ? t("signedInBtn") : t("signIn");
   $("driveSignOut").disabled = !signedIn;
-  $("driveSaveNow").disabled = !configured;
+  $("driveSaveNow").disabled = !configured || driveSaving;
+  if(!driveSaving) $("driveSaveNow").textContent = t("saveDriveNow");
+  $("driveSignOut").textContent = t("signOut");
   const badge = $("driveBadge");
   badge.className = signedIn ? "on" : "";
   badge.textContent = signedIn
-    ? "🟢 Prisijungta: " + (driveEmail || "Google paskyra") + " · saugoma į Drive"
-    : "⚪ Neprisijungta prie Google Drive — prisijungti";
+    ? t("badgeOn",{email:driveEmail || t("googleAccount")})
+    : t("badgeOff");
   if(!configured){
-    driveStatus("Google Drive prisijungimas dar nenustatytas (trūksta OAuth Client ID) — sąrašas kol kas laikomas kaip iki šiol.");
+    driveStatus(t("driveNotConfigured"));
   }else if(signedIn){
-    driveStatus("Prisijungta: " + (driveEmail || "Google paskyra") +
-      (driveLastSave ? " · paskutinis išsaugojimas į Drive: " + driveLastSave : " · sąrašas saugomas tavo Drive aplanke „" + DRIVE_FOLDER_NAME + "“."));
+    driveStatus(driveLastSave
+      ? t("driveSignedInLastSave",{email:driveEmail || t("googleAccount"), time:driveLastSave})
+      : t("driveSignedInFolder",{email:driveEmail || t("googleAccount"), folder:DRIVE_FOLDER_NAME}));
   }else{
-    driveStatus("Neprisijungta. Prisijunk per Google, kad sąrašas būtų saugomas tavo Drive aplanke „" + DRIVE_FOLDER_NAME + "“.");
+    driveStatus(t("driveSignedOut",{folder:DRIVE_FOLDER_NAME}));
   }
 }
 function initDriveClient(){
@@ -546,13 +744,13 @@ function initDriveClient(){
         driveAccessToken = resp.access_token;
         if(waiter) waiter.resolve(resp.access_token);
       }else{
-        const err = new Error("Google nepatvirtino prisijungimo" + (resp && resp.error ? " (" + resp.error + ")" : "") + ".");
+        const err = new Error(t("googleNotConfirmed",{detail:resp && resp.error ? " (" + resp.error + ")" : ""}));
         if(waiter) waiter.reject(err);
       }
     },
     error_callback: err => {
       const waiter = driveTokenWaiter; driveTokenWaiter = null;
-      if(waiter) waiter.reject(new Error("Google prisijungimo langas uždarytas arba įvyko klaida" + (err && err.type ? " (" + err.type + ")" : "") + "."));
+      if(waiter) waiter.reject(new Error(t("googleWindowClosed",{detail:err && err.type ? " (" + err.type + ")" : ""})));
     }
   });
   return true;
@@ -562,7 +760,7 @@ function waitForGis(){
     let tries = 0;
     const tick = () => {
       if(initDriveClient()) return resolve();
-      if(++tries > 50) return reject(new Error("nepavyko užkrauti Google prisijungimo bibliotekos (patikrink internetą)."));
+      if(++tries > 50) return reject(new Error(t("gisLoadFailed")));
       setTimeout(tick, 200);
     };
     tick();
@@ -587,15 +785,15 @@ async function driveFetch(url, options = {}, mayRetry = true){
       return driveFetch(url, options, false);
     }catch{
       driveAccessToken = ""; driveReady = false; refreshDriveUi();
-      throw new Error("Google prisijungimas paseno — prisijunk iš naujo mygtuku „Prisijungti per Google“.");
+      throw new Error(t("sessionExpired"));
     }
   }
   if(!res.ok){
     let detail = "";
     try{ const data = await res.json(); detail = data?.error?.message || ""; }catch{}
-    if(res.status === 403) throw new Error("Google Drive neleido veiksmo (403" + (detail ? ": " + detail : "") + "). Patikrink, ar suteikei leidimą failams.");
-    if(res.status === 404) throw new Error("Drive aplankas arba failas nerastas (404) — gal jis buvo ištrintas. Prisijunk iš naujo, sukursiu iš naujo.");
-    throw new Error("Google Drive atsakė " + res.status + (detail ? ": " + detail : "") + ".");
+    if(res.status === 403) throw new Error(t("driveForbidden",{detail:detail ? ": " + detail : ""}));
+    if(res.status === 404) throw new Error(t("driveNotFound"));
+    throw new Error(t("driveResponded",{status:res.status, detail:detail ? ": " + detail : ""}));
   }
   return res;
 }
@@ -653,7 +851,7 @@ function applyCollection(items){
   render();
 }
 async function driveSetupAndSync(){
-  driveStatus("Jungiamasi prie Google Drive…");
+  driveStatus(t("connectingDrive"));
   // Kas prisijungė?
   try{
     const res = await driveFetch("https://www.googleapis.com/oauth2/v3/userinfo", {cache: "no-store"});
@@ -697,8 +895,7 @@ async function driveSetupAndSync(){
     // Tuščias/naujas Drive failas + esamas vietinis sąrašas = perkėlimas į Drive.
     await driveSaveNow();
   }else{
-    driveStatus("✓ Prisijungta: " + (driveEmail || "Google paskyra") + " · sąrašas Drive aplanke „" +
-      DRIVE_FOLDER_NAME + "“ (" + collection.length + " įrašų).");
+    driveStatus(t("driveSignedInCount",{email:driveEmail || t("googleAccount"), folder:DRIVE_FOLDER_NAME, count:collection.length}));
   }
 }
 async function driveBackupCurrent(){
@@ -718,20 +915,20 @@ async function driveBackupCurrent(){
 }
 async function driveSaveNow(){
   if(!driveAccessToken){
-    driveStatus("Pirmiausia prisijunk per Google.");
+    driveStatus(t("signInFirst"));
     return;
   }
   if(!driveReady){
     try{ await driveSetupAndSync(); }
-    catch(err){ driveStatus("⚠️ Nepavyko prisijungti prie Google Drive: " + err.message); }
+    catch(err){ driveStatus(t("driveConnectFailed",{error:err.message})); }
     return;
   }
   if(driveSaving){ drivePending = true; return; }
   driveSaving = true;
-  driveStatus("Saugoma į Google Drive…");
-  notify("Saugoma į Google Drive…");
+  driveStatus(t("savingDrive"));
+  notify(t("savingDrive"));
   $("driveSaveNow").disabled = true;
-  $("driveSaveNow").textContent = "Saugoma…";
+  $("driveSaveNow").textContent = t("savingBtn");
   try{
     // Konflikto apsauga: ar failas Drive pasikeitė nuo paskutinio mūsų matymo?
     if(driveJsonId && driveKnownModified){
@@ -744,7 +941,7 @@ async function driveSaveNow(){
         if(JSON.stringify(remoteItems) !== JSON.stringify(collection)){
           const merged = mergeUnion(collection, remoteItems);
           if(JSON.stringify(merged) !== JSON.stringify(collection)) applyCollection(merged);
-          notify("Drive sąrašas buvo pakeistas kitame įrenginyje — sujungiau abu sąrašus, niekas neprarasta.");
+          notify(t("mergedOtherDevice"));
         }
         driveKnownModified = meta.modifiedTime;
       }
@@ -756,32 +953,30 @@ async function driveSaveNow(){
     driveKnownModified = jsonMeta.modifiedTime || driveKnownModified;
     const csvMeta = await driveUpload(driveCsvId, DRIVE_CSV_NAME, "text/csv", collectionCsv());
     driveCsvId = csvMeta.id || driveCsvId;
-    driveLastSave = new Date().toLocaleTimeString("lt-LT");
-    const okMsg = "✓ Išsaugota į Google Drive " + driveLastSave + " (" + collection.length +
-      " įrašų, aplankas „" + DRIVE_FOLDER_NAME + "“" + (driveEmail ? ", " + driveEmail : "") + ").";
+    driveLastSave = new Date().toLocaleTimeString(lang==="en"?"en-GB":"lt-LT");
+    const okMsg = t("savedDrive",{time:driveLastSave, count:collection.length, folder:DRIVE_FOLDER_NAME, email:driveEmail ? ", " + driveEmail : ""});
     driveStatus(okMsg);
     notify(okMsg);
   }catch(err){
-    const failMsg = "⚠️ Nepavyko išsaugoti į Google Drive: " + err.message +
-      " Sąrašas liko šioje naršyklėje, bandysiu vėl po kito pakeitimo.";
+    const failMsg = t("saveDriveFailed",{error:err.message});
     driveStatus(failMsg);
     notify(failMsg);
   }finally{
     driveSaving = false;
     $("driveSaveNow").disabled = false;
-    $("driveSaveNow").textContent = "Išsaugoti į Drive dabar";
+    $("driveSaveNow").textContent = t("saveDriveNow");
     if(drivePending){ drivePending = false; scheduleDriveSave(); }
   }
 }
 function scheduleDriveSave(){
   if(driveSuppressSchedule || !driveAccessToken || !driveReady) return;
-  driveStatus("Laukiama išsaugojimo į Google Drive…");
+  driveStatus(t("waitingDriveSave"));
   clearTimeout(driveTimer);
   driveTimer = setTimeout(driveSaveNow, 1500);
 }
 const DRIVE_SIGNED_IN_KEY = "myVinylDriveSignedIn.v1";
 async function driveSignIn(promptValue){
-  driveStatus("Atidaromas Google prisijungimas…");
+  driveStatus(t("openingGoogle"));
   await requestDriveToken(promptValue);
   refreshDriveUi();
   await driveSetupAndSync();
@@ -795,9 +990,9 @@ $("driveSignIn").onclick = async () => {
   try{
     await driveSignIn(wasSignedIn ? "" : "consent");
   }catch(err){
-    driveStatus("⚠️ Prisijungti nepavyko: " + err.message);
+    driveStatus(t("signInFailed",{error:err.message}));
     refreshDriveUi();
-    if(driveAccessToken) driveStatus("⚠️ Prisijungta, bet Drive sinchronizacija nepavyko: " + err.message);
+    if(driveAccessToken) driveStatus(t("signedInSyncFailed",{error:err.message}));
   }
 };
 $("driveBadge").onclick = () => {
@@ -820,9 +1015,11 @@ $("driveSignOut").onclick = () => {
     try{ google.accounts.oauth2.revoke(token, () => {}); }catch{}
   }
   refreshDriveUi();
-  notify("Atsijungta nuo Google. Sąrašas lieka tavo Drive aplanke „" + DRIVE_FOLDER_NAME + "“.");
+  notify(t("signedOutMsg",{folder:DRIVE_FOLDER_NAME}));
 };
-refreshDriveUi();
+$("langLt").onclick = () => setLang("lt");
+$("langEn").onclick = () => setLang("en");
+applyLang();
 if(GOOGLE_CLIENT_ID) waitForGis().catch(() => {});
 
 
@@ -846,13 +1043,13 @@ async function loadCollection(){
   // Jei kopija yra, rodome tik ją — kitaip ištrinti demo įrašai po
   // perkrovimo vėl atsirastų sąraše.
   collection=localItems;
-  $("localNote").textContent=`Rodoma kopija iš šios naršyklės (${collection.length} įrašų). Prisijungus per Google ji sinchronizuojama su tavo Drive.`;
+  $("localNote").dataset.i18nKey="localCopyNote"; $("localNote").textContent=t("localCopyNote",{count:collection.length});
 }
 window.addEventListener("storage",e=>{
   if(e.key!==LS_KEY) return;
   try{
     const parsed=JSON.parse(e.newValue||"[]");
-    if(Array.isArray(parsed)){ collection=parsed; render(); notify("Sąrašas atnaujintas iš kito naršyklės skirtuko."); }
+    if(Array.isArray(parsed)){ collection=parsed; render(); notify(t("updatedOtherTab")); }
   }catch{}
 });
 (async()=>{
@@ -860,10 +1057,10 @@ window.addEventListener("storage",e=>{
   // Jei šioje naršyklėje jau buvo prisijungta, bandome prisijungti tyliai.
   try{
     if(localStorage.getItem(DRIVE_SIGNED_IN_KEY)){
-      driveStatus("Atkuriamas Google prisijungimas…");
+      driveStatus(t("restoringSignIn"));
       driveSignIn("").catch(() => {
         driveAccessToken = ""; driveReady = false; refreshDriveUi();
-        driveStatus("Prisijungimas neatsikūrė automatiškai — spausk „Prisijungti per Google“.");
+        driveStatus(t("restoreFailed"));
       });
     }
   }catch{}
@@ -872,9 +1069,9 @@ window.addEventListener("storage",e=>{
     if(!r.ok) throw new Error("records.json "+r.status);
     catalog=await r.json();
     buildIndex(); catalogReady=true;
-    $("status").textContent=`Katalogas užkrautas (${catalog.length.toLocaleString("lt-LT")} pasiūlymų). Kainos apytikslės, pagal dabartinius parduotuvių pasiūlymus.`;
+    $("status").textContent=t("catalogLoaded",{count:catalog.length.toLocaleString(lang==="en"?"en-GB":"lt-LT")});
   }catch(err){
-    $("status").textContent="Nepavyko užkrauti katalogo kainoms: "+err.message;
+    $("status").textContent=t("catalogLoadFailed",{error:err.message});
   }
   render();
 })();
