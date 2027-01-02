@@ -787,7 +787,7 @@ $("driveSignIn").onclick = async () => {
   if(!GOOGLE_CLIENT_ID){ refreshDriveUi(); return; }
   driveStatus("Atidaromas Google prisijungimas…");
   try{
-    await requestDriveToken("");
+    await requestDriveToken("consent");
     refreshDriveUi();
     await driveSetupAndSync();
   }catch(err){
