@@ -190,6 +190,10 @@ function cleanItem(raw){
     notes:get("notes","pastabos","note"),
     catalog_id:get("catalog_id","id")
   };
+  if(!item.artist && item.album){
+    const parts=item.album.split(/\s+[-–—]\s+/);
+    item.artist=parts.length>1 ? parts[0].trim() : item.album;
+  }
   return item.artist && item.album ? item : null;
 }
 function saveLocal(){
@@ -213,10 +217,10 @@ function notify(msg){
 }
 function addItems(items){
   const seen=new Set(collection.map(keyOf));
-  let added=0, skipped=0;
+  let added=0, skipped=0, invalid=0;
   for(const raw of items){
     const item=cleanItem(raw);
-    if(!item){ skipped++; continue; }
+    if(!item){ invalid++; continue; }
     const k=keyOf(item);
     if(seen.has(k)){ skipped++; continue; }
     seen.add(k); collection.push(item); added++;
@@ -224,7 +228,7 @@ function addItems(items){
   let saved=true;
   if(added){ saved=saveLocal(); $("filter").value=""; }
   render();
-  return {added,skipped,saved};
+  return {added,skipped,invalid,saved};
 }
 
 /* ---------- price matching ---------- */
@@ -245,7 +249,7 @@ function priceFor(item){
     if(item.catalog_id && String(x.r.id)===item.catalog_id) ok=true;
     else if(item.catalog_number && x.r.catalog_number &&
       norm(item.catalog_number)===norm(x.r.catalog_number)) ok=true;
-    else if(x.na===na && nb){
+    else if((x.na===na || !x.na || !na) && nb && x.nb){
       if(x.nb===nb) ok=true;
       else{
         const t=x.nb.split(" ").filter(Boolean);
@@ -295,7 +299,7 @@ function render(){
     return `<article class="record">
       ${img?`<img class="cover" src="${esc(img)}" alt="" loading="lazy">`:`<div class="cover cover-ph">💿</div>`}
       <div class="info">
-        <h3>${esc(item.artist)} — ${esc(item.album)}</h3>
+        <h3>${item.artist===item.album?esc(item.album):esc(item.artist)+" — "+esc(item.album)}</h3>
         <div class="meta">${esc(meta)}</div>
         ${p?`<div class="price">~${eur(p.median)}</div>
              <div class="sources">pigiausia ${eur(p.min)} · pasiūlymų: ${p.count} · ${esc(p.sources.join(", "))}
@@ -321,7 +325,7 @@ $("catalogSearch").addEventListener("input",e=>{
   if(!catalogReady){ box.innerHTML='<p class="note">Katalogas dar kraunamas…</p>'; return; }
   const found=catalogIndex.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
   box.innerHTML=found.length?found.map((x,idx)=>`
-    <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div><b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}
+    <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div>${x.r.artist?`<b>${esc(x.r.artist)}</b> — `:""}${esc(x.r.album)}
       <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${eur(x.price)}</div></div>
       <button data-add="${idx}">＋ Turiu</button></div>`).join("")
     :'<p class="note">Kataloge nieko nerasta.</p>';
@@ -329,7 +333,7 @@ $("catalogSearch").addEventListener("input",e=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
-    notify(!res.added?"Ši plokštelė jau sąraše.":res.saved?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
+    notify(!res.added?(res.invalid?"Nepavyko pridėti: katalogo įraše trūksta duomenų.":"Ši plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
     if(res.added){ b.textContent="✓ Pridėta"; b.classList.add("added"); b.disabled=true; }
   });
 });
@@ -339,7 +343,7 @@ $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
   const res=addItems([data]);
-  notify(!res.added?"Tokia plokštelė jau sąraše.":res.saved?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
+  notify(!res.added?(res.invalid?"Užpildyk atlikėją ir pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
   if(res.added) e.target.reset();
 });
 $("filter").addEventListener("input",render);
