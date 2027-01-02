@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mano LP kolekcija | My Vinyl LP</title>
+<meta name="description" content="Asmeninis vinilinių plokštelių sąrašas su apytiksle kolekcijos verte pagal parduotuvių kainas.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#101010;color:#fff;font-family:Arial,sans-serif}
+header{padding:20px max(16px,calc((100% - 1100px)/2));border-bottom:1px solid #333;background:linear-gradient(120deg,#1d1b17,#101010)}
+header h1{margin:0;color:#dfb875;font-size:26px}
+header p{color:#aaa;margin:6px 0 0}
+main{max-width:1100px;margin:auto;padding:16px}
+a{color:#dfb875}
+button,.btn{background:#292929;color:#fff;border:1px solid #444;padding:10px 14px;border-radius:10px;cursor:pointer;font-size:14px;display:inline-block;text-decoration:none}
+button:hover,.btn:hover{border-color:#dfb875}
+button.primary,.btn.primary{background:#dfb875;color:#141414;border-color:#dfb875;font-weight:bold}
+input,select,textarea{width:100%;padding:11px;border:1px solid #444;border-radius:10px;background:#1c1c1c;color:#fff;font-size:15px}
+label{font-size:13px;color:#bbb;display:block}
+label input,label select{margin-top:5px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:16px 0}
+.stat{background:#1e1e1e;border:1px solid #35312b;border-radius:14px;padding:14px}
+.stat b{display:block;font-size:24px;color:#dfb875;margin-top:4px}
+.stat span{color:#aaa;font-size:13px}
+.panel{background:#1a1a1a;border:1px solid #333;border-radius:14px;padding:16px;margin:14px 0}
+.panel h2{margin:0 0 12px;font-size:19px;color:#dfb875}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+.note{color:#999;font-size:13px;line-height:1.5}
+.record{display:flex;gap:14px;background:#1e1e1e;border:1px solid #35312b;border-radius:14px;padding:14px;margin-bottom:10px}
+.cover{width:90px;height:90px;object-fit:cover;border-radius:8px;background:#2a2a2a;flex-shrink:0}
+.cover-ph{display:flex;align-items:center;justify-content:center;font-size:34px;color:#a78a58}
+.info{flex:1;min-width:0}
+.info h3{margin:2px 0 6px}
+.meta{color:#bbb;font-size:14px;line-height:1.5}
+.price{color:#dfb875;font-size:20px;font-weight:bold;margin-top:6px}
+.sources{color:#999;font-size:13px}
+.del{margin-left:auto;align-self:flex-start}
+.match{display:flex;gap:10px;align-items:center;border:1px solid #333;border-radius:10px;padding:10px;margin-top:8px;background:#202020}
+.match div{flex:1;min-width:0}
+#status{color:#aaa;font-size:14px;margin:10px 0}
+.toolbar{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin:14px 0}
+@media(max-width:600px){.toolbar{grid-template-columns:1fr}.cover{width:70px;height:70px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>💿 Mano LP kolekcija</h1>
+  <p>Testinė versija · <a href="index.html">← Katalogas ir kainų paieška</a></p>
+</header>
+<main>
+  <div class="stats">
+    <div class="stat"><span>Plokštelių</span><b id="statCount">–</b></div>
+    <div class="stat"><span>Apytikslė vertė (tipinė kaina)</span><b id="statValue">–</b></div>
+    <div class="stat"><span>Pagal pigiausius pasiūlymus</span><b id="statLow">–</b></div>
+    <div class="stat"><span>Kaina rasta</span><b id="statPriced">–</b></div>
+  </div>
+  <p id="status">Kraunamas katalogas kainoms…</p>
+
+  <div class="toolbar">
+    <input id="filter" type="search" placeholder="Filtruoti kolekciją…">
+    <select id="sort">
+      <option value="artist">Rikiuoti: atlikėjas</option>
+      <option value="value">Rikiuoti: vertė (didžiausia pirma)</option>
+      <option value="year">Rikiuoti: metai</option>
+    </select>
+  </div>
+  <div id="list"></div>
+
+  <section class="panel">
+    <h2>Pridėti iš katalogo</h2>
+    <input id="catalogSearch" type="search" placeholder="Ieškoti kataloge: atlikėjas arba pavadinimas…">
+    <div id="catalogResults"></div>
+    <p class="note">Pasirinkus iš katalogo, kaina prisiriša automatiškai ir atsinaujina kartu su katalogu.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Pridėti ranka</h2>
+    <form id="addForm">
+      <div class="grid">
+        <label>Atlikėjas *<input name="artist" required></label>
+        <label>Pavadinimas *<input name="album" required></label>
+        <label>Metai<input name="year" inputmode="numeric" placeholder="1975"></label>
+        <label>Formatas<input name="format" placeholder="LP, 2LP, 12&quot;…"></label>
+        <label>Leidykla<input name="label"></label>
+        <label>Katalogo numeris<input name="catalog_number"></label>
+        <label>Barcode / EAN<input name="barcode"></label>
+        <label>Būklė
+          <select name="condition">
+            <option value="">—</option><option>Nauja</option><option>Mint (M)</option>
+            <option>Near Mint (NM)</option><option>Very Good Plus (VG+)</option>
+            <option>Very Good (VG)</option><option>Good (G)</option>
+          </select>
+        </label>
+        <label>Kiekis<input name="quantity" type="number" min="1" value="1"></label>
+        <label>Pastabos<input name="notes"></label>
+      </div>
+      <div class="row"><button class="primary" type="submit">Pridėti į sąrašą</button></div>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>Importas / eksportas</h2>
+    <p class="note">
+      Galima importuoti <b>.xlsx</b>, <b>.csv</b> arba <b>.json</b> failą. Stulpelių pavadinimai gali būti lietuviški arba angliški:
+      atlikėjas/artist, pavadinimas/album, metai/year, formatas/format, leidykla/label,
+      katalogo numeris/catalog, barcode, būklė/condition, kiekis/quantity, pastabos/notes.
+      Privalomi tik atlikėjas ir pavadinimas. Dublikatai praleidžiami.
+    </p>
+    <div class="row">
+      <label class="btn primary" for="importFile">Importuoti failą</label>
+      <input id="importFile" type="file" accept=".xlsx,.xls,.csv,.json" hidden>
+      <button id="downloadTemplate" type="button">Atsisiųsti CSV šabloną</button>
+      <button id="exportJson" type="button">Eksportuoti collection.json</button>
+      <button id="exportCsv" type="button">Eksportuoti CSV</button>
+      <button id="loadSample" type="button">Įkelti pavyzdinius LP testui</button>
+      <button id="resetLocal" type="button">Grįžti prie collection.json</button>
+    </div>
+    <p class="note" id="localNote"></p>
+    <p class="note">
+      Kaip išsaugoti visam laikui: pakeitimai pirmiausia laikomi tik šioje naršyklėje.
+      Eksportuok <code>collection.json</code> ir įkelk jį į GitHub repozitoriją (arba atsiųsk Muse) —
+      tada sąrašas bus matomas visiems ir visur. Sąrašas viešas, todėl jautrių pastabų nerašyk.
+    </p>
+  </section>
+</main>
+
+<script>
+"use strict";
+const LS_KEY = "myVinylCollection.v1";
+let collection = [];
+let catalog = [];
+let catalogReady = false;
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur = v => v == null ? "–" : v.toLocaleString("lt-LT",{style:"currency",currency:"EUR",maximumFractionDigits: v >= 100 ? 0 : 2});
+
+function norm(s){
+  return String(s ?? "").toLowerCase()
+    .normalize("NFD").replace(/[\u0300-\u036f]/g,"")
+    .replace(/\b(2lp|3lp|4lp|lp|vinyl|vinilas|12|7|10|inch|remaster(ed)?|reissue|deluxe|edition|limited|colored|colour|180g|gatefold)\b/g," ")
+    .replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ");
+}
+function median(a){
+  if(!a.length) return null;
+  const s=[...a].sort((x,y)=>x-y), m=Math.floor(s.length/2);
+  return s.length%2 ? s[m] : (s[m-1]+s[m])/2;
+}
+function keyOf(item){
+  return norm(item.artist)+"|"+norm(item.album)+"|"+(item.catalog_number||item.barcode||item.year||"");
+}
+function cleanItem(raw){
+  const get=(...names)=>{ for(const n of names){ if(raw[n]!=null && String(raw[n]).trim()!=="") return String(raw[n]).trim(); } return ""; };
+  const item={
+    artist:get("artist","atlikėjas","atlikejas","performer"),
+    album:get("album","pavadinimas","title","name"),
+    year:get("year","metai"),
+    format:get("format","formatas"),
+    label:get("label","leidykla","record_label"),
+    catalog_number:get("catalog_number","catalog","katalogo numeris","katalogo_numeris","catno"),
+    barcode:get("barcode","ean","brūkšninis kodas","brukšninis kodas"),
+    condition:get("condition","būklė","bukle"),
+    quantity:Math.max(1,parseInt(get("quantity","kiekis","qty"))||1),
+    notes:get("notes","pastabos","note"),
+    catalog_id:get("catalog_id","id")
+  };
+  return item.artist && item.album ? item : null;
+}
+function saveLocal(){
+  localStorage.setItem(LS_KEY, JSON.stringify(collection));
+  $("localNote").textContent = "Rodoma lokali kopija iš šios naršyklės (dar neįkelta į GitHub).";
+}
+function addItems(items){
+  const seen=new Set(collection.map(keyOf));
+  let added=0, skipped=0;
+  for(const raw of items){
+    const item=cleanItem(raw);
+    if(!item){ skipped++; continue; }
+    const k=keyOf(item);
+    if(seen.has(k)){ skipped++; continue; }
+    seen.add(k); collection.push(item); added++;
+  }
+  if(added) saveLocal();
+  render();
+  return {added,skipped};
+}
+
+/* ---------- price matching ---------- */
+let catalogIndex=[];
+function buildIndex(){
+  catalogIndex=catalog.map(r=>({
+    r, na:norm(r.artist), nb:norm(r.album),
+    price:typeof r.price_value==="number" ? r.price_value : parseFloat(String(r.price||"").replace(",","."))
+  })).filter(x=>x.price>0);
+}
+function priceFor(item){
+  if(!catalogReady) return null;
+  const na=norm(item.artist), nb=norm(item.album);
+  const nbTokens=new Set(nb.split(" ").filter(Boolean));
+  const matches=[];
+  for(const x of catalogIndex){
+    let ok=false;
+    if(item.catalog_id && String(x.r.id)===item.catalog_id) ok=true;
+    else if(item.catalog_number && x.r.catalog_number &&
+      norm(item.catalog_number)===norm(x.r.catalog_number)) ok=true;
+    else if(x.na===na && nb){
+      if(x.nb===nb) ok=true;
+      else{
+        const t=x.nb.split(" ").filter(Boolean);
+        const hit=t.filter(w=>nbTokens.has(w)).length;
+        if(t.length && hit/Math.max(t.length,nbTokens.size)>=0.8) ok=true;
+      }
+    }
+    if(ok) matches.push(x);
+  }
+  if(!matches.length) return null;
+  const prices=matches.map(x=>x.price);
+  const cheapest=matches.reduce((a,b)=>a.price<=b.price?a:b);
+  return {
+    min:Math.min(...prices), median:median(prices), count:matches.length,
+    sources:[...new Set(matches.map(x=>x.r.source).filter(Boolean))],
+    cheapest:cheapest.r
+  };
+}
+
+/* ---------- rendering ---------- */
+function render(){
+  const q=norm($("filter").value);
+  const rows=collection.map((item,i)=>({item,i,p:priceFor(item)}))
+    .filter(({item})=>!q || norm(item.artist+" "+item.album).includes(q));
+  const sort=$("sort").value;
+  rows.sort((a,b)=>{
+    if(sort==="value") return (b.p?.median||0)-(a.p?.median||0);
+    if(sort==="year") return String(a.item.year).localeCompare(String(b.item.year));
+    return (a.item.artist+a.item.album).localeCompare(b.item.artist+b.item.album,"lt");
+  });
+
+  let count=0,totalMedian=0,totalLow=0,priced=0;
+  for(const item of collection){
+    const qty=item.quantity||1; count+=qty;
+    const p=priceFor(item);
+    if(p){ priced+=qty; totalMedian+=p.median*qty; totalLow+=p.min*qty; }
+  }
+  $("statCount").textContent=count;
+  $("statValue").textContent=priced?("~"+eur(totalMedian)):"–";
+  $("statLow").textContent=priced?eur(totalLow):"–";
+  $("statPriced").textContent=count?priced+" / "+count:"–";
+
+  $("list").innerHTML = rows.length ? rows.map(({item,i,p})=>{
+    const img=p?.cheapest?.image;
+    const meta=[item.year,item.format,item.label,item.catalog_number,item.condition,
+      item.quantity>1?("× "+item.quantity):"",item.notes].filter(Boolean).join(" · ");
+    return `<article class="record">
+      ${img?`<img class="cover" src="${esc(img)}" alt="" loading="lazy">`:`<div class="cover cover-ph">💿</div>`}
+      <div class="info">
+        <h3>${esc(item.artist)} — ${esc(item.album)}</h3>
+        <div class="meta">${esc(meta)}</div>
+        ${p?`<div class="price">~${eur(p.median)}</div>
+             <div class="sources">pigiausia ${eur(p.min)} · pasiūlymų: ${p.count} · ${esc(p.sources.join(", "))}
+             ${p.cheapest.url?`· <a href="${esc(p.cheapest.url)}" target="_blank" rel="noopener noreferrer">pigiausias pasiūlymas</a>`:""}</div>`
+           :`<div class="sources">${catalogReady?"Kaina kataloge nerasta":"Kaina skaičiuojama…"}</div>`}
+      </div>
+      <button class="del" data-del="${i}" title="Pašalinti">✕</button>
+    </article>`;
+  }).join("") : `<div class="panel"><p class="note">Sąrašas tuščias. Pridėk LP iš katalogo, ranka arba importuok XLSX/CSV failą.
+    Testui gali įkelti pavyzdinius LP žemiau esančiu mygtuku.</p></div>`;
+
+  document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{
+    collection.splice(Number(b.dataset.del),1); saveLocal(); render();
+  });
+}
+
+/* ---------- catalog search ---------- */
+$("catalogSearch").addEventListener("input",e=>{
+  const q=norm(e.target.value), box=$("catalogResults");
+  if(q.length<3){ box.innerHTML=""; return; }
+  if(!catalogReady){ box.innerHTML='<p class="note">Katalogas dar kraunamas…</p>'; return; }
+  const found=catalogIndex.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
+  box.innerHTML=found.length?found.map((x,idx)=>`
+    <div class="match"><div><b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}
+      <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${eur(x.price)}</div></div>
+      <button data-add="${idx}">＋ Turiu</button></div>`).join("")
+    :'<p class="note">Kataloge nieko nerasta.</p>';
+  box.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{
+    const r=found[Number(b.dataset.add)].r;
+    const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
+      catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
+    $("status").textContent=res.added?`Pridėta: ${r.artist} — ${r.album}`:"Ši plokštelė jau sąraše.";
+  });
+});
+
+/* ---------- manual add ---------- */
+$("addForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  const data=Object.fromEntries(new FormData(e.target).entries());
+  const res=addItems([data]);
+  $("status").textContent=res.added?`Pridėta: ${data.artist} — ${data.album}`:"Tokia plokštelė jau sąraše.";
+  if(res.added) e.target.reset();
+});
+$("filter").addEventListener("input",render);
+$("sort").addEventListener("change",render);
+
+/* ---------- import / export ---------- */
+function parseCsv(text){
+  const first=text.split(/\r?\n/)[0]||"";
+  const delim=[";","\t",","].sort((a,b)=>first.split(b).length-first.split(a).length)[0];
+  const rows=[]; let row=[],cell="",quoted=false;
+  for(let i=0;i<text.length;i++){
+    const c=text[i];
+    if(quoted){
+      if(c==='"' && text[i+1]==='"'){cell+='"';i++;}
+      else if(c==='"') quoted=false;
+      else cell+=c;
+    }else if(c==='"') quoted=true;
+    else if(c===delim){row.push(cell);cell="";}
+    else if(c==="\n"){row.push(cell);rows.push(row);row=[];cell="";}
+    else if(c!=="\r") cell+=c;
+  }
+  if(cell||row.length){row.push(cell);rows.push(row);}
+  const head=rows.shift().map(h=>h.trim().toLowerCase());
+  return rows.filter(r=>r.some(c=>c.trim())).map(r=>{
+    const o={}; head.forEach((h,i)=>o[h]=(r[i]||"").trim()); return o;
+  });
+}
+$("importFile").addEventListener("change",async e=>{
+  const file=e.target.files[0]; if(!file) return;
+  try{
+    let items;
+    if(/\.json$/i.test(file.name)){
+      const data=JSON.parse(await file.text());
+      items=Array.isArray(data)?data:(data.collection||[]);
+    }else if(/\.csv$/i.test(file.name)){
+      items=parseCsv(await file.text());
+    }else{
+      if(typeof XLSX==="undefined") throw new Error("XLSX skaitytuvas neužsikrovė (reikia interneto). Išsaugok failą kaip CSV ir importuok jį.");
+      const wb=XLSX.read(await file.arrayBuffer());
+      const ws=wb.Sheets[wb.SheetNames[0]];
+      items=XLSX.utils.sheet_to_json(ws,{defval:""}).map(o=>{
+        const n={}; for(const k in o) n[k.trim().toLowerCase()]=o[k]; return n;
+      });
+    }
+    const res=addItems(items);
+    $("status").textContent=`Importuota: ${res.added}, praleista (dublikatai / be atlikėjo ar pavadinimo): ${res.skipped}.`;
+  }catch(err){
+    $("status").textContent="Importas nepavyko: "+err.message;
+  }
+  e.target.value="";
+});
+function download(name,content,type){
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([content],{type}));
+  a.download=name; a.click(); URL.revokeObjectURL(a.href);
+}
+const CSV_HEAD="atlikėjas;pavadinimas;metai;formatas;leidykla;katalogo numeris;barcode;būklė;kiekis;pastabos";
+$("downloadTemplate").onclick=()=>download("kolekcija-sablonas.csv",
+  "\ufeff"+CSV_HEAD+"\nPink Floyd;The Dark Side of the Moon;1973;LP;Harvest;SHVL 804;;VG+;1;\n","text/csv;charset=utf-8");
+$("exportJson").onclick=()=>download("collection.json",JSON.stringify(collection,null,2)+"\n","application/json");
+$("exportCsv").onclick=()=>{
+  const lines=collection.map(i=>[i.artist,i.album,i.year,i.format,i.label,i.catalog_number,i.barcode,i.condition,i.quantity,i.notes]
+    .map(v=>'"'+String(v??"").replace(/"/g,'""')+'"').join(";"));
+  download("kolekcija.csv","\ufeff"+CSV_HEAD+"\n"+lines.join("\n")+"\n","text/csv;charset=utf-8");
+};
+$("loadSample").onclick=()=>{
+  const res=addItems([
+    {artist:"Jan Garbarek",album:"Rites",year:"1998",format:"2LP",label:"ECM Records"},
+    {artist:"Keith Jarrett",album:"The Köln Concert",year:"1975",format:"2LP",label:"ECM Records"},
+    {artist:"Pink Floyd",album:"The Dark Side of the Moon",year:"1973",format:"LP",label:"Harvest",catalog_number:"SHVL 804"}
+  ]);
+  $("status").textContent=`Pavyzdinių LP pridėta: ${res.added}. Juos galima pašalinti ✕ mygtuku.`;
+};
+$("resetLocal").onclick=async()=>{
+  localStorage.removeItem(LS_KEY);
+  $("localNote").textContent="";
+  await loadCollection(); render();
+  $("status").textContent="Grįžta prie collection.json iš repozitorijos.";
+};
+
+/* ---------- load ---------- */
+async function loadCollection(){
+  const local=localStorage.getItem(LS_KEY);
+  if(local){
+    try{ collection=JSON.parse(local); $("localNote").textContent="Rodoma lokali kopija iš šios naršyklės (dar neįkelta į GitHub)."; return; }catch{}
+  }
+  try{
+    const r=await fetch("collection.json",{cache:"no-store"});
+    collection=r.ok?await r.json():[];
+    if(!Array.isArray(collection)) collection=collection.collection||[];
+  }catch{ collection=[]; }
+}
+(async()=>{
+  await loadCollection(); render();
+  try{
+    const r=await fetch("records.json",{cache:"no-store"});
+    if(!r.ok) throw new Error("records.json "+r.status);
+    catalog=await r.json();
+    buildIndex(); catalogReady=true;
+    $("status").textContent=`Katalogas užkrautas (${catalog.length.toLocaleString("lt-LT")} pasiūlymų). Kainos apytikslės, pagal dabartinius parduotuvių pasiūlymus.`;
+  }catch(err){
+    $("status").textContent="Nepavyko užkrauti katalogo kainoms: "+err.message;
+  }
+  render();
+})();
+</script>
+</body>
+</html>
