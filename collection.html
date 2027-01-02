@@ -86,8 +86,8 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
     <h2>Pridėti ranka</h2>
     <form id="addForm">
       <div class="grid">
-        <label>Atlikėjas *<input name="artist" required></label>
-        <label>Pavadinimas *<input name="album" required></label>
+        <label>Atlikėjas<input name="artist"></label>
+        <label>Pavadinimas<input name="album"></label>
         <label>Metai<input name="year" inputmode="numeric" placeholder="1975"></label>
         <label>Formatas<input name="format" placeholder="LP, 2LP, 12&quot;…"></label>
         <label>Leidykla<input name="label"></label>
@@ -190,11 +190,26 @@ function cleanItem(raw){
     notes:get("notes","pastabos","note"),
     catalog_id:get("catalog_id","id")
   };
+  item.artist=item.artist.replace(/[\u200e\u200f\ufeff]/g,"").trim();
+  item.album=item.album.replace(/[\u200e\u200f\ufeff]/g,"").trim();
+  // Sąrašas turi būti pilnas: pridedame bet kokiu atveju, net jei kataloge
+  // trūksta atlikėjo, pavadinimo ar kainos. Trūkstamas dalis atkuriame iš to, kas yra.
+  if(!item.album && item.artist){
+    const parts=item.artist.split(/\s*[-–—]\s+/);
+    if(parts.length>1){ item.artist=parts[0].trim(); item.album=parts.slice(1).join(" – ").trim(); }
+    else item.album=item.artist;
+  }
   if(!item.artist && item.album){
-    const parts=item.album.split(/\s+[-–—]\s+/);
+    const parts=item.album.split(/\s*[-–—]\s+/);
     item.artist=parts.length>1 ? parts[0].trim() : item.album;
   }
-  return item.artist && item.album ? item : null;
+  if(!item.artist && !item.album){
+    const anyText=[item.catalog_number,item.barcode,item.label,item.notes,item.catalog_id].find(Boolean);
+    if(!anyText) return null; // visiškai tuščia eilutė (pvz., importo failo pabaiga)
+    item.artist="Nežinomas atlikėjas";
+    item.album=anyText;
+  }
+  return item;
 }
 function saveLocal(){
   const data=JSON.stringify(collection);
@@ -237,7 +252,7 @@ function buildIndex(){
   catalogIndex=catalog.map(r=>({
     r, na:norm(r.artist), nb:norm(r.album),
     price:typeof r.price_value==="number" ? r.price_value : parseFloat(String(r.price||"").replace(",","."))
-  })).filter(x=>x.price>0);
+  }));
 }
 function priceFor(item){
   if(!catalogReady) return null;
@@ -245,10 +260,12 @@ function priceFor(item){
   const nbTokens=new Set(nb.split(" ").filter(Boolean));
   const matches=[];
   for(const x of catalogIndex){
+    if(!(x.price>0)) continue;
     let ok=false;
     if(item.catalog_id && String(x.r.id)===item.catalog_id) ok=true;
     else if(item.catalog_number && x.r.catalog_number &&
       norm(item.catalog_number)===norm(x.r.catalog_number)) ok=true;
+    else if(!x.nb && x.na && na && nb && x.na.includes(na) && nb.split(" ").every(w=>x.na.split(" ").includes(w))) ok=true;
     else if((x.na===na || !x.na || !na) && nb && x.nb){
       if(x.nb===nb) ok=true;
       else{
@@ -325,15 +342,15 @@ $("catalogSearch").addEventListener("input",e=>{
   if(!catalogReady){ box.innerHTML='<p class="note">Katalogas dar kraunamas…</p>'; return; }
   const found=catalogIndex.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
   box.innerHTML=found.length?found.map((x,idx)=>`
-    <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div>${x.r.artist?`<b>${esc(x.r.artist)}</b> — `:""}${esc(x.r.album)}
-      <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${eur(x.price)}</div></div>
+    <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div>${x.r.artist&&x.r.album?`<b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}`:esc(x.r.artist||x.r.album)}
+      <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${x.price>0?eur(x.price):"kaina nenurodyta"}</div></div>
       <button data-add="${idx}">＋ Turiu</button></div>`).join("")
     :'<p class="note">Kataloge nieko nerasta.</p>';
   box.querySelectorAll("[data-add]").forEach(b=>b.onclick=()=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
-    notify(!res.added?(res.invalid?"Nepavyko pridėti: katalogo įraše trūksta duomenų.":"Ši plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
+    notify(!res.added?(res.invalid?"Nepavyko pridėti: įrašas visiškai tuščias.":"Ši plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
     if(res.added){ b.textContent="✓ Pridėta"; b.classList.add("added"); b.disabled=true; }
   });
 });
@@ -343,7 +360,7 @@ $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
   const res=addItems([data]);
-  notify(!res.added?(res.invalid?"Užpildyk atlikėją ir pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
+  notify(!res.added?(res.invalid?"Įrašyk bent atlikėją arba pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
   if(res.added) e.target.reset();
 });
 $("filter").addEventListener("input",render);
