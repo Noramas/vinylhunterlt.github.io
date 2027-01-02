@@ -913,7 +913,10 @@ async function driveSetupAndSync(){
   const ownLocal = collection.filter(it => !demoKeys.has(keyOf(it)));
   const merged = mergeUnion(ownLocal, remoteItems);
   const localChanged = JSON.stringify(merged) !== JSON.stringify(collection);
-  const remoteChanged = !driveJsonId || JSON.stringify(merged) !== JSON.stringify(remoteItems);
+  // Lyginame pagal įrašų raktus, ne tvarką/formatavimą — kitaip kiekvienas
+  // prisijungimas be reikalo perrašytų Drive failus.
+  const remoteKeys = new Set(remoteItems.map(keyOf));
+  const remoteChanged = !driveJsonId || merged.some(it => !remoteKeys.has(keyOf(it)));
   if(localChanged) applyCollection(merged);
   driveReady = true;
   refreshDriveUi();
