@@ -541,8 +541,10 @@ $("ghForgetToken").onclick=()=>{
 // Kol tuščia, Drive skydelis rodo, kad nustatymas dar nebaigtas.
 const GOOGLE_CLIENT_ID = "937258052954-0vhptveek2tv4jngf9lc98kdhjc3752v.apps.googleusercontent.com";
 const DRIVE_FOLDER_NAME = "my-vinyl-lp";
-const DRIVE_JSON_NAME = "collection.json";
-const DRIVE_CSV_NAME = "kolekcija.csv";
+const DRIVE_JSON_NAME = "my-vinyl-lp.json";
+const DRIVE_CSV_NAME = "my-vinyl-lp.csv";
+const DRIVE_JSON_OLD_NAME = "collection.json";
+const DRIVE_CSV_OLD_NAME = "kolekcija.csv";
 const DRIVE_SCOPES = "openid email profile https://www.googleapis.com/auth/drive.file";
 
 let driveTokenClient = null;
@@ -706,7 +708,10 @@ async function driveSetupAndSync(){
 
   const inFolder = name => driveList(
     "name=" + driveQ(name) + " and " + driveQ(driveFolderId) + " in parents and trashed=false");
-  const [jsonFiles, csvFiles] = await Promise.all([inFolder(DRIVE_JSON_NAME), inFolder(DRIVE_CSV_NAME)]);
+  let [jsonFiles, csvFiles] = await Promise.all([inFolder(DRIVE_JSON_NAME), inFolder(DRIVE_CSV_NAME)]);
+  let legacyNames = false;
+  if(!jsonFiles.length){ jsonFiles = await inFolder(DRIVE_JSON_OLD_NAME); legacyNames = legacyNames || !!jsonFiles.length; }
+  if(!csvFiles.length){ csvFiles = await inFolder(DRIVE_CSV_OLD_NAME); legacyNames = legacyNames || !!csvFiles.length; }
   driveJsonId = jsonFiles.length ? jsonFiles[0].id : "";
   driveCsvId = csvFiles.length ? csvFiles[0].id : "";
   driveKnownModified = jsonFiles.length ? (jsonFiles[0].modifiedTime || "") : "";
@@ -723,7 +728,7 @@ async function driveSetupAndSync(){
   if(localChanged) applyCollection(merged);
   driveReady = true;
   refreshDriveUi();
-  if(remoteChanged || !driveCsvId){
+  if(remoteChanged || !driveCsvId || legacyNames){
     // Tuščias/naujas Drive failas + esamas vietinis sąrašas = perkėlimas į Drive.
     await driveSaveNow();
   }else{
