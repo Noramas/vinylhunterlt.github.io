@@ -545,12 +545,15 @@ const DRIVE_JSON_NAME = "my-vinyl-lp.json";
 const DRIVE_CSV_NAME = "my-vinyl-lp.csv";
 const DRIVE_JSON_OLD_NAME = "collection.json";
 const DRIVE_CSV_OLD_NAME = "kolekcija.csv";
+const DRIVE_JSON_BACKUP_NAME = "my-vinyl-lp_backup.json";
+const DRIVE_CSV_BACKUP_NAME = "my-vinyl-lp_backup.csv";
 const DRIVE_SCOPES = "openid email profile https://www.googleapis.com/auth/drive.file";
 
 let driveTokenClient = null;
 let driveAccessToken = "";       // tik atmintyje, niekada localStorage
 let driveEmail = "";
 let driveFolderId = "", driveJsonId = "", driveCsvId = "";
+let driveJsonBackupId = "", driveCsvBackupId = "";
 let driveKnownModified = "";     // collection.json modifiedTime, kurį paskutinį matėme
 let driveReady = false;          // aplankas ir failai rasti/sukurti
 let driveTimer = null, driveSaving = false, drivePending = false;
@@ -714,6 +717,9 @@ async function driveSetupAndSync(){
   if(!csvFiles.length){ csvFiles = await inFolder(DRIVE_CSV_OLD_NAME); legacyNames = legacyNames || !!csvFiles.length; }
   driveJsonId = jsonFiles.length ? jsonFiles[0].id : "";
   driveCsvId = csvFiles.length ? csvFiles[0].id : "";
+  const [jsonBackups, csvBackups] = await Promise.all([inFolder(DRIVE_JSON_BACKUP_NAME), inFolder(DRIVE_CSV_BACKUP_NAME)]);
+  driveJsonBackupId = jsonBackups.length ? jsonBackups[0].id : "";
+  driveCsvBackupId = csvBackups.length ? csvBackups[0].id : "";
   driveKnownModified = jsonFiles.length ? (jsonFiles[0].modifiedTime || "") : "";
 
   // Sujungiame Drive sąrašą su vietiniu — nieko netriname.
@@ -735,6 +741,21 @@ async function driveSetupAndSync(){
     driveStatus("✓ Prisijungta: " + (driveEmail || "Google paskyra") + " · sąrašas Drive aplanke „" +
       DRIVE_FOLDER_NAME + "“ (" + collection.length + " įrašų).");
   }
+}
+async function driveBackupCurrent(){
+  // Prieš perrašant pagrindinius failus, dabartinį jų turinį nukopijuojame
+  // į my-vinyl-lp_backup.json / .csv (viena ankstesnė versija).
+  const copy = async (fileId, backupId, backupName, mimeType) => {
+    if(!fileId) return backupId;
+    const res = await driveFetch("https://www.googleapis.com/drive/v3/files/" +
+      encodeURIComponent(fileId) + "?alt=media", {cache: "no-store"});
+    const text = await res.text();
+    if(!text) return backupId;
+    const meta = await driveUpload(backupId, backupName, mimeType, text);
+    return meta.id || backupId;
+  };
+  driveJsonBackupId = await copy(driveJsonId, driveJsonBackupId, DRIVE_JSON_BACKUP_NAME, "application/json");
+  driveCsvBackupId = await copy(driveCsvId, driveCsvBackupId, DRIVE_CSV_BACKUP_NAME, "text/csv");
 }
 async function driveSaveNow(){
   if(!driveAccessToken){
@@ -765,6 +786,7 @@ async function driveSaveNow(){
         driveKnownModified = meta.modifiedTime;
       }
     }
+    await driveBackupCurrent();
     const jsonMeta = await driveUpload(driveJsonId, DRIVE_JSON_NAME, "application/json",
       JSON.stringify(collection, null, 2) + "\n");
     driveJsonId = jsonMeta.id || driveJsonId;
@@ -809,7 +831,8 @@ $("driveSaveNow").onclick = () => {
 $("driveSignOut").onclick = () => {
   const token = driveAccessToken;
   driveAccessToken = ""; driveEmail = ""; driveReady = false;
-  driveFolderId = driveJsonId = driveCsvId = ""; driveKnownModified = ""; driveLastSave = "";
+  driveFolderId = driveJsonId = driveCsvId = ""; driveJsonBackupId = driveCsvBackupId = "";
+  driveKnownModified = ""; driveLastSave = "";
   clearTimeout(driveTimer);
   if(token && window.google && google.accounts && google.accounts.oauth2){
     try{ google.accounts.oauth2.revoke(token, () => {}); }catch{}
