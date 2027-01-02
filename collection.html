@@ -350,7 +350,7 @@ $("catalogSearch").addEventListener("input",e=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
-    notify(!res.added?(res.invalid?"Nepavyko pridėti: įrašas visiškai tuščias.":"Ši plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
+    notify(!res.added?(res.invalid?"Nepavyko pridėti: įrašas visiškai tuščias.":"Ši plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${[r.artist,r.album].filter(Boolean).join(" — ")}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
     if(res.added){ b.textContent="✓ Pridėta"; b.classList.add("added"); b.disabled=true; }
   });
 });
@@ -360,7 +360,7 @@ $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
   const res=addItems([data]);
-  notify(!res.added?(res.invalid?"Įrašyk bent atlikėją arba pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
+  notify(!res.added?(res.invalid?"Įrašyk bent atlikėją arba pavadinimą.":"Tokia plokštelė jau sąraše."):res.saved?`✓ Pridėta į kolekciją: ${[data.artist,data.album].filter(Boolean).join(" — ")}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
   if(res.added) e.target.reset();
 });
 $("filter").addEventListener("input",render);
