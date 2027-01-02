@@ -41,6 +41,8 @@ label input,label select{margin-top:5px}
 .del{margin-left:auto;align-self:flex-start}
 .match{display:flex;gap:10px;align-items:center;border:1px solid #333;border-radius:10px;padding:10px;margin-top:8px;background:#202020}
 .match div{flex:1;min-width:0}
+.match img{width:56px;height:56px;object-fit:cover;border-radius:6px;background:#333;flex-shrink:0}
+.match .noimg{width:56px;height:56px;border-radius:6px;background:#2a2a2a;display:flex;align-items:center;justify-content:center;font-size:24px;flex-shrink:0}
 #status{color:#aaa;font-size:14px;margin:10px 0}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(20px);background:#dfb875;color:#141414;font-weight:bold;padding:13px 20px;border-radius:12px;box-shadow:0 8px 30px #000a;opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:92vw;text-align:center}
 #toast.show{opacity:1;transform:translateX(-50%)}
@@ -293,7 +295,7 @@ $("catalogSearch").addEventListener("input",e=>{
   if(!catalogReady){ box.innerHTML='<p class="note">Katalogas dar kraunamas…</p>'; return; }
   const found=catalogIndex.filter(x=>(x.na+" "+x.nb).includes(q)).slice(0,20);
   box.innerHTML=found.length?found.map((x,idx)=>`
-    <div class="match"><div><b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}
+    <div class="match">${x.r.image?`<img src="${esc(x.r.image)}" alt="" loading="lazy" onerror="this.outerHTML='<div class=noimg>💿</div>'">`:`<div class="noimg">💿</div>`}<div><b>${esc(x.r.artist)}</b> — ${esc(x.r.album)}
       <div class="sources">${esc([x.r.year,x.r.source].filter(Boolean).join(" · "))} · ${eur(x.price)}</div></div>
       <button data-add="${idx}">＋ Turiu</button></div>`).join("")
     :'<p class="note">Kataloge nieko nerasta.</p>';
