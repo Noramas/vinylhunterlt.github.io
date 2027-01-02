@@ -873,11 +873,11 @@ async function loadCollection(){
   }catch{}
   demoKeys=new Set(repoItems.map(keyOf));
   if(localItems===null){ collection=repoItems; return; }
-  // Sujungiame: lokali kopija + repozitorijos įrašai, kurių lokalioje dar nėra.
-  // Taip tuščia lokali kopija nepaslepia į GitHub jau įkelto sąrašo.
-  const seen=new Set(localItems.map(keyOf));
-  collection=[...localItems, ...repoItems.filter(it=>!seen.has(keyOf(it)))];
-  $("localNote").textContent=`Rodoma lokali kopija iš šios naršyklės (${collection.length} įrašų, dar neįkelta į GitHub).`;
+  // Demo rodomas tik pirmą kartą (kai naršyklėje dar nėra savo kopijos).
+  // Jei kopija yra, rodome tik ją — kitaip ištrinti demo įrašai po
+  // perkrovimo vėl atsirastų sąraše.
+  collection=localItems;
+  $("localNote").textContent=`Rodoma kopija iš šios naršyklės (${collection.length} įrašų). Prisijungus per Google ji sinchronizuojama su tavo Drive.`;
 }
 window.addEventListener("storage",e=>{
   if(e.key!==LS_KEY) return;
