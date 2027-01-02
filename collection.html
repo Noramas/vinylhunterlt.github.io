@@ -177,8 +177,16 @@ function cleanItem(raw){
   return item.artist && item.album ? item : null;
 }
 function saveLocal(){
-  try{ localStorage.setItem(LS_KEY, JSON.stringify(collection)); }catch(e){}
-  $("localNote").textContent = "Rodoma lokali kopija iš šios naršyklės (dar neįkelta į GitHub).";
+  const data=JSON.stringify(collection);
+  try{
+    localStorage.setItem(LS_KEY, data);
+    if(localStorage.getItem(LS_KEY)!==data) throw new Error("readback mismatch");
+  }catch(e){
+    $("localNote").textContent = "⚠️ Ši naršyklė neišsaugojo sąrašo (privatus režimas arba užblokuota svetainės atmintis) — po perkrovimo įrašai dings. Eksportuok collection.json arba naudok kitą naršyklę.";
+    return false;
+  }
+  $("localNote").textContent = `Išsaugota šioje naršyklėje (${collection.length} įrašų, dar neįkelta į GitHub).`;
+  return true;
 }
 let toastTimer=null;
 function notify(msg){
@@ -196,9 +204,10 @@ function addItems(items){
     if(seen.has(k)){ skipped++; continue; }
     seen.add(k); collection.push(item); added++;
   }
-  if(added){ saveLocal(); $("filter").value=""; }
+  let saved=true;
+  if(added){ saved=saveLocal(); $("filter").value=""; }
   render();
-  return {added,skipped};
+  return {added,skipped,saved};
 }
 
 /* ---------- price matching ---------- */
@@ -303,7 +312,7 @@ $("catalogSearch").addEventListener("input",e=>{
     const r=found[Number(b.dataset.add)].r;
     const res=addItems([{artist:r.artist,album:r.album,year:r.year||"",label:r.record_label||"",
       catalog_number:r.catalog_number||"",catalog_id:String(r.id||"")}]);
-    notify(res.added?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"Ši plokštelė jau sąraše.");
+    notify(!res.added?"Ši plokštelė jau sąraše.":res.saved?`✓ Pridėta į kolekciją: ${r.artist} — ${r.album}. Sąrašas yra puslapio viršuje.`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json arba naudok kitą naršyklę.");
     if(res.added){ b.textContent="✓ Pridėta"; b.classList.add("added"); b.disabled=true; }
   });
 });
@@ -313,7 +322,7 @@ $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
   const res=addItems([data]);
-  notify(res.added?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"Tokia plokštelė jau sąraše.");
+  notify(!res.added?"Tokia plokštelė jau sąraše.":res.saved?`✓ Pridėta į kolekciją: ${data.artist} — ${data.album}`:"⚠️ Pridėta, bet naršyklė neišsaugojo — po perkrovimo dings. Eksportuok collection.json.");
   if(res.added) e.target.reset();
 });
 $("filter").addEventListener("input",render);
@@ -396,16 +405,31 @@ $("resetLocal").onclick=async()=>{
 
 /* ---------- load ---------- */
 async function loadCollection(){
-  const local=localStorage.getItem(LS_KEY);
-  if(local){
-    try{ collection=JSON.parse(local); $("localNote").textContent="Rodoma lokali kopija iš šios naršyklės (dar neįkelta į GitHub)."; return; }catch{}
-  }
+  let localItems=null;
+  try{
+    const local=localStorage.getItem(LS_KEY);
+    if(local){ const parsed=JSON.parse(local); if(Array.isArray(parsed)) localItems=parsed; }
+  }catch{}
+  let repoItems=[];
   try{
     const r=await fetch("collection.json",{cache:"no-store"});
-    collection=r.ok?await r.json():[];
-    if(!Array.isArray(collection)) collection=collection.collection||[];
-  }catch{ collection=[]; }
+    const data=r.ok?await r.json():[];
+    repoItems=Array.isArray(data)?data:(data.collection||[]);
+  }catch{}
+  if(localItems===null){ collection=repoItems; return; }
+  // Sujungiame: lokali kopija + repozitorijos įrašai, kurių lokalioje dar nėra.
+  // Taip tuščia lokali kopija nepaslepia į GitHub jau įkelto sąrašo.
+  const seen=new Set(localItems.map(keyOf));
+  collection=[...localItems, ...repoItems.filter(it=>!seen.has(keyOf(it)))];
+  $("localNote").textContent=`Rodoma lokali kopija iš šios naršyklės (${collection.length} įrašų, dar neįkelta į GitHub).`;
 }
+window.addEventListener("storage",e=>{
+  if(e.key!==LS_KEY) return;
+  try{
+    const parsed=JSON.parse(e.newValue||"[]");
+    if(Array.isArray(parsed)){ collection=parsed; render(); notify("Sąrašas atnaujintas iš kito naršyklės skirtuko."); }
+  }catch{}
+});
 (async()=>{
   await loadCollection(); render();
   try{
