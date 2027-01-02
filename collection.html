@@ -58,7 +58,7 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
 <header>
   <h1>💿 Mano LP kolekcija</h1>
   <p>Testinė versija · <a href="index.html">← Katalogas ir kainų paieška</a></p>
-  <span id="driveBadge">⚪ Neprisijungta prie Google Drive</span>
+  <button id="driveBadge" type="button">⚪ Neprisijungta prie Google Drive — prisijungti</button>
 </header>
 <main>
   <div class="stats">
@@ -92,6 +92,9 @@ button.added{background:#2e5b3a;border-color:#2e5b3a;color:#fff}
       <div class="grid">
         <label>Atlikėjas<input name="artist"></label>
         <label>Pavadinimas<input name="album"></label>
+      </div>
+      <div class="row"><button id="toggleExtraFields" type="button">＋ Papildomi laukai</button></div>
+      <div class="grid" id="extraFields" hidden style="margin-top:12px">
         <label>Metai<input name="year" inputmode="numeric" placeholder="1975"></label>
         <label>Formatas<input name="format" placeholder="LP, 2LP, 12&quot;…"></label>
         <label>Leidykla<input name="label"></label>
@@ -356,6 +359,11 @@ $("catalogSearch").addEventListener("input",e=>{
 });
 
 /* ---------- manual add ---------- */
+$("toggleExtraFields").onclick=()=>{
+  const extra=$("extraFields");
+  extra.hidden=!extra.hidden;
+  $("toggleExtraFields").textContent=extra.hidden?"＋ Papildomi laukai":"－ Papildomi laukai";
+};
 $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
@@ -479,7 +487,7 @@ function refreshDriveUi(){
   badge.className = signedIn ? "on" : "";
   badge.textContent = signedIn
     ? "🟢 Prisijungta: " + (driveEmail || "Google paskyra") + " · saugoma į Drive"
-    : "⚪ Neprisijungta prie Google Drive";
+    : "⚪ Neprisijungta prie Google Drive — prisijungti";
   if(!configured){
     driveStatus("Google Drive prisijungimas dar nenustatytas (trūksta OAuth Client ID) — sąrašas kol kas laikomas kaip iki šiol.");
   }else if(signedIn){
@@ -754,6 +762,10 @@ $("driveSignIn").onclick = async () => {
     refreshDriveUi();
     if(driveAccessToken) driveStatus("⚠️ Prisijungta, bet Drive sinchronizacija nepavyko: " + err.message);
   }
+};
+$("driveBadge").onclick = () => {
+  if(!driveAccessToken){ $("driveSignIn").click(); return; }
+  $("driveStatus").scrollIntoView({behavior:"smooth", block:"center"});
 };
 $("driveSaveNow").onclick = () => {
   if(!GOOGLE_CLIENT_ID){ refreshDriveUi(); return; }
